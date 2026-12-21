@@ -22,7 +22,6 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       injectRegister: false,
-      includeAssets: ['icons/*.png', 'favicon.svg'],
       manifest: {
         id: base,
         name: 'Pauza — English in breaks',
@@ -51,6 +50,9 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}'],
         globIgnores: ['audio/**'],
         cleanupOutdatedCaches: true,
+        // take control of the page on the first visit, and activate updates without waiting for all tabs to close
+        clientsClaim: true,
+        skipWaiting: true,
         runtimeCaching: [
           {
             urlPattern: ({ url }) => url.pathname.includes('/audio/') && url.pathname.endsWith('.m4a'),
