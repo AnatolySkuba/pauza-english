@@ -4,7 +4,7 @@ import { useRouter } from 'vue-router'
 import { MODES, MODE_ORDER } from '../modes'
 import type { Mode } from '../types'
 import { events, newToday, plan, srs, state, APP_VERSION } from '../db/store'
-import { orderedCourseUnits, packs, unitItems } from '../content'
+import { items, orderedCourseUnits, packs, unitItems } from '../content'
 import { audioState } from '../audio/player'
 import { dailyActivity, dayKey, streak } from '../../shared/stats.js'
 
@@ -20,7 +20,10 @@ const streakDays = computed(() => streak(daily.value))
 const dueNow = computed(() => {
   const now = Date.now()
   let n = 0
-  for (const s of srs.values()) if (s.due <= now) n++
+  for (const s of srs.values()) {
+    const it = items.value.get(s.id)
+    if (it && it.kind !== 'grammarIntro' && s.due <= now) n++
+  }
   return n
 })
 

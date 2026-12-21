@@ -46,3 +46,11 @@ describe('helpers', () => {
     expect(tiles(s)[i]).toBe('because')
   })
 })
+
+import { mergeSegments } from '../src/speech/recognizer'
+describe('mergeSegments', () => {
+  it('collapses cumulative Android segments', () => {
+    expect(mergeSegments(['I worked', 'I worked on payments', 'and notifications'])).toBe('I worked on payments and notifications')
+    expect(mergeSegments(['so the main reason', 'main reason'])).toBe('so the main reason')
+  })
+})

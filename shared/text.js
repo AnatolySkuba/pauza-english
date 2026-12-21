@@ -102,13 +102,13 @@ export function compareWords(expected, heard) {
 
 /** Best score of heard alternatives against the expected text and accepted variants. */
 export function bestMatch(expectedList, heardList) {
-  let best = { score: 0, dist: Infinity, expected: normWords(expectedList[0]), heard: [], matched: [], target: expectedList[0], heardText: '' }
+  let best = null
   for (const e of expectedList)
     for (const h of heardList) {
       const r = compareWords(e, h)
-      if (r.score > best.score) best = { ...r, target: e, heardText: h }
+      if (!best || r.score > best.score) best = { ...r, target: e, heardText: h }
     }
-  return best
+  return best || { ...compareWords(expectedList[0], ''), target: expectedList[0], heardText: '' }
 }
 
 /** Does the normalized text contain the normalized phrase? (key phrases coverage) */

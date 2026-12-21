@@ -12,16 +12,23 @@ export const audioState = reactive({
   /** keys of clips stored on the device (personal packs) */
   local: new Set<string>() as Set<string>,
   playing: '' as string,
-  prefetch: { done: 0, total: 0, unit: '' },
+  prefetch: { done: 0, total: 0, unit: '', failed: 0 },
 })
 
 export async function initAudio() {
+  // the clip index is persisted, so a cold offline start still knows which clips exist (cached bytes)
+  let keys: string[] | undefined
   try {
     const res = await fetch(`${BASE}audio/index.json`, { cache: 'no-cache' })
-    if (res.ok) audioState.available = new Set((await res.json()) as string[])
+    if (res.ok) {
+      keys = (await res.json()) as string[]
+      await db.kvSet('audioIndex', keys)
+    }
   } catch {
-    /* offline on first start: fall back to speech synthesis */
+    /* offline */
   }
+  if (!keys) keys = (await db.kvGet<string[]>('audioIndex').catch(() => undefined)) || []
+  audioState.available = new Set(keys)
   try {
     audioState.local = new Set((await db.getAllKeys('audio')).map(String))
   } catch {
@@ -60,6 +67,8 @@ async function clipUrl(key: string): Promise<string | null> {
 let el: HTMLAudioElement | null = null
 let token = 0
 let seq = 0
+/** resolves the promise of the clip that is currently playing (so cancelled playback never hangs) */
+let settle: (() => void) | null = null
 
 function halt() {
   token++
@@ -68,6 +77,8 @@ function halt() {
     el.onended = null
     el.onerror = null
   }
+  settle?.()
+  settle = null
   if ('speechSynthesis' in window) speechSynthesis.cancel()
   audioState.playing = ''
 }
@@ -111,10 +122,12 @@ export async function play(clip: ClipDesc, opts: { rate?: number } = {}): Promis
   el.preservesPitch = true
   await new Promise<void>((resolve) => {
     if (!el) return resolve()
+    settle = resolve
     el.onended = () => resolve()
     el.onerror = () => resolve()
     el.play().catch(() => resolve())
   })
+  if (my === token) settle = null
   if (my === token) audioState.playing = ''
 }
 
@@ -131,25 +144,32 @@ export async function playAll(list: ClipDesc[], gapMs = 350, opts: { rate?: numb
   opts.onIndex?.(-1)
 }
 
-/** Download a unit's clips into the service-worker cache for offline use. */
+/**
+ * Download a unit's clips for offline use. Writes into the same Cache Storage bucket the service
+ * worker serves audio from ('pauza-audio'), so it works even before the SW controls the page.
+ */
 export async function prefetchUnit(unit: Unit) {
-  if (!navigator.onLine) return
+  if (!navigator.onLine || !('caches' in window)) return
   const keys = unitClips(unit)
     .map((c) => c.key)
     .filter((k) => audioState.available.has(k))
-  const cache = 'caches' in window ? await caches.open('pauza-audio').catch(() => null) : null
-  audioState.prefetch = { done: 0, total: keys.length, unit: unit.id }
+  const cache = await caches.open('pauza-audio').catch(() => null)
+  if (!cache) return
+  audioState.prefetch = { done: 0, total: keys.length, unit: unit.id, failed: 0 }
   let i = 0
   const worker = async () => {
     while (i < keys.length) {
-      const k = keys[i++]
-      const url = `${BASE}audio/${k}.m4a`
+      const url = new URL(`${BASE}audio/${keys[i++]}.m4a`, location.href).href
       try {
-        if (!(cache && (await cache.match(url)))) await fetch(url)
+        if (!(await cache.match(url))) {
+          const res = await fetch(url, { cache: 'no-store' })
+          if (!res.ok) throw new Error(String(res.status))
+          await cache.put(url, res)
+        }
+        audioState.prefetch.done++
       } catch {
-        /* ignore */
+        audioState.prefetch.failed++
       }
-      audioState.prefetch.done++
     }
   }
   await Promise.all([worker(), worker(), worker(), worker()])

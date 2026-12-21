@@ -209,8 +209,8 @@ export class SessionPlanner {
       return buildStep(chosen.item, this.mode, chosen.s)
     }
 
-    // 3. new items within the daily limit (always allow the first one in a session)
-    if (newToday() < newLimit() || this.stepsDone === 0) {
+    // 3. new items within the daily limit (more on request: "+5" button → addBonusNew)
+    if (newToday() < newLimit()) {
       const skip = new Set(this.pending.map((p) => p.item.id))
       let item = nextNewItem(skip)
       // skip activities that don't fit the remaining time

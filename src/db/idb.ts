@@ -21,22 +21,54 @@ export function openDb(): Promise<IDBDatabase> {
       if (!db.objectStoreNames.contains('packs')) db.createObjectStore('packs', { keyPath: 'id' })
       if (!db.objectStoreNames.contains('audio')) db.createObjectStore('audio')
     }
-    req.onsuccess = () => resolve(req.result)
-    req.onerror = () => reject(req.error)
+    req.onsuccess = () => {
+      const db = req.result
+      db.onversionchange = () => {
+        dbp = null
+        db.close()
+      }
+      db.onclose = () => { dbp = null }
+      resolve(db)
+    }
+    req.onerror = () => {
+      dbp = null
+      reject(req.error)
+    }
   })
   return dbp
 }
 
-function wrap<T>(req: IDBRequest<T>): Promise<T> {
+export function request<T>(req: IDBRequest<T>): Promise<T> {
   return new Promise((resolve, reject) => {
     req.onsuccess = () => resolve(req.result)
     req.onerror = () => reject(req.error)
   })
 }
 
-export async function tx<T>(store: StoreName, mode: IDBTransactionMode, fn: (s: IDBObjectStore) => IDBRequest<T>): Promise<T> {
+export type Stores = (name: StoreName) => IDBObjectStore
+
+/** Await only requests on this transaction inside run. Publish changes after completion. */
+export async function transaction<T>(names: StoreName[], mode: IDBTransactionMode, run: (store: Stores) => T | Promise<T>): Promise<T> {
   const db = await openDb()
-  return wrap(fn(db.transaction(store, mode).objectStore(store)))
+  const t = db.transaction(names, mode)
+  const done = new Promise<void>((resolve, reject) => {
+    t.oncomplete = () => resolve()
+    t.onabort = () => reject(t.error ?? new DOMException('Transaction aborted', 'AbortError'))
+  })
+  try {
+    const value = await run((name) => t.objectStore(name))
+    await done
+    return value
+  } catch (error) {
+    // Synchronous failures (e.g. DataCloneError) do not auto-abort earlier writes.
+    try { t.abort() } catch { /* already aborted */ }
+    await done.catch(() => {})
+    throw error
+  }
+}
+
+export function tx<T>(store: StoreName, mode: IDBTransactionMode, fn: (s: IDBObjectStore) => IDBRequest<T>): Promise<T> {
+  return transaction([store], mode, (s) => request(fn(s(store))))
 }
 
 export const kvGet = <T>(key: string) => tx<T | undefined>('kv', 'readonly', (s) => s.get(key))
@@ -50,18 +82,14 @@ export const getAllKeys = (store: StoreName) => tx<IDBValidKey[]>(store, 'readon
 
 /** Put many values in one transaction. */
 export async function putMany(store: StoreName, values: unknown[] | [IDBValidKey, unknown][], keyed = false): Promise<void> {
-  const db = await openDb()
-  await new Promise<void>((resolve, reject) => {
-    const t = db.transaction(store, 'readwrite')
-    const s = t.objectStore(store)
+  await transaction([store], 'readwrite', (stores) => {
+    const s = stores(store)
     for (const v of values) {
       if (keyed) {
         const [k, val] = v as [IDBValidKey, unknown]
         s.put(val, k)
       } else s.put(v)
     }
-    t.oncomplete = () => resolve()
-    t.onerror = () => reject(t.error)
   })
 }
 

@@ -6,7 +6,7 @@ import { clips } from '../../shared/audio.js'
 import { buildMix, type Segment, type TimelineEntry } from '../audio/mix'
 import { stop as stopAudio } from '../audio/player'
 import { items, orderedCourseUnits, packs, unitItems } from '../content'
-import { logEvent, plan, srs, state } from '../db/store'
+import { holdSessionLock, logEvent, plan, saveMeta, srs, state } from '../db/store'
 import { DAY } from '../engine/srs'
 
 const router = useRouter()
@@ -25,18 +25,32 @@ const phase = ref<'pick' | 'building' | 'play'>('pick')
 const buildProgress = ref({ done: 0, total: 0 })
 const timeline = shallowRef<TimelineEntry[]>([])
 const duration = ref(0)
-const current = ref<TimelineEntry | null>(null)
+const current = shallowRef<TimelineEntry | null>(null)
 const playing = ref(false)
 const pos = ref(0)
 const err = ref('')
 
 const audio = new Audio()
 let url = ''
-const sid = Math.random().toString(36).slice(2, 10)
-let started = false
-let listenedMs = 0
-let lastT = 0
-const logged = new Set<string>()
+let disposed = false
+let buildToken = 0
+
+/** Per-run state: every start() is a separate listening session. */
+interface Run {
+  sid: string
+  program: Program
+  started: boolean
+  finished: boolean
+  listenedMs: number
+  playingSince: number
+  lastT: number
+  logged: Set<string>
+  release: () => void
+  /** end time of each item's last segment: an item counts as listened when playback passes it */
+  itemEnd: Map<string, number>
+}
+let run: Run | null = null
+let cpTimer: ReturnType<typeof setInterval> | undefined
 
 // ---------- building blocks ----------
 const estSec = (text: string, uk = false) => text.length / (uk ? 12 : 14) + 0.4
@@ -45,11 +59,11 @@ function phraseDrill(p: Phrase): [Segment[], number] {
   return [
     [
       { kind: 'clip', clip: clips.phraseUk(p), ...meta },
-      { kind: 'pause', ms: 2600 },
+      { kind: 'pause', ms: 2600, itemId: p.id },
       { kind: 'clip', clip: clips.phraseEn(p), ...meta },
-      { kind: 'pause', ms: 1200 },
+      { kind: 'pause', ms: 1200, itemId: p.id },
       { kind: 'clip', clip: clips.phraseEnAlt(p), ...meta },
-      { kind: 'pause', ms: 1800 },
+      { kind: 'pause', ms: 1800, itemId: p.id },
     ],
     estSec(p.uk, true) + 2 * estSec(p.en) + 5.6,
   ]
@@ -59,11 +73,11 @@ function vocabDrill(v: Vocab): [Segment[], number] {
   return [
     [
       { kind: 'clip', clip: clips.vocabUk(v), ...meta },
-      { kind: 'pause', ms: 2000 },
+      { kind: 'pause', ms: 2000, itemId: v.id },
       { kind: 'clip', clip: clips.vocabEn(v), ...meta },
-      { kind: 'pause', ms: 800 },
+      { kind: 'pause', ms: 800, itemId: v.id },
       { kind: 'clip', clip: clips.vocabExample(v), ...meta },
-      { kind: 'pause', ms: 1600 },
+      { kind: 'pause', ms: 1600, itemId: v.id },
     ],
     estSec(v.uk, true) + estSec(v.en) + estSec(v.example) + 4.4,
   ]
@@ -73,7 +87,7 @@ function dialogueSegs(d: Dialogue): [Segment[], number] {
   const segs: Segment[] = []
   let sec = 2
   for (const l of d.lines) {
-    segs.push({ kind: 'clip', clip: clips.dialogueLine(idx, l), itemId: d.id, label: `${d.speakers[l.s]}: ${l.en}`, sub: l.uk }, { kind: 'pause', ms: 380 })
+    segs.push({ kind: 'clip', clip: clips.dialogueLine(idx, l), itemId: d.id, label: `${d.speakers[l.s]}: ${l.en}`, sub: l.uk }, { kind: 'pause', ms: 380, itemId: d.id })
     sec += estSec(l.en) + 0.4
   }
   segs.push({ kind: 'pause', ms: 2000 })
@@ -83,9 +97,9 @@ function interviewSegs(q: InterviewQ): [Segment[], number] {
   return [
     [
       { kind: 'clip', clip: clips.interviewQ(q), itemId: q.id, label: q.q, sub: 'Подумайте над відповіддю…' },
-      { kind: 'pause', ms: 5000 },
+      { kind: 'pause', ms: 5000, itemId: q.id },
       { kind: 'clip', clip: clips.interviewAnswer(q), itemId: q.id, label: 'Зразок відповіді', sub: q.q },
-      { kind: 'pause', ms: 2200 },
+      { kind: 'pause', ms: 2200, itemId: q.id },
     ],
     estSec(q.q) + estSec(q.answer) + 7.2,
   ]
@@ -160,8 +174,39 @@ function collect(): Segment[] {
 }
 
 // ---------- playback ----------
+function listenedNow(r: Run) {
+  return r.listenedMs + (r.playingSince ? Math.min(Date.now() - r.playingSince, 30 * 60_000) : 0)
+}
+
+function checkpointRun() {
+  const r = run
+  if (!r || !r.started || r.finished) return
+  state.meta.openSession = { sid: r.sid, mode: 'hear', start: Date.now() - listenedNow(r), dur: Math.round(listenedNow(r)), n: r.logged.size, updated: Date.now() }
+  saveMeta()
+}
+
+async function finishRun() {
+  const r = run
+  if (!r || r.finished || !r.started) return
+  r.finished = true
+  r.release()
+  if (r.playingSince) {
+    r.listenedMs = listenedNow(r)
+    r.playingSince = 0
+  }
+  if (cpTimer) clearInterval(cpTimer)
+  await logEvent({ t: Date.now(), type: 'session_end', sid: r.sid, mode: 'hear', dur: Math.round(r.listenedMs), n: r.logged.size, extra: { program: r.program } })
+  if (state.meta.openSession?.sid === r.sid) {
+    state.meta.openSession = undefined
+    await saveMeta()
+  }
+}
+
 async function start() {
   err.value = ''
+  audio.pause()
+  await finishRun()
+  const my = ++buildToken
   phase.value = 'building'
   state.settings.hearMinutes = minutes.value
   const segs = collect()
@@ -172,15 +217,22 @@ async function start() {
   }
   stopAudio()
   const mix = await buildMix(segs, (done, total) => (buildProgress.value = { done, total }))
+  if (disposed || my !== buildToken) return
   if (!mix.timeline.length) {
     err.value = 'Аудіо недоступне офлайн. Під’єднайтеся до інтернету один раз, щоб завантажити його.'
     phase.value = 'pick'
     return
   }
+  if (mix.skipped) err.value = `Пропущено елементів без аудіо: ${mix.skipped}`
   if (url) URL.revokeObjectURL(url)
   url = URL.createObjectURL(mix.blob)
   timeline.value = mix.timeline
   duration.value = mix.duration
+  const itemEnd = new Map<string, number>()
+  for (const e of mix.timeline) if (e.itemId) itemEnd.set(e.itemId, Math.max(itemEnd.get(e.itemId) || 0, e.end))
+  run = { sid: Math.random().toString(36).slice(2, 10), program: program.value, started: false, finished: false, listenedMs: 0, playingSince: 0, lastT: 0, logged: new Set(), itemEnd, release: () => {} }
+  current.value = null
+  pos.value = 0
   audio.src = url
   phase.value = 'play'
   setupMediaSession()
@@ -219,15 +271,36 @@ function jumpItem(dir: 1 | -1) {
   }
 }
 
+const MS_ACTIONS: MediaSessionAction[] = ['play', 'pause', 'seekbackward', 'seekforward', 'nexttrack', 'previoustrack']
 function setupMediaSession() {
   if (!('mediaSession' in navigator)) return
   const ms = navigator.mediaSession
-  ms.setActionHandler('play', () => play())
-  ms.setActionHandler('pause', () => audio.pause())
-  ms.setActionHandler('seekbackward', () => seek(-10))
-  ms.setActionHandler('seekforward', () => seek(10))
-  ms.setActionHandler('nexttrack', () => jumpItem(1))
-  ms.setActionHandler('previoustrack', () => jumpItem(-1))
+  const handlers: Partial<Record<MediaSessionAction, () => void>> = {
+    play: () => play(),
+    pause: () => audio.pause(),
+    seekbackward: () => seek(-10),
+    seekforward: () => seek(10),
+    nexttrack: () => jumpItem(1),
+    previoustrack: () => jumpItem(-1),
+  }
+  for (const a of MS_ACTIONS) {
+    try {
+      ms.setActionHandler(a, handlers[a] || null)
+    } catch {
+      /* unsupported action */
+    }
+  }
+}
+function clearMediaSession() {
+  if (!('mediaSession' in navigator)) return
+  for (const a of MS_ACTIONS) {
+    try {
+      navigator.mediaSession.setActionHandler(a, null)
+    } catch {
+      /* ignore */
+    }
+  }
+  navigator.mediaSession.metadata = null
 }
 
 function updateMeta(e: TimelineEntry | null) {
@@ -242,61 +315,75 @@ function updateMeta(e: TimelineEntry | null) {
 
 audio.addEventListener('play', () => {
   playing.value = true
-  lastT = audio.currentTime
-  if (!started) {
-    started = true
-    logEvent({ t: Date.now(), type: 'session_start', sid, mode: 'hear', extra: { program: program.value, minutes: minutes.value } })
+  const r = run
+  if (!r) return
+  r.lastT = audio.currentTime
+  r.playingSince = Date.now()
+  if (!r.started) {
+    r.started = true
+    r.release = holdSessionLock(r.sid)
+    logEvent({ t: Date.now(), type: 'session_start', sid: r.sid, mode: 'hear', extra: { program: r.program, minutes: minutes.value } })
+    cpTimer = setInterval(checkpointRun, 15_000)
   }
 })
-audio.addEventListener('pause', () => (playing.value = false))
+audio.addEventListener('pause', () => {
+  playing.value = false
+  const r = run
+  if (r?.playingSince) {
+    r.listenedMs = listenedNow(r)
+    r.playingSince = 0
+  }
+  checkpointRun()
+})
+audio.addEventListener('seeking', () => {
+  if (run) run.lastT = -1 // a jump is not "listening through"
+})
 audio.addEventListener('ended', () => {
   playing.value = false
-  finishSession()
+  const r = run
+  if (r) for (const [id] of r.itemEnd) if (!r.logged.has(id) && (r.itemEnd.get(id) || 0) >= duration.value - 0.5 && r.lastT >= 0) markListened(r, id)
+  finishRun()
 })
+function markListened(r: Run, id: string) {
+  r.logged.add(id)
+  logEvent({ t: Date.now(), type: 'listen', sid: r.sid, mode: 'hear', item: id, ex: 'listen' })
+}
 audio.addEventListener('timeupdate', () => {
   const t = audio.currentTime
-  const d = t - lastT
-  if (d > 0 && d < 3) listenedMs += d * 1000
-  lastT = t
+  const r = run
   pos.value = t
+  if (r) {
+    // continuous playback crossed the end of an item's last segment → listened
+    if (r.lastT >= 0 && t > r.lastT && t - r.lastT < 5) for (const [id, end] of r.itemEnd) if (!r.logged.has(id) && r.lastT < end && end <= t) markListened(r, id)
+    r.lastT = t
+  }
   const tl = timeline.value
   const e = tl.find((x) => x.start <= t && t < x.end) || null
   if (e && e !== current.value) {
-    // log the previous item as listened once we move past it
-    const prev = current.value
-    if (prev?.itemId && prev.itemId !== e.itemId && !logged.has(prev.itemId)) {
-      logged.add(prev.itemId)
-      logEvent({ t: Date.now(), type: 'listen', sid, mode: 'hear', item: prev.itemId, ex: 'listen' })
-    }
     current.value = e
     updateMeta(e)
   }
 })
 
-let finished = false
-async function finishSession() {
-  if (finished || !started) return
-  finished = true
-  const last = current.value
-  if (last?.itemId && !logged.has(last.itemId) && audio.ended) {
-    logged.add(last.itemId)
-    await logEvent({ t: Date.now(), type: 'listen', sid, mode: 'hear', item: last.itemId, ex: 'listen' })
-  }
-  await logEvent({ t: Date.now(), type: 'session_end', sid, mode: 'hear', dur: Math.round(listenedMs), n: logged.size, extra: { program: program.value } })
-}
-
 function close() {
   audio.pause()
-  finishSession().then(() => router.push('/'))
+  finishRun().then(() => router.push('/'))
 }
 
+const onPageHide = (e: PageTransitionEvent) => (e.persisted ? checkpointRun() : finishRun())
+window.addEventListener('pagehide', onPageHide)
 onBeforeUnmount(() => {
+  disposed = true
+  buildToken++
+  window.removeEventListener('pagehide', onPageHide)
   audio.pause()
-  finishSession()
+  finishRun()
+  audio.removeAttribute('src')
+  audio.load()
   if (url) URL.revokeObjectURL(url)
-  if ('mediaSession' in navigator) navigator.mediaSession.metadata = null
+  clearMediaSession()
+  if (cpTimer) clearInterval(cpTimer)
 })
-window.addEventListener('pagehide', () => finishSession())
 
 const mmss = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`
 </script>
@@ -351,7 +438,7 @@ const mmss = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).
       </div>
       <p v-if="err" class="note small">{{ err }}</p>
       <div class="bottom">
-        <button class="btn block" @click="audio.pause(); phase = 'pick'">Інша програма</button>
+        <button class="btn block" @click="audio.pause(); finishRun(); phase = 'pick'">Інша програма</button>
       </div>
     </template>
   </div>

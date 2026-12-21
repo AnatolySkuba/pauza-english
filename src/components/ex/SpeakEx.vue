@@ -77,11 +77,11 @@ function gradeOf(): Grade {
 
 function finish() {
   const b = best.value
-  emit('done', { grade: gradeOf(), ms: ms || Date.now() - t0, score: b ? Math.round(b.score * 100) / 100 : 0, heard: b?.heard, extra: { attempts: attempts.value.length } })
+  emit('done', { grade: gradeOf(), ms: ms || Date.now() - t0, score: b ? Math.round(b.score * 100) / 100 : 0, heard: b?.heard, extra: { attempts: attempts.value.length, target: en } })
 }
 
 function selfGrade(ok: boolean) {
-  emit('done', { grade: ok ? 2 : 0, ms: Date.now() - t0, extra: { selfGraded: true } })
+  emit('done', { grade: ok ? 2 : 0, ms: Date.now() - t0, extra: { selfGraded: true, target: en } })
 }
 </script>
 

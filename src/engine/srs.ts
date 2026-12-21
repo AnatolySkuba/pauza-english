@@ -42,26 +42,20 @@ function fuzz(days: number): number {
   return days * (0.95 + Math.random() * 0.1)
 }
 
+/** Answers given more than this before the due time are "early" (practice). */
+const EARLY_TOLERANCE = 90_000
+
 /**
  * Apply a grade. 0 = again, 1 = hard, 2 = good, 3 = easy.
- * Practice reviews (item not due yet) never grow the interval; they only register lapses.
+ * Practice (explicit, or the item is not due yet) never advances learning steps or grows the
+ * interval — a quick string of correct answers must not graduate an item. Failures still count.
  */
-export function review(prev: SrsState, kind: ItemKind, grade: Grade, now: number): SrsState {
+export function review(prev: SrsState, kind: ItemKind, grade: Grade, now: number, opts: { practice?: boolean } = {}): SrsState {
   const s: SrsState = { ...prev, reps: prev.reps + 1, last: now }
   const steps = STEPS[kind]
-  const early = now < prev.due - 5 * MIN && prev.phase === 'review'
+  const early = !!opts.practice || now < prev.due - EARLY_TOLERANCE
 
-  if (early) {
-    if (grade === 0) {
-      s.lapses++
-      s.ease = Math.max(1.3, s.ease - 0.2)
-      s.ivl = Math.max(1, s.ivl * 0.5)
-      s.phase = steps.length ? 'learning' : 'review'
-      s.step = Math.min(1, Math.max(0, steps.length - 1))
-      s.due = steps.length ? now + steps[s.step] * MIN : now + s.ivl * DAY
-    }
-    return s
-  }
+  if (early && grade > 0) return s
 
   if (s.phase === 'learning') {
     if (grade === 0) {

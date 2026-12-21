@@ -65,7 +65,7 @@ const SPOKEN = [
   [/\bi18n\b/g, 'internationalization'], [/\bgRPC\b/g, 'G R P C'], [/\bNx\b/g, 'N X'], [/\bWebSockets\b/g, 'web sockets'],
   [/\bWebSocket\b/g, 'web socket'], [/\bGrowthBook\b/g, 'Growth Book'], [/\bUnoCSS\b/g, 'Uno C S S'], [/\bnpm\b/g, 'N P M'],
   [/\biOS\b/g, 'eye O S'], [/\bOAuth\b/g, 'O Auth'], [/\bJSON\b/g, 'Jason'], [/\bMRs\b/g, 'merge requests'], [/\bMR\b/g, 'merge request'],
-  [/\bPRs\b/g, 'pull requests'], [/\bPR\b/g, 'pull request'], [/\bAPIs\b/g, 'A P Is'], [/\bKPIs\b/g, 'K P Is'],
+  [/\bPRs\b/g, 'pull requests'], [/\bPR\b/g, 'pull request'], [/\bAPIs\b/g, 'A P Is'], [/\bKPIs\b/g, 'K P Is'], [/\bIC(\d)\b/g, 'I C $1'], [/\bSKELAR\b/g, 'Skelar'], [/\bTENTENS\b/g, 'Ten Tens'],
   [/(\d)\s?%/g, '$1 percent'], [/%/g, ' percent'], [/\s&\s/g, ' and '],
 ]
 const KEEP_UPPER = new Set(['I', 'A', 'OK', 'REST', 'SCRUM', 'NASA', 'AND', 'OR', 'NOT'])

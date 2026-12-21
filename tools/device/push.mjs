@@ -30,21 +30,38 @@ try {
     const audioDir = join(ROOT, 'private/audio')
     const keys = unitClips(pack).map((c) => c.key)
     const present = keys.filter((k) => existsSync(join(audioDir, `${k}.m4a`)))
-    await s.evaluate(`window.pauza.importPack(${JSON.stringify(pack)})`)
+    // Limit the encoded CDP expression, including base64 expansion and JSON overhead.
+    const maxBytes = 1_500_000
+    let batch = {}
+    let size = 128
+    let sent = 0
     let bytes = 0
-    for (let i = 0; i < present.length; i += 30) {
-      const map = {}
-      for (const k of present.slice(i, i + 30)) {
-        const buf = readFileSync(join(audioDir, `${k}.m4a`))
-        bytes += buf.length
-        map[k] = buf.toString('base64')
-      }
-      await s.evaluate(`window.pauza.putAudio(${JSON.stringify(map)})`)
-      process.stdout.write(`\r  audio ${Math.min(i + 30, present.length)}/${present.length}`)
+    async function flush() {
+      if (size === 128) return
+      const result = await s.evaluate(`window.pauza.putAudio(${JSON.stringify(batch)})`)
+      if (!result?.ok || result.added !== Object.keys(batch).length) throw new Error('Audio batch not acknowledged')
+      sent += result.added
+      process.stdout.write(`\r  audio ${sent}/${present.length}`)
+      batch = {}
+      size = 128
     }
+    for (const key of present) {
+      const buf = readFileSync(join(audioDir, `${key}.m4a`))
+      const encoded = buf.toString('base64')
+      const length = Buffer.byteLength(JSON.stringify(key)) + encoded.length + 4
+      if (!buf.length || length + 128 > maxBytes) throw new Error(`Empty or oversized audio clip: ${key}`)
+      if (size + length > maxBytes) await flush()
+      batch[key] = encoded
+      size += length
+      bytes += buf.length
+    }
+    await flush()
+    const missing = await s.evaluate(`window.pauza.missingAudio(${JSON.stringify(keys)})`)
+    if (missing.length) throw new Error(`${missing.length} clips missing on device. Generate the audio before installing the pack.`)
+    const installed = await s.evaluate(`window.pauza.importPack(${JSON.stringify(pack)})`)
+    if (!installed?.ok || installed.id !== pack.id) throw new Error('Pack installation not acknowledged')
     const sum = await s.evaluate('window.pauza.summary()')
-    console.log(`\n✓ pack "${pack.id}" (${pack.phrases.length} phrases, ${pack.interview.length} questions) + ${present.length}/${keys.length} clips (${(bytes / 1e6).toFixed(1)} MB) installed. Phone: ${JSON.stringify(sum)}`)
-    if (present.length < keys.length) console.log('  some clips are missing — run: node tools/tts/generate.mjs --personal')
+    console.log(`\n✓ pack "${pack.id}" (${pack.phrases.length} phrases, ${pack.interview?.length ?? 0} questions) + ${keys.length} clips (${(bytes / 1e6).toFixed(1)} MB) installed. Phone: ${JSON.stringify(sum)}`)
   }
 } finally {
   s.close()

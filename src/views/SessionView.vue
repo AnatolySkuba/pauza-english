@@ -3,7 +3,7 @@ import { computed, onBeforeUnmount, onMounted, ref, shallowRef } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import type { ExResult, Mode } from '../types'
 import { SessionPlanner, type Step } from '../engine/session'
-import { addBonusNew, grade, introduce, logEvent, newLimit, newToday, saveMeta, srs, state } from '../db/store'
+import { addBonusNew, grade, holdSessionLock, introduce, logEvent, newLimit, newToday, saveMeta, srs, state } from '../db/store'
 import { stop as stopAudio } from '../audio/player'
 import { MODES } from '../modes'
 import IntroCard from '../components/ex/IntroCard.vue'
@@ -75,7 +75,8 @@ function tick() {
 }
 
 function checkpoint() {
-  state.meta.openSession = { sid, mode: mode.value, start: startTs, dur: activeMs.value, n: counts.value.n }
+  if (ended) return
+  state.meta.openSession = { sid, mode: mode.value, start: startTs, dur: activeMs.value, n: counts.value.n, updated: Date.now() }
   saveMeta()
 }
 
@@ -87,6 +88,7 @@ function onVisibility() {
 }
 
 const startTs = Date.now()
+let releaseLock = () => {}
 
 function nextStep() {
   const s = planner.next(remaining.value)
@@ -95,41 +97,53 @@ function nextStep() {
   if (!s) phase.value = counts.value.n ? 'summary' : 'empty'
 }
 
+let busy = false
 async function onDone(r: ExResult) {
   const s = step.value
-  if (!s) return
-  tick()
-  const item = s.item
-  if (s.ex === 'intro' || s.ex === 'grammar_intro') {
-    await introduce(item, mode.value, sid, s.ex)
-    counts.value.intro++
-  } else if (!r.skipped && r.grade !== undefined) {
-    if (!srs.has(item.id)) {
+  if (!s || busy || ended) return
+  busy = true
+  try {
+    stopAudio()
+    tick()
+    if (r.switchMode && r.switchMode !== mode.value) {
+      // a new route remounts this view (App keys router-view by path): this session ends, a new one starts
+      router.replace(`/session/${r.switchMode}`)
+      return
+    }
+    const item = s.item
+    if (s.ex === 'intro' || s.ex === 'grammar_intro') {
       await introduce(item, mode.value, sid, s.ex)
       counts.value.intro++
+    } else if (!r.skipped && r.grade !== undefined) {
+      if (!srs.has(item.id)) {
+        await introduce(item, mode.value, sid, 'intro')
+        counts.value.intro++
+      }
+      await grade(
+        item,
+        r.grade,
+        mode.value,
+        sid,
+        s.ex,
+        { ms: r.ms, score: r.score, heard: r.heard, extra: { ...(r.extra || {}) } },
+        { practice: !!s.practice },
+      )
+      counts.value.graded++
+      counts.value.score += r.grade >= 2 ? 1 : r.grade === 1 ? 0.5 : 0
     }
-    await grade(item, r.grade, mode.value, sid, s.ex, {
-      ms: r.ms,
-      score: r.score,
-      heard: r.heard,
-      extra: { ...(r.extra || {}), ...(s.practice ? { practice: true } : {}) },
-    })
-    counts.value.graded++
-    counts.value.score += r.grade >= 2 ? 1 : r.grade === 1 ? 0.5 : 0
+    if (ended) return
+    counts.value.n++
+    planner.done(s)
+    checkpoint()
+    if (remaining.value <= 0) {
+      phase.value = 'summary'
+      step.value = null
+    } else nextStep()
+  } catch (e) {
+    toast.value = `Не вдалося зберегти відповідь: ${String((e as Error)?.message || e)}`
+  } finally {
+    busy = false
   }
-  counts.value.n++
-  planner.done(s)
-  if (r.switchMode && r.switchMode !== mode.value) {
-    mode.value = r.switchMode
-    planner.mode = r.switchMode
-    router.replace({ path: `/session/${r.switchMode}`, query: route.query })
-  }
-  checkpoint()
-  if (remaining.value <= 0) {
-    stopAudio()
-    phase.value = 'summary'
-    step.value = null
-  } else nextStep()
 }
 
 async function moreNew() {
@@ -146,13 +160,14 @@ function more() {
 async function endSession() {
   if (ended) return
   ended = true
+  releaseLock()
   tick()
   clearInterval(timer)
   stopAudio()
   if (counts.value.n > 0 || activeMs.value > 10_000) {
     await logEvent({ t: Date.now(), type: 'session_end', sid, mode: mode.value, dur: activeMs.value, n: counts.value.n, extra: { graded: counts.value.graded, intro: counts.value.intro } })
   }
-  state.meta.openSession = undefined
+  if (state.meta.openSession?.sid === sid) state.meta.openSession = undefined
   await saveMeta()
 }
 
@@ -160,17 +175,33 @@ function close() {
   endSession().then(() => router.push('/'))
 }
 
+/** bfcache: a persisted pagehide may come back — only checkpoint; a real unload ends the session. */
+function onPageHide(e: PageTransitionEvent) {
+  if (e.persisted) checkpoint()
+  else endSession()
+}
+function onPageShow(e: PageTransitionEvent) {
+  if (e.persisted) lastTick = Date.now()
+}
+
+const toast = ref('')
+let disposed = false
 onMounted(async () => {
-  await logEvent({ t: startTs, type: 'session_start', sid, mode: mode.value, extra: focusIds.length ? { focus: focusIds.length } : undefined })
-  timer = setInterval(tick, 1000)
+  if (initial === 'hear') return
+  releaseLock = holdSessionLock(sid)
   document.addEventListener('visibilitychange', onVisibility)
-  window.addEventListener('pagehide', endSession)
-  nextStep()
+  window.addEventListener('pagehide', onPageHide)
+  window.addEventListener('pageshow', onPageShow)
+  timer = setInterval(tick, 1000)
+  await logEvent({ t: startTs, type: 'session_start', sid, mode: mode.value, extra: focusIds.length ? { focus: focusIds.length } : undefined })
+  if (!disposed) nextStep()
 })
 onBeforeUnmount(() => {
+  disposed = true
   document.removeEventListener('visibilitychange', onVisibility)
-  window.removeEventListener('pagehide', endSession)
-  endSession()
+  window.removeEventListener('pagehide', onPageHide)
+  window.removeEventListener('pageshow', onPageShow)
+  if (initial !== 'hear') endSession()
 })
 
 const mm = (ms: number) => `${Math.floor(ms / 60000)}:${String(Math.floor((ms % 60000) / 1000)).padStart(2, '0')}`
@@ -185,6 +216,7 @@ const mm = (ms: number) => `${Math.floor(ms / 60000)}:${String(Math.floor((ms % 
       </div>
       <span class="small muted">{{ MODES[mode].icon }} {{ mm(remaining) }}</span>
     </div>
+    <div v-if="toast" class="toast small">{{ toast }}</div>
     <div v-if="step?.practice" class="small muted">Додаткова практика — нових фраз на сьогодні досить 👍</div>
 
     <template v-if="phase === 'run' && step && component">
@@ -207,9 +239,14 @@ const mm = (ms: number) => `${Math.floor(ms / 60000)}:${String(Math.floor((ms % 
 
     <template v-else-if="phase === 'empty'">
       <div class="card center">
-        <p>Немає вправ для цього режиму. Перевірте, чи завантажені уроки.</p>
+        <div style="font-size: 2.2rem">✅</div>
+        <p v-if="newToday() >= newLimit()">На зараз усе повторено, і денний ліміт нових фраз вичерпано.</p>
+        <p v-else>Немає вправ для цього режиму.</p>
       </div>
-      <div class="bottom"><button class="btn block" @click="close">На головну</button></div>
+      <div class="bottom">
+        <button v-if="newToday() >= newLimit()" class="btn primary block" @click="moreNew">+5 нових фраз на сьогодні</button>
+        <button class="btn block" @click="close">На головну</button>
+      </div>
     </template>
   </div>
 </template>

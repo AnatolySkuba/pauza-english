@@ -64,7 +64,7 @@ const weak = computed(() =>
 
 const units = computed(() =>
   allUnits().map((u) => {
-    const list = unitItems.value.get(u.id) || []
+    const list = (unitItems.value.get(u.id) || []).filter((it) => it.kind !== 'grammarIntro')
     const r = summary.value.units[u.id]
     return { u, total: list.length, introduced: r?.introduced || 0, mature: r?.mature || 0 }
   }),
@@ -81,14 +81,15 @@ async function doExport() {
     try {
       await navigator.share({ files: [file], title: name })
       return
-    } catch {
-      /* cancelled: fall back to download */
+    } catch (e) {
+      if ((e as DOMException)?.name === 'AbortError') return // the learner cancelled — don't download
     }
   }
   const a = document.createElement('a')
   a.href = URL.createObjectURL(blob)
   a.download = name
   a.click()
+  setTimeout(() => URL.revokeObjectURL(a.href), 10_000)
 }
 const pct = (x: number | null) => (x === null ? '—' : `${Math.round(x * 100)}%`)
 </script>

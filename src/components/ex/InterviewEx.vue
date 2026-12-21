@@ -67,7 +67,10 @@ async function toggleMic() {
   const r = await rec.result
   listening.value = false
   if (r.alternatives.length) transcript.value = r.alternatives[0]
-  else if (!transcript.value) error.value = speechErrorUk(r.error)
+  if (!transcript.value) {
+    error.value = speechErrorUk(r.error)
+    return // stay on the question: the learner can retry or reveal the model answer
+  }
   revealed.value = true
 }
 

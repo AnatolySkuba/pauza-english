@@ -28,10 +28,8 @@ export function dailyActivity(events) {
       if (e.mode) d.byMode[e.mode] = (d.byMode[e.mode] || 0) + ms
       d.sessions++
     } else if (e.type === 'answer') {
-      if (e.ex === 'intro' || e.grade === undefined) {
-        if (e.ex === 'intro') d.newItems++
-        continue
-      }
+      if (e.ex === 'intro') d.newItems++
+      if (e.ex === 'intro' || e.grade === undefined) continue
       d.answers++
       d.score += gradeScore(e.grade)
     }
@@ -104,7 +102,8 @@ export function weakItems(events, srsById, limit = 15) {
   const list = []
   for (const h of hist.values()) {
     const s = srsById.get(h.id)
-    const lapses = s?.lapses ?? 0
+    if (!s || h.id.endsWith('.g')) continue
+    const lapses = s.lapses ?? 0
     if (h.n >= 2 && (lapses >= 2 || h.recentAccuracy < 0.6 || h.fails >= 3)) list.push({ ...h, lapses, ease: s?.ease ?? 2.5 })
   }
   return list.sort((a, b) => b.lapses - a.lapses || a.recentAccuracy - b.recentAccuracy || b.fails - a.fails).slice(0, limit)
@@ -139,7 +138,7 @@ export function missedWords(events, textOf, normWords, limit = 20) {
   const counts = new Map()
   for (const e of events) {
     if (e.type !== 'answer' || !e.heard || !e.item || (e.ex !== 'shadow' && e.ex !== 'speak_translate')) continue
-    const target = textOf(e.item)
+    const target = e.extra?.target || textOf(e.item)
     if (!target) continue
     const heard = new Set(normWords(e.heard))
     for (const w of new Set(normWords(target))) if (w.length > 2 && !heard.has(w)) counts.set(w, (counts.get(w) || 0) + 1)

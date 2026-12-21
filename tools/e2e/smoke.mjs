@@ -22,7 +22,7 @@ let ok = true
 const errors = []
 try {
   let ver
-  for (let i = 0; i < 40 && !ver; i++) {
+  for (let i = 0; i < 160 && !ver; i++) {
     ver = await fetch(`http://127.0.0.1:${PORT}/json/version`).then((r) => r.json()).catch(() => null)
     if (!ver) await sleep(250)
   }

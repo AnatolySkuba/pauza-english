@@ -8,6 +8,11 @@ import { audioState } from '../audio/player'
 const router = useRouter()
 const confirmReset = ref(0)
 
+function setNew(v: string) {
+  const n = Math.round(Number(v))
+  state.settings.newPerDay = Number.isFinite(n) ? Math.min(60, Math.max(0, n)) : state.settings.newPerDay
+}
+
 async function reset() {
   if (confirmReset.value < 2) {
     confirmReset.value++
@@ -35,7 +40,7 @@ async function reset() {
       </label>
       <label class="li">
         <span style="flex: 1">Нових елементів на день</span>
-        <input v-model.number="state.settings.newPerDay" type="number" min="0" max="60" style="width: 80px" />
+        <input :value="state.settings.newPerDay" type="number" min="0" max="60" inputmode="numeric" style="width: 80px" @change="setNew(($event.target as HTMLInputElement).value)" />
       </label>
       <label class="li">
         <span style="flex: 1">Автоматично програвати аудіо</span>

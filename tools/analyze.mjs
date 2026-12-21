@@ -5,7 +5,7 @@
 import { readFileSync, readdirSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
 import { join, dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { accuracyByExercise, dailyActivity, dayKey, DAY_MS, gradeScore, itemHistory, missedWords, srsSummary, streak, weakItems } from '../shared/stats.js'
+import { accuracyByExercise, dailyActivity, dayKey, DAY_MS, gradeScore, missedWords, srsSummary, streak, weakItems } from '../shared/stats.js'
 import { normWords } from '../shared/text.js'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
@@ -16,8 +16,8 @@ if (!existsSync(file)) {
 }
 const data = JSON.parse(readFileSync(file, 'utf8'))
 const events = data.events || []
-const srsList = (data.srs || []).filter((s) => !s.id.endsWith('.g'))
-const srsById = new Map(srsList.map((s) => [s.id, s]))
+const plan = data.plan || {}
+const suspended = new Set(plan.suspend || [])
 const now = Date.now()
 
 // ---------- content index ----------
@@ -26,7 +26,7 @@ const units = readdirSync(join(ROOT, 'content/units'))
   .sort()
   .map((f) => JSON.parse(readFileSync(join(ROOT, 'content/units', f), 'utf8')))
 const personalPath = join(ROOT, 'private/personal-pack.json')
-if (existsSync(personalPath)) units.unshift(JSON.parse(readFileSync(personalPath, 'utf8')))
+if ((!data.packs || data.packs.some((p) => p.id === 'me')) && existsSync(personalPath)) units.unshift(JSON.parse(readFileSync(personalPath, 'utf8')))
 const info = new Map()
 for (const u of units) {
   for (const p of u.phrases) info.set(p.id, { unit: u.id, kind: 'phrase', text: p.en, uk: p.uk })
@@ -37,7 +37,11 @@ for (const u of units) {
 }
 const unitOf = (id) => info.get(id)?.unit ?? id.split('.')[0]
 const textOf = (id) => info.get(id)?.text
-const totals = Object.fromEntries(units.map((u) => [u.id, u.phrases.length + u.vocab.length + (u.grammar?.exercises.length || 0) + u.dialogues.length + u.interview.length]))
+const active = (id) => info.has(id) && !id.endsWith('.g') && !suspended.has(id)
+const srsList = (data.srs || []).filter((s) => active(s.id))
+const srsById = new Map(srsList.map((s) => [s.id, s]))
+const totals = Object.fromEntries(units.map((u) => [u.id, 0]))
+for (const [id, item] of info) if (active(id)) totals[item.unit]++
 
 // ---------- metrics ----------
 const daily = dailyActivity(events)
@@ -53,7 +57,6 @@ const summary = srsSummary(srsList, unitOf, now)
 const acc7 = accuracyByExercise(events, now - 7 * DAY_MS)
 const accPrev = accuracyByExercise(events, now - 14 * DAY_MS, now - 7 * DAY_MS)
 const accAll = accuracyByExercise(events)
-const hist = itemHistory(events)
 const weak = weakItems(events, srsById, 25)
 const missed = missedWords(events, textOf, normWords, 25)
 
@@ -114,16 +117,17 @@ for (const e of events) if (e.type === 'session_start') hours[new Date(e.t).getH
 
 // ---------- recommendations ----------
 const recs = []
-const plan = data.plan || {}
-const suggestedPlan = { newPerDay: plan.newPerDay ?? 12, focus: [], suspend: [] }
+const planned = plan.newPerDay ?? data.settings?.newPerDay ?? 12
+const limit = Math.min(planned, data.settings?.newPerDay ?? planned)
+const suggestedPlan = { newPerDay: limit === 0 ? 0 : planned, focus: [], suspend: [...suspended] }
 const avg7 = sum(last7, (d) => d.ms) / 7 / 60000
 if (avg7 < 5) recs.push(`Середня практика за 7 днів — ${avg7.toFixed(1)} хв/день. Ціль — 15–25 хв (замість Instagram). Спробуйте сесії по 2 хв і режим 🎧 у дорозі.`)
-if (retention !== null && reviewAnswers.length >= 20) {
+if (limit > 0 && retention !== null && reviewAnswers.length >= 20) {
   if (retention < 0.8) {
-    suggestedPlan.newPerDay = Math.max(5, Math.round((plan.newPerDay ?? 12) * 0.75))
-    recs.push(`Утримання на повтореннях ${pct(retention)} (< 80%): забагато нового. Зменшити newPerDay до ${suggestedPlan.newPerDay}.`)
-  } else if (retention > 0.92 && summary.total.due < 30 && new7 >= (plan.newPerDay ?? 12) * 4) {
-    suggestedPlan.newPerDay = Math.min(30, Math.round((plan.newPerDay ?? 12) * 1.25))
+    suggestedPlan.newPerDay = Math.min(limit, Math.max(5, Math.round(limit * 0.75)))
+    if (suggestedPlan.newPerDay < planned) recs.push(`Утримання на повтореннях ${pct(retention)} (< 80%): забагато нового. Зменшити newPerDay до ${suggestedPlan.newPerDay}.`)
+  } else if (planned < 30 && retention > 0.92 && summary.total.due < 30 && new7 >= planned * 4) {
+    suggestedPlan.newPerDay = Math.min(30, Math.round(planned * 1.25))
     recs.push(`Утримання ${pct(retention)} — дуже добре, можна пришвидшитись: newPerDay → ${suggestedPlan.newPerDay}.`)
   }
 }
@@ -142,8 +146,8 @@ if (!recs.length) recs.push('Все йде добре — продовжуйте
 
 // ---------- report ----------
 const date = new Date().toISOString().slice(0, 10)
-const first = events.length ? new Date(Math.min(...events.map((e) => e.t))) : null
-const lastT = events.length ? new Date(Math.max(...events.map((e) => e.t))) : null
+const first = events.length ? new Date(events.reduce((min, e) => Math.min(min, e.t), Infinity)) : null
+const lastT = events.length ? new Date(events.reduce((max, e) => Math.max(max, e.t), -Infinity)) : null
 const L = []
 L.push(`# Pauza — звіт про прогрес (${date})`, '')
 L.push(`Дані: \`${file.replace(ROOT + '/', '')}\` · експорт ${data.exportedAt} · застосунок v${data.version} · період ${first?.toLocaleDateString('uk-UA') ?? '—'} – ${lastT?.toLocaleDateString('uk-UA') ?? '—'}`, '')
@@ -185,7 +189,7 @@ if (missed.length) L.push('', `Часто пропущені/нерозпізн�
 const worst = [...speech].sort((a, b) => a.score - b.score).slice(0, 8)
 if (worst.length) {
   L.push('', 'Найгірші спроби:')
-  for (const e of worst) L.push(`- ${e.item}: «${textOf(e.item)}» → почуто «${e.heard}» (${pct(e.score)})`)
+  for (const e of worst) L.push(`- ${e.item}: «${e.extra?.target || textOf(e.item)}» → почуто «${e.heard}» (${pct(e.score)})`)
 }
 
 L.push('', '## Співбесіда', '')
@@ -234,4 +238,3 @@ const machine = {
 writeFileSync(join(outDir, `summary-${date}.json`), JSON.stringify(machine, null, 2))
 console.log(md)
 console.log(`\n→ reports/report-${date}.md, reports/summary-${date}.json`)
-void hist

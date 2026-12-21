@@ -5,7 +5,7 @@ import { clipBlob } from './player'
 
 export type Segment =
   | { kind: 'clip'; clip: ClipDesc; itemId?: string; label?: string; sub?: string }
-  | { kind: 'pause'; ms: number }
+  | { kind: 'pause'; ms: number; itemId?: string }
 
 export interface TimelineEntry {
   start: number
@@ -40,6 +40,11 @@ export async function buildMix(segments: Segment[], onProgress?: (done: number, 
   }
   await Promise.all([worker(), worker(), worker()])
 
+  // an item whose clips did not all decode is dropped as a whole (no half drills / silent gaps)
+  const broken = new Set<string>()
+  for (const s of segments) if (s.kind === 'clip' && s.itemId && !decoded.has(s.clip.key)) broken.add(s.itemId)
+  segments = segments.filter((s) => !(s.itemId && broken.has(s.itemId)))
+
   // assemble
   const parts: Float32Array[] = []
   const timeline: TimelineEntry[] = []
@@ -61,7 +66,7 @@ export async function buildMix(segments: Segment[], onProgress?: (done: number, 
     total += pcm.length
     lastWasPause = false
   }
-  return { blob: encodeWav(parts, total), duration: total / RATE, timeline }
+  return { blob: encodeWav(parts, total), duration: total / RATE, timeline, skipped: broken.size }
 }
 
 function encodeWav(parts: Float32Array[], total: number): Blob {
