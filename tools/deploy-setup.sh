@@ -30,7 +30,8 @@ git remote get-url origin >/dev/null 2>&1 || git remote add origin "https://gith
 gh api -X POST "repos/$OWNER/$REPO/pages" -f build_type=workflow >/dev/null 2>&1 \
   || gh api -X PUT "repos/$OWNER/$REPO/pages" -f build_type=workflow >/dev/null 2>&1 || true
 
-git push -u origin main
+# authenticate this push through gh without touching the global git config
+git -c credential.helper= -c "credential.helper=!gh auth git-credential" push -u origin main
 sleep 8
 RUN=$(gh run list --repo "$OWNER/$REPO" --workflow deploy.yml --limit 1 --json databaseId -q '.[0].databaseId')
 gh run watch "$RUN" --repo "$OWNER/$REPO" --exit-status

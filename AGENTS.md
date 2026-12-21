@@ -22,4 +22,4 @@ UI language: Ukrainian. Content language: English with Ukrainian translations.
 - Keep `public/audio/index.json` in sync (the generator rewrites it).
 - Before committing: `npm run validate && npm test && npm run build`.
 - The learner's progress analysis + lesson adjustment procedure: `docs/WORKFLOW.md`.
-- Ukrainian first-person past tense in translations currently uses masculine forms; ask the learner before changing.
+- Ukrainian first-person past tense in translations uses masculine forms (confirmed by the learner) — keep them in new content.
