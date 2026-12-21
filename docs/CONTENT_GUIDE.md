@@ -144,7 +144,8 @@ stories with real details belong only in `private/personal-pack.json`.
    are fine and natural in speech (*I've, we're, didn't*). Avoid idioms that are rare or regional.
 3. **Ukrainian**: natural modern Ukrainian, not a word-by-word calque. Established IT anglicisms are
    fine (фронтенд, реліз, пул-реквест/мердж-реквест, деплой, фіча, тести). **No Russian, no surzhyk.**
-   Use the apostrophe ' in Ukrainian words (інтерв'ю, п'ять).
+   Use the apostrophe ' in Ukrainian words (інтерв'ю, п'ять). First-person past tense: masculine forms
+   (я працював, перейшов) — confirmed by the learner.
 4. **Grammar explanations**: in Ukrainian, short, practical, with IT examples; mention the typical
    mistakes Ukrainian speakers make (e.g. *I work here since 2023* → *I've worked here since 2023*).
 5. **Interview answers**: realistic, confident but humble, concrete (what *I* did, result, numbers in a
