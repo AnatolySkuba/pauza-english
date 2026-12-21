@@ -1,0 +1,194 @@
+{
+  "id": "u01",
+  "order": 1,
+  "title": "Tell me about yourself",
+  "titleUk": "Розкажіть про себе",
+  "level": "B1",
+  "goalsUk": [
+    "Коротко й упевнено представитися: роль, досвід, тип компанії, основний стек",
+    "Розповідати, над чим ви працюєте зараз і як довго",
+    "Пояснювати, яку роль і команду ви шукаєте",
+    "Правильно обирати Present Simple, Present Continuous і Present Perfect (Continuous), коли говорите про кар'єру"
+  ],
+
+  "phrases": [
+    { "id": "u01.p01", "en": "I'm a frontend engineer with about three years of experience.", "uk": "Я фронтенд-інженер, маю близько трьох років досвіду.", "tags": ["present-simple"] },
+    { "id": "u01.p02", "en": "I work at a product company that builds a subscription app.", "uk": "Я працюю в продуктовій компанії, яка розробляє застосунок за підпискою.", "noteUk": "work at — у компанії, work on — над проєктом, work with — з інструментом", "tags": ["present-simple"] },
+    { "id": "u01.p03", "en": "I've been working there for a little over two years.", "uk": "Я працюю там трохи більше ніж два роки.", "noteUk": "«працюю вже два роки» — не Present Simple, а I've been working … for two years", "tags": ["present-perfect-continuous"] },
+    { "id": "u01.p04", "en": "My main stack is Vue, TypeScript and Pinia.", "uk": "Мій основний стек — Vue, TypeScript і Pinia.", "tags": ["present-simple"] },
+    { "id": "u01.p05", "en": "I work mostly with Vue, but I've used React on a couple of projects.", "uk": "Я працюю переважно з Vue, але використовував React у кількох проєктах.", "tags": ["present-simple", "present-perfect"] },
+    { "id": "u01.p06", "en": "Right now I'm working on the checkout flow for our web app.", "uk": "Зараз я працюю над процесом оформлення покупки в нашому вебзастосунку.", "tags": ["present-continuous"] },
+    { "id": "u01.p07", "en": "Currently, I'm focusing on performance and Core Web Vitals.", "uk": "Зараз я зосереджуюся на продуктивності та Core Web Vitals.", "tags": ["present-continuous"] },
+    { "id": "u01.p08", "en": "I mostly work on the customer-facing part of the product.", "uk": "Здебільшого я працюю над клієнтською частиною продукту.", "tags": ["present-simple"] },
+    { "id": "u01.p09", "en": "I've worked on payments, notifications and the in-app chat.", "uk": "Я працював над платежами, сповіщеннями та чатом у застосунку.", "noteUk": "досвід без конкретної дати — Present Perfect", "tags": ["present-perfect"] },
+    { "id": "u01.p10", "en": "I switched to software engineering about three years ago.", "uk": "Я перейшов у розробку програмного забезпечення приблизно три роки тому.", "noteUk": "ago — завжди Past Simple", "tags": ["past-simple"] },
+    { "id": "u01.p11", "en": "Before that, I worked in a completely different field.", "uk": "До цього я працював у зовсім іншій сфері.", "tags": ["past-simple"] },
+    { "id": "u01.p12", "en": "My background is in business, so I naturally think about users and business goals.", "uk": "Мій попередній досвід — у бізнесі, тож я природно думаю про користувачів і бізнес-цілі." },
+    { "id": "u01.p13", "en": "I enjoy building interfaces that are fast and easy to use.", "uk": "Мені подобається створювати інтерфейси, які працюють швидко й зручні у використанні.", "tags": ["present-simple"] },
+    { "id": "u01.p14", "en": "I'm part of a cross-functional team of about eight people.", "uk": "Я працюю в кросфункціональній команді приблизно з восьми людей." },
+    { "id": "u01.p15", "en": "These days I'm also doing a lot of code review.", "uk": "Останнім часом я також багато роблю код-рев'ю.", "tags": ["present-continuous"] },
+    { "id": "u01.p16", "en": "I've recently started working with AI coding agents.", "uk": "Нещодавно я почав працювати з AI-агентами для програмування.", "tags": ["present-perfect"] },
+    { "id": "u01.p17", "en": "I'm currently looking for a role in an international team.", "uk": "Зараз я шукаю роль у міжнародній команді.", "tags": ["present-continuous"] },
+    { "id": "u01.p18", "en": "I'm looking for a position where I can grow into a senior engineer.", "uk": "Я шукаю позицію, де зможу вирости до рівня senior.", "noteUk": "grow into — дорости до (ролі)", "tags": ["present-continuous"] },
+    { "id": "u01.p19", "en": "I'd like to work on a product with real users and a strong engineering culture.", "uk": "Я хотів би працювати над продуктом із реальними користувачами та сильною інженерною культурою." },
+    { "id": "u01.p20", "en": "In short, I'm a frontend engineer who cares about product and quality.", "uk": "Коротко кажучи, я фронтенд-інженер, якому важливі продукт і якість." },
+    { "id": "u01.p21", "en": "Let me give you a quick overview of my background.", "uk": "Дозвольте коротко розповісти про свій професійний досвід." },
+    { "id": "u01.p22", "en": "I'll start with my current role and then go back a bit.", "uk": "Почну з поточної ролі, а потім трохи повернуся в минуле." },
+    { "id": "u01.p23", "en": "So that's a quick summary of where I am now.", "uk": "Отже, це короткий підсумок того, де я зараз." },
+    { "id": "u01.p24", "en": "I've been learning English more seriously over the past year.", "uk": "Останній рік я вчу англійську серйозніше, ніж раніше.", "tags": ["present-perfect-continuous"] },
+    { "id": "u01.p25", "en": "I've been on the same product team since I joined.", "uk": "Відколи я прийшов у компанію, я працюю в одній і тій самій продуктовій команді.", "noteUk": "since + момент у минулому → Present Perfect", "tags": ["present-perfect"] },
+    { "id": "u01.p26", "en": "What I like most about my job is solving real user problems.", "uk": "Найбільше в моїй роботі мені подобається розв'язувати реальні проблеми користувачів." },
+    { "id": "u01.p27", "en": "I'm not looking for a big change in stack, but I'm open to React.", "uk": "Я не шукаю кардинальної зміни стеку, але відкритий до React.", "tags": ["present-continuous"] },
+    { "id": "u01.p28", "en": "I've worked fully remotely for the last two years.", "uk": "Останні два роки я працюю повністю віддалено.", "noteUk": "for the last two years → Present Perfect, хоча українською — теперішній час", "tags": ["present-perfect"] },
+    { "id": "u01.p29", "en": "Is that enough detail, or would you like me to expand on anything?", "uk": "Цього достатньо, чи розповісти про щось детальніше?", "noteUk": "expand on something — розповісти детальніше про щось" },
+    { "id": "u01.p30", "en": "I'm happy to talk more about any of these projects.", "uk": "Охоче розповім детальніше про будь-який із цих проєктів." }
+  ],
+
+  "vocab": [
+    { "id": "u01.v01", "en": "background", "uk": "професійний досвід, освіта й попередня робота", "example": "Could you walk me through your background?", "exampleUk": "Чи могли б ви розповісти про свій професійний шлях?" },
+    { "id": "u01.v02", "en": "walk someone through", "uk": "послідовно розповісти, крок за кроком пояснити", "example": "Let me walk you through my last two roles.", "exampleUk": "Дозвольте послідовно розповісти про дві мої останні ролі." },
+    { "id": "u01.v03", "en": "product company", "uk": "продуктова компанія (розробляє власний продукт)", "example": "I've always worked at product companies, not agencies.", "exampleUk": "Я завжди працював у продуктових компаніях, а не в агенціях." },
+    { "id": "u01.v04", "en": "customer-facing", "uk": "клієнтський, той, що бачать і використовують користувачі", "example": "Most of my work is on customer-facing features.", "exampleUk": "Більшість моєї роботи — це фічі, якими користуються клієнти." },
+    { "id": "u01.v05", "en": "hands-on experience", "uk": "практичний досвід", "example": "I have hands-on experience with TypeScript and end-to-end testing.", "exampleUk": "Я маю практичний досвід із TypeScript і наскрізним тестуванням." },
+    { "id": "u01.v06", "en": "career switch", "uk": "зміна професії, перехід в іншу сферу", "example": "My career switch into tech took about a year of study.", "exampleUk": "Перехід у сферу технологій зайняв у мене близько року навчання." },
+    { "id": "u01.v07", "en": "currently", "uk": "наразі, зараз", "example": "I'm currently working on a new onboarding flow.", "exampleUk": "Наразі я працюю над новим онбордингом." },
+    { "id": "u01.v08", "en": "mid-level", "uk": "середнього рівня (middle)", "example": "I see myself as a strong mid-level engineer.", "exampleUk": "Я вважаю себе сильним інженером рівня middle." },
+    { "id": "u01.v09", "en": "grow into", "uk": "дорости до (ролі, посади)", "example": "I want to grow into a senior role in the next two years.", "exampleUk": "Я хочу дорости до рівня senior за наступні два роки." },
+    { "id": "u01.v10", "en": "side project", "uk": "власний проєкт поза основною роботою, пет-проєкт", "example": "I built a small side project to learn server-side rendering.", "exampleUk": "Я зробив невеликий пет-проєкт, щоб розібратися з рендерингом на сервері." },
+    { "id": "u01.v11", "en": "in short", "uk": "коротко кажучи", "example": "In short, I build fast and reliable interfaces.", "exampleUk": "Коротко кажучи, я створюю швидкі та надійні інтерфейси." },
+    { "id": "u01.v12", "en": "focus on", "uk": "зосереджуватися на", "example": "This quarter our team is focusing on retention.", "exampleUk": "Цього кварталу наша команда зосереджується на утриманні користувачів." }
+  ],
+
+  "grammar": {
+    "id": "u01.g",
+    "title": "Present tenses for talking about your career",
+    "titleUk": "Теперішні часи, коли говоримо про кар'єру",
+    "explanationUk": "Коли ви розповідаєте про себе, вам потрібні кілька часів, хоча українською все звучить у теперішньому.\n\n**Present Simple** — факти й постійна ситуація: *I work at a product company. I build the customer-facing part.*\n\n**Present Continuous** — те, що відбувається зараз або в цей період: *Right now I'm working on the checkout flow. I'm looking for a new role.*\n\n**Present Perfect** — досвід без конкретної дати і результат, важливий зараз: *I've worked with React. I've used Storybook on two projects.* Якщо є точний час у минулому (*last year, in 2022, two years ago*), потрібен Past Simple: *I joined the team two years ago.*\n\n**Present Perfect Continuous** — дія почалася в минулому і триває досі, часто з *for* (скільки часу) і *since* (з якого моменту): *I've been working there for two years. I've been using TypeScript since 2023.*\n\nТипові помилки українськомовних:\n- *I work here since 2023* → **I've been working here since 2023**\n- *I am working here three years* → **I've been working here for three years**\n- *I have joined the company in 2023* → **I joined the company in 2023**\n- *I am knowing TypeScript* → **I know TypeScript** (know, like, prefer, need зазвичай не вживаються в Continuous)\n\nПідказка: якщо українською ви кажете «вже … років» або «з … року», англійською майже завжди буде Present Perfect.",
+    "examples": [
+      { "en": "I work on the web version of our app.", "uk": "Я працюю над вебверсією нашого застосунку." },
+      { "en": "This sprint I'm working on push notifications.", "uk": "У цьому спринті я працюю над пуш-сповіщеннями." },
+      { "en": "I've worked with both Vue and React.", "uk": "Я працював і з Vue, і з React." },
+      { "en": "I've been working as a frontend engineer for three years.", "uk": "Я працюю фронтенд-інженером уже три роки." },
+      { "en": "I joined my current team two years ago.", "uk": "Я приєднався до поточної команди два роки тому." }
+    ],
+    "exercises": [
+      { "id": "u01.g01", "type": "choice", "prompt": "Our team ___ two-week sprints.", "options": ["is using", "uses", "has been use"], "answer": 1, "explanationUk": "Постійна ситуація, звичний процес команди — Present Simple, у третій особі з -s." },
+      { "id": "u01.g02", "type": "choice", "prompt": "I ___ at this company since 2023.", "options": ["work", "am working", "have been working"], "answer": 2, "explanationUk": "since + момент у минулому, дія триває досі → Present Perfect Continuous. Помилка: I work here since…" },
+      { "id": "u01.g03", "type": "choice", "prompt": "Right now I ___ on a new onboarding flow.", "options": ["am working", "work", "have worked"], "answer": 0, "explanationUk": "Right now — дія відбувається в цей період → Present Continuous." },
+      { "id": "u01.g04", "type": "choice", "prompt": "I ___ with React on two projects, so I'm comfortable with it.", "options": ["work", "have worked", "am working"], "answer": 1, "explanationUk": "Досвід без конкретної дати → Present Perfect." },
+      { "id": "u01.g05", "type": "choice", "prompt": "I ___ my current team two years ago.", "options": ["have joined", "join", "joined", "am joining"], "answer": 2, "explanationUk": "Конкретний час у минулому (two years ago) → Past Simple, не Present Perfect." },
+      { "id": "u01.g06", "type": "choice", "prompt": "I ___ TypeScript really well.", "options": ["am knowing", "have been knowing", "know"], "answer": 2, "explanationUk": "know — дієслово стану, у Continuous не вживається." },
+      { "id": "u01.g07", "type": "order", "uk": "Я працюю фронтенд-інженером уже три роки.", "answer": "I've been working as a frontend engineer for three years.", "explanationUk": "«вже три роки» → Present Perfect Continuous + for" },
+      { "id": "u01.g08", "type": "order", "uk": "Зараз я шукаю роль у міжнародній команді.", "answer": "Right now I'm looking for a role in an international team.", "explanationUk": "Процес, який триває зараз → Present Continuous" },
+      { "id": "u01.g09", "type": "order", "uk": "Я працював і з Vue, і з React.", "answer": "I have worked with both Vue and React.", "explanationUk": "Досвід без дати → Present Perfect; both … and — і … і" },
+      { "id": "u01.g10", "type": "order", "uk": "Зазвичай я працюю над клієнтською частиною продукту.", "answer": "I usually work on the customer-facing part of the product.", "explanationUk": "Звична ситуація → Present Simple" },
+      { "id": "u01.g11", "type": "order", "uk": "Я приєднався до команди два роки тому.", "answer": "I joined the team two years ago.", "explanationUk": "Слово ago вимагає Past Simple" }
+    ]
+  },
+
+  "dialogues": [
+    {
+      "id": "u01.d1",
+      "title": "Screening call with a recruiter",
+      "contextUk": "Перший дзвінок із рекрутером міжнародної компанії: коротка розповідь про себе.",
+      "speakers": { "A": "Recruiter", "B": "Candidate" },
+      "lines": [
+        { "s": "A", "en": "Thanks for joining the call. Could you start by telling me a bit about yourself?", "uk": "Дякую, що долучилися до дзвінка. Чи могли б ви для початку трохи розповісти про себе?" },
+        { "s": "B", "en": "Sure. I'm a frontend engineer, and I've been working in the industry for about three years.", "uk": "Звісно. Я фронтенд-інженер і працюю в цій галузі приблизно три роки." },
+        { "s": "A", "en": "What kind of company are you working at now?", "uk": "У якій компанії ви зараз працюєте?" },
+        { "s": "B", "en": "It's a product company. We build a subscription app for personal finance.", "uk": "Це продуктова компанія. Ми розробляємо застосунок за підпискою для керування особистими фінансами." },
+        { "s": "A", "en": "And what's your main stack?", "uk": "А який ваш основний стек?" },
+        { "s": "B", "en": "Mostly Vue and TypeScript. I've also used React on a couple of projects.", "uk": "Переважно Vue і TypeScript. Також я використовував React у кількох проєктах." },
+        { "s": "A", "en": "Great. What are you working on at the moment?", "uk": "Чудово. Над чим ви працюєте зараз?" },
+        { "s": "B", "en": "I'm rebuilding our onboarding flow. We're trying to help new users get started faster.", "uk": "Я переробляю наш онбординг. Ми намагаємося допомогти новим користувачам швидше розпочати роботу." },
+        { "s": "A", "en": "Sounds interesting. So why are you exploring new opportunities?", "uk": "Звучить цікаво. То чому ви розглядаєте нові можливості?" },
+        { "s": "B", "en": "I've learned a lot in my current team, but I want to work in an international environment.", "uk": "Я багато чого навчився в поточній команді, але хочу працювати в міжнародному середовищі." },
+        { "s": "A", "en": "Makes sense. What are you looking for in your next role?", "uk": "Зрозуміло. Що ви шукаєте в наступній ролі?" },
+        { "s": "B", "en": "A product team with real users, careful code review and room to grow into a senior role.", "uk": "Продуктову команду з реальними користувачами, уважним код-рев'ю і можливістю вирости до рівня senior." },
+        { "s": "A", "en": "Thanks, that's very clear. Let me tell you a bit about the position.", "uk": "Дякую, усе дуже зрозуміло. Дозвольте трохи розповісти про позицію." }
+      ],
+      "questions": [
+        { "id": "u01.d1.q1", "q": "How long has the candidate been working in the industry?", "options": ["About one year", "About three years", "About five years"], "answer": 1 },
+        { "id": "u01.d1.q2", "q": "What is the candidate working on at the moment?", "options": ["A payment system", "A new design system", "The onboarding flow"], "answer": 2 },
+        { "id": "u01.d1.q3", "q": "Why is the candidate looking for a new role?", "options": ["To work in an international environment", "To stop doing code review", "To switch to backend development"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "u01.d2",
+      "title": "First day: introducing yourself to the team",
+      "contextUk": "Перший робочий день: тимлід представляє нового фронтенд-інженера команді на дзвінку.",
+      "speakers": { "A": "Team lead", "B": "New engineer" },
+      "lines": [
+        { "s": "A", "en": "Everyone, this is our new frontend engineer. Do you want to say a few words?", "uk": "Усім привіт, це наш новий фронтенд-інженер. Хочеш сказати кілька слів?" },
+        { "s": "B", "en": "Sure. Hi everyone, I'm really happy to join the team.", "uk": "Звісно. Привіт усім, я дуже радий приєднатися до команди." },
+        { "s": "A", "en": "Can you tell us what you've worked on before?", "uk": "Розкажеш, над чим ти працював раніше?" },
+        { "s": "B", "en": "I've spent the last three years on a subscription web app, mostly payments and account settings.", "uk": "Останні три роки я працював над вебзастосунком за підпискою, здебільшого над платежами й налаштуваннями акаунта." },
+        { "s": "A", "en": "Nice. Which tools do you use most?", "uk": "Чудово. Якими інструментами ти користуєшся найчастіше?" },
+        { "s": "B", "en": "Vue, TypeScript and Vitest every day. I've also been learning Playwright recently.", "uk": "Щодня — Vue, TypeScript і Vitest. Останнім часом я також вивчаю Playwright.", "say": "Vue, TypeScript and Veetest every day. I've also been learning Playwright recently." },
+        { "s": "A", "en": "Great, we use Playwright for our end-to-end tests, so that will help.", "uk": "Чудово, ми використовуємо Playwright для наскрізних тестів, тож це знадобиться." },
+        { "s": "B", "en": "Good to know. What will I be working on first?", "uk": "Добре знати. Над чим я працюватиму спочатку?" },
+        { "s": "A", "en": "This week you're pairing with one of our senior engineers on the search page.", "uk": "Цього тижня ти працюєш у парі з одним із наших senior-інженерів над сторінкою пошуку." },
+        { "s": "B", "en": "Perfect. I'm still setting up my laptop, but I should be ready by lunch.", "uk": "Чудово. Я ще налаштовую ноутбук, але до обіду маю бути готовий." },
+        { "s": "A", "en": "No rush. Ask questions in the team channel any time.", "uk": "Не поспішай. Став запитання в каналі команди будь-коли." },
+        { "s": "B", "en": "Thanks. I'm looking forward to working with you all.", "uk": "Дякую. З нетерпінням чекаю на спільну роботу з усіма вами." }
+      ],
+      "questions": [
+        { "id": "u01.d2.q1", "q": "What did the new engineer mostly work on before?", "options": ["Backend APIs", "Payments and account settings", "Mobile games"], "answer": 1 },
+        { "id": "u01.d2.q2", "q": "Which tool has the new engineer been learning recently?", "options": ["Webpack", "Storybook", "Playwright"], "answer": 2 },
+        { "id": "u01.d2.q3", "q": "What is the new engineer doing right now?", "options": ["Setting up a laptop", "Reviewing a merge request", "Fixing a bug on the search page"], "answer": 0 }
+      ]
+    }
+  ],
+
+  "interview": [
+    {
+      "id": "u01.i1",
+      "q": "Tell me about yourself.",
+      "qUk": "Розкажіть про себе.",
+      "tipsUk": "Структура: теперішнє → минуле → майбутнє. 60–90 секунд, без біографії з дитинства. Закінчіть тим, яку роль ви шукаєте.",
+      "answer": "Sure. I'm a frontend engineer with about three years of experience. I work at a product company that builds a subscription web app, and I mostly work on the customer-facing part. My main stack is Vue, TypeScript and Pinia, and I've also used React on a couple of projects. Right now I'm working on our checkout flow, and I'm focusing on performance. Before I switched to software engineering, I worked in business for several years, so I naturally think about users and product goals. Now I'm looking for a role in an international product team where I can grow into a senior engineer.",
+      "keyPhrases": ["with about three years of experience", "My main stack is", "Right now I'm working on", "I'm looking for a role"],
+      "followUps": ["Why did you switch to software engineering?", "What are you most proud of in your current role?"]
+    },
+    {
+      "id": "u01.i2",
+      "q": "Walk me through your background.",
+      "qUk": "Розкажіть про свій професійний шлях.",
+      "tipsUk": "Хронологічно, але коротко: 2–3 етапи, у кожному — що ви робили і чого навчилися. Не перелічуйте всі технології.",
+      "answer": "Of course. I started my career outside of tech. For several years I worked in business, mostly with customers, and that taught me a lot about communication and priorities. About three years ago, I decided to switch careers. I studied frontend development, built a few side projects and got my first job as a junior developer. I've been working at my current company for a little over two years. I started with small bug fixes, and now I own bigger features like payments and notifications. Recently I've also started doing more code review and helping new developers on the team.",
+      "keyPhrases": ["I decided to switch careers", "I've been working at my current company", "I started with", "and now I own"],
+      "followUps": ["What was the hardest part of switching careers?", "What did you learn from your previous job?"]
+    },
+    {
+      "id": "u01.i3",
+      "q": "What are you working on right now?",
+      "qUk": "Над чим ви зараз працюєте?",
+      "tipsUk": "Present Continuous для поточних задач. Поясніть мету фічі для бізнесу й користувачів, а не лише технічні деталі.",
+      "answer": "At the moment I'm working on a new checkout flow for our web app. The old one had too many steps, and we were losing users on the payment page. I'm building the new components in Vue with TypeScript, and I'm working closely with our designer and a backend engineer on the API. We're releasing it behind a feature flag, so we can test it with a small group of users first. At the same time, I'm reviewing merge requests and helping a junior developer with tests. So far the early results look promising.",
+      "keyPhrases": ["At the moment I'm working on", "I'm working closely with", "At the same time", "So far"],
+      "followUps": ["What is the hardest part of this project?", "How will you know if it's successful?"]
+    },
+    {
+      "id": "u01.i4",
+      "q": "What kind of role are you looking for?",
+      "qUk": "Яку роль ви шукаєте?",
+      "tipsUk": "Будьте конкретні: тип продукту, команда, рівень відповідальності. Пов'яжіть відповідь із вакансією і не говоріть лише про гроші.",
+      "answer": "I'm looking for a frontend role in a product company with an international team. I enjoy working on features that real users see every day, so I'd like to stay close to the product. I'm most comfortable with Vue and TypeScript, but I'm open to React as well. I also want a team with a strong engineering culture, where people do careful code review and share knowledge. Over the next couple of years, I'd like to grow into a senior engineer and take more ownership of bigger features. That's why this position looks like a great match for me.",
+      "keyPhrases": ["I'm looking for a frontend role", "I'm open to React as well", "I'd like to grow into", "That's why"],
+      "followUps": ["Why are you interested in our company?", "Would you consider a full-stack role?"]
+    }
+  ],
+
+  "aiPractice": [
+    {
+      "id": "u01.ai1",
+      "titleUk": "Скринінг із рекрутером: розкажіть про себе",
+      "prompt": "You are a friendly recruiter at an international product company hiring a frontend engineer. Run a short screening call with me. Start by asking me to tell you about myself, then ask follow-up questions about my current role, my stack, what I'm working on now and what kind of role I'm looking for. Ask one question at a time and wait for my answer. After each answer, give short feedback on my English, especially present tenses like I work, I'm working and I've been working. My level is B1, so speak clearly and not too fast. Start now."
+    },
+    {
+      "id": "u01.ai2",
+      "titleUk": "Тренування самопрезентації на 60 секунд",
+      "prompt": "Help me practice a 60-second self-introduction for a frontend job interview. First ask me to introduce myself. Then point out up to three grammar or vocabulary mistakes, suggest a more natural version of my answer at B1 plus level, and ask me to try again. Repeat this three times, and each time ask me to make my answer shorter and clearer. Start now."
+    }
+  ]
+}

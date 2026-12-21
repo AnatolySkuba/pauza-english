@@ -1,0 +1,511 @@
+{
+  "id": "u09",
+  "order": 9,
+  "title": "Behavioral interview: STAR stories",
+  "titleUk": "Поведінкова співбесіда: історії за STAR",
+  "level": "B2",
+  "goalsUk": [
+    "Будувати відповіді на поведінкові питання за структурою STAR: ситуація, задача, дії, результат",
+    "Логічно поєднувати частини історії словами-зв'язками: first, after that, however, although, as a result",
+    "Чесно й упевнено розповідати про помилки, ініціативу, жорсткі дедлайни та пріоритети"
+  ],
+
+  "phrases": [
+    {
+      "id": "u09.p01",
+      "en": "Let me give you some context first.",
+      "uk": "Спершу дам вам трохи контексту.",
+      "noteUk": "Добрий початок відповіді за STAR: спершу ситуація.",
+      "tags": ["star", "linking"]
+    },
+    {
+      "id": "u09.p02",
+      "en": "The situation was that we had two weeks until the launch.",
+      "uk": "Ситуація була така: до запуску залишалося два тижні.",
+      "tags": ["star"]
+    },
+    {
+      "id": "u09.p03",
+      "en": "My task was to deliver the checkout redesign on time.",
+      "uk": "Моїм завданням було вчасно здати редизайн сторінки оплати.",
+      "tags": ["star"]
+    },
+    {
+      "id": "u09.p04",
+      "en": "First, I broke the work down into smaller tickets.",
+      "uk": "Спершу я розбив роботу на менші тікети.",
+      "noteUk": "break down into — розбити на частини",
+      "tags": ["linking", "star"]
+    },
+    {
+      "id": "u09.p05",
+      "en": "Then I agreed on the priorities with the product manager.",
+      "uk": "Потім я узгодив пріоритети з продакт-менеджером.",
+      "noteUk": "agree on something with someone — узгодити щось із кимось",
+      "tags": ["linking"]
+    },
+    {
+      "id": "u09.p06",
+      "en": "After that, we cut two features from the first release.",
+      "uk": "Після цього ми прибрали дві фічі з першого релізу.",
+      "tags": ["linking"]
+    },
+    {
+      "id": "u09.p07",
+      "en": "As a result, we released on time with no critical bugs.",
+      "uk": "У результаті ми випустили реліз вчасно й без критичних багів.",
+      "tags": ["linking", "star"]
+    },
+    {
+      "id": "u09.p08",
+      "en": "However, not everything went according to plan.",
+      "uk": "Однак не все пішло за планом.",
+      "tags": ["linking"]
+    },
+    {
+      "id": "u09.p09",
+      "en": "Although the deadline was tight, we didn't skip code review.",
+      "uk": "Хоча дедлайн був жорсткий, ми не пропускали код-рев'ю.",
+      "noteUk": "Although + речення, без but у другій частині.",
+      "tags": ["linking"]
+    },
+    {
+      "id": "u09.p10",
+      "en": "Despite the pressure, the team stayed calm and focused.",
+      "uk": "Попри тиск, команда залишалася спокійною та зосередженою.",
+      "noteUk": "Despite + іменник, без of.",
+      "tags": ["linking"]
+    },
+    {
+      "id": "u09.p11",
+      "en": "In the end, the feature went live a day early.",
+      "uk": "Зрештою фіча запрацювала на день раніше.",
+      "noteUk": "in the end — зрештою; at the end of — у кінці чогось",
+      "tags": ["linking", "star"]
+    },
+    {
+      "id": "u09.p12",
+      "en": "Looking back, I would have raised the risk much earlier.",
+      "uk": "Озираючись назад, я б повідомив про ризик значно раніше.",
+      "noteUk": "raise a risk — повідомити про ризик, підняти питання",
+      "tags": ["failure"]
+    },
+    {
+      "id": "u09.p13",
+      "en": "That was a mistake on my side, and I owned it.",
+      "uk": "Це була моя помилка, і я взяв за неї відповідальність.",
+      "noteUk": "own a mistake — визнати помилку й узяти відповідальність",
+      "tags": ["failure"]
+    },
+    {
+      "id": "u09.p14",
+      "en": "The main lesson for me was to ask questions early.",
+      "uk": "Головний урок для мене — ставити запитання якомога раніше.",
+      "tags": ["failure", "star"]
+    },
+    {
+      "id": "u09.p15",
+      "en": "Since then, I always clarify the requirements before I estimate.",
+      "uk": "Відтоді я завжди уточнюю вимоги, перш ніж давати оцінку.",
+      "tags": ["failure"]
+    },
+    {
+      "id": "u09.p16",
+      "en": "Nobody asked me to do it, but I saw a clear need.",
+      "uk": "Ніхто мене про це не просив, але я бачив, що це справді потрібно.",
+      "tags": ["initiative"]
+    },
+    {
+      "id": "u09.p17",
+      "en": "I noticed that our onboarding docs were completely out of date.",
+      "uk": "Я помітив, що наша документація для онбордингу геть застаріла.",
+      "tags": ["initiative"]
+    },
+    {
+      "id": "u09.p18",
+      "en": "I wrote a short proposal and shared it with the team.",
+      "uk": "Я написав коротку пропозицію й поділився нею з командою.",
+      "tags": ["initiative"]
+    },
+    {
+      "id": "u09.p19",
+      "en": "I took ownership of the problem from start to finish.",
+      "uk": "Я взяв на себе відповідальність за цю проблему від початку до кінця.",
+      "noteUk": "take ownership of — взяти на себе відповідальність за",
+      "tags": ["ownership"]
+    },
+    {
+      "id": "u09.p20",
+      "en": "It wasn't really my area, but I decided to step in.",
+      "uk": "Це була не зовсім моя зона відповідальності, але я вирішив долучитися.",
+      "noteUk": "step in — втрутитися, взятися допомогти",
+      "tags": ["ownership"]
+    },
+    {
+      "id": "u09.p21",
+      "en": "We had to choose between the scope and the deadline.",
+      "uk": "Нам довелося обирати між обсягом робіт і дедлайном.",
+      "tags": ["deadline"]
+    },
+    {
+      "id": "u09.p22",
+      "en": "I suggested we split the release into two phases.",
+      "uk": "Я запропонував розбити реліз на два етапи.",
+      "noteUk": "suggest + we + дієслово без to",
+      "tags": ["deadline"]
+    },
+    {
+      "id": "u09.p23",
+      "en": "Meanwhile, I kept the stakeholders updated every day.",
+      "uk": "Тим часом я щодня тримав стейкхолдерів у курсі справ.",
+      "tags": ["linking", "deadline"]
+    },
+    {
+      "id": "u09.p24",
+      "en": "On top of that, two people from the team were on vacation.",
+      "uk": "До того ж двоє людей із команди були у відпустці.",
+      "noteUk": "on top of that — до того ж, на додачу",
+      "tags": ["linking", "deadline"]
+    },
+    {
+      "id": "u09.p25",
+      "en": "I ranked the tasks by user impact and effort.",
+      "uk": "Я впорядкував задачі за впливом на користувачів і складністю.",
+      "tags": ["prioritization"]
+    },
+    {
+      "id": "u09.p26",
+      "en": "I told my manager honestly that we couldn't do everything.",
+      "uk": "Я чесно сказав менеджерові, що ми не встигнемо зробити все.",
+      "tags": ["prioritization"]
+    },
+    {
+      "id": "u09.p27",
+      "en": "At first we disagreed, but then we found a middle ground.",
+      "uk": "Спочатку ми не погоджувалися, але потім знайшли компроміс.",
+      "noteUk": "middle ground — компроміс, золота середина",
+      "tags": ["linking", "conflict"]
+    },
+    {
+      "id": "u09.p28",
+      "en": "Instead of arguing, I suggested we look at the data together.",
+      "uk": "Замість того щоб сперечатися, я запропонував разом подивитися на дані.",
+      "tags": ["conflict"]
+    },
+    {
+      "id": "u09.p29",
+      "en": "Let me tell you about a time when I missed a deadline.",
+      "uk": "Розкажу вам про випадок, коли я не вклався в дедлайн.",
+      "tags": ["failure", "star"]
+    },
+    {
+      "id": "u09.p30",
+      "en": "What I would do differently is involve QA from day one.",
+      "uk": "Що б я зробив інакше — залучив би QA з першого дня.",
+      "tags": ["failure"]
+    }
+  ],
+
+  "vocab": [
+    {
+      "id": "u09.v01",
+      "en": "ownership",
+      "uk": "відповідальність за результат",
+      "example": "I like teams where engineers have real ownership of their features.",
+      "exampleUk": "Мені подобаються команди, де інженери справді відповідають за свої фічі."
+    },
+    {
+      "id": "u09.v02",
+      "en": "take the initiative",
+      "uk": "проявити ініціативу",
+      "example": "I took the initiative and set up visual regression tests for our components.",
+      "exampleUk": "Я проявив ініціативу й налаштував візуальні регресійні тести для наших компонентів."
+    },
+    {
+      "id": "u09.v03",
+      "en": "stakeholder",
+      "uk": "зацікавлена сторона, стейкхолдер",
+      "example": "I sent a short update to all stakeholders every morning.",
+      "exampleUk": "Щоранку я надсилав короткий апдейт усім стейкхолдерам."
+    },
+    {
+      "id": "u09.v04",
+      "en": "outcome",
+      "uk": "результат, підсумок",
+      "example": "The outcome was a faster and simpler sign-up flow.",
+      "exampleUk": "У підсумку реєстрація стала швидшою і простішою."
+    },
+    {
+      "id": "u09.v05",
+      "en": "scope",
+      "uk": "обсяг робіт",
+      "example": "We reduced the scope to meet the deadline.",
+      "exampleUk": "Ми скоротили обсяг робіт, щоб устигнути до дедлайну."
+    },
+    {
+      "id": "u09.v06",
+      "en": "setback",
+      "uk": "невдача, перешкода",
+      "example": "We had a setback when the payment provider changed its API.",
+      "exampleUk": "У нас виникла перешкода, коли платіжний провайдер змінив свій API."
+    },
+    {
+      "id": "u09.v07",
+      "en": "tight deadline",
+      "uk": "жорсткий, стислий дедлайн",
+      "example": "We had a tight deadline, so we focused on the core flow.",
+      "exampleUk": "У нас був жорсткий дедлайн, тож ми зосередилися на основному сценарії."
+    },
+    {
+      "id": "u09.v08",
+      "en": "lesson learned",
+      "uk": "отриманий урок, висновок",
+      "example": "The main lesson learned was to test on real devices earlier.",
+      "exampleUk": "Головний висновок — тестувати на реальних пристроях раніше."
+    },
+    {
+      "id": "u09.v09",
+      "en": "take the lead",
+      "uk": "взяти на себе провідну роль, очолити",
+      "example": "I took the lead on the migration because I knew the old code best.",
+      "exampleUk": "Я очолив міграцію, бо найкраще знав старий код."
+    },
+    {
+      "id": "u09.v10",
+      "en": "escalate",
+      "uk": "передати проблему на вищий рівень, ескалювати",
+      "example": "When the blocker lasted two days, I escalated it to our manager.",
+      "exampleUk": "Коли блокер тривав уже два дні, я звернувся з ним до нашого менеджера."
+    },
+    {
+      "id": "u09.v11",
+      "en": "follow through",
+      "uk": "довести справу до кінця",
+      "example": "It's important to follow through on what you promise in planning.",
+      "exampleUk": "Важливо доводити до кінця те, що пообіцяв на плануванні."
+    },
+    {
+      "id": "u09.v12",
+      "en": "prioritize",
+      "uk": "розставляти пріоритети",
+      "example": "I prioritize bugs that block users over small visual issues.",
+      "exampleUk": "Баги, що блокують користувачів, я ставлю вище за дрібні візуальні недоліки."
+    }
+  ],
+
+  "grammar": {
+    "id": "u09.g",
+    "title": "Linking words and sequencing",
+    "titleUk": "Слова-зв'язки та послідовність подій",
+    "explanationUk": "У поведінковій співбесіді важливо не лише *що* ви зробили, а й *як* ви це розповідаєте. Слова-зв'язки роблять історію за STAR логічною, і інтерв'юеру легко за нею стежити.\n\n**Послідовність:** first, then, after that, meanwhile, in the end.\n- First, I talked to the PM. Then I updated the plan.\n- *After that* + речення: After that, we released it. *After* + іменник або -ing: after the release, after talking to QA.\n\n**Результат:** as a result, so.\n- As a result, the page loaded faster. Але *as a result of* + іменник: as a result of the bug.\n\n**Контраст:** however, although, despite.\n- **However** зазвичай стоїть на початку речення і відокремлюється комою: However, the API wasn't ready.\n- **Although** + повне речення: Although the deadline was tight, we shipped on time.\n- **Despite** + іменник або -ing: Despite the tight deadline… / Despite having little time…\n\n**Типові помилки українців:**\n- *Although the deadline was tight, but we shipped* — неправильно. Українське «хоча…, але…» в англійській має лише одне слово: або *although*, або *but*.\n- *Despite of the pressure* — неправильно. Правильно *despite the pressure* або *in spite of the pressure*.\n- *Despite the API wasn't ready* — після despite не буває повного речення. Скажіть *Although the API wasn't ready*.\n- *At the end we released it* — коли маєте на увазі «зрештою», кажіть *in the end*. *At the end of the sprint* — «у кінці спринту».\n- Не плутайте **then** (потім) і **than** (ніж).",
+    "examples": [
+      { "en": "First, I reproduced the issue locally. Then I wrote a failing test.", "uk": "Спершу я відтворив проблему локально. Потім написав тест, який падав." },
+      { "en": "Although the API wasn't ready, we started with mock data.", "uk": "Хоча API ще не був готовий, ми почали з тестових даних." },
+      { "en": "Despite the tight deadline, we kept the test coverage high.", "uk": "Попри жорсткий дедлайн, ми зберегли високе покриття тестами." },
+      { "en": "We moved the heavy logic to a web worker. As a result, the interface stopped freezing.", "uk": "Ми перенесли важку логіку у веб-воркер. У результаті інтерфейс перестав зависати." },
+      { "en": "The plan looked good. However, we underestimated the payment integration.", "uk": "План виглядав добре. Однак ми недооцінили інтеграцію з платежами." },
+      { "en": "In the end, the release went smoothly.", "uk": "Зрештою реліз пройшов гладко." }
+    ],
+    "exercises": [
+      {
+        "id": "u09.g01",
+        "type": "choice",
+        "prompt": "___ the deadline was tight, we didn't skip code review.",
+        "options": ["Despite", "Although", "However"],
+        "answer": 1,
+        "explanationUk": "Далі йде повне речення з дієсловом (the deadline was tight), тому потрібне although."
+      },
+      {
+        "id": "u09.g02",
+        "type": "choice",
+        "prompt": "We had very little time. ___, we shipped the feature on Friday.",
+        "options": ["Although", "Despite", "However"],
+        "answer": 2,
+        "explanationUk": "However на початку нового речення з комою протиставляє його попередньому."
+      },
+      {
+        "id": "u09.g03",
+        "type": "choice",
+        "prompt": "___ the pressure, the team stayed focused.",
+        "options": ["Although", "Despite", "Despite of"],
+        "answer": 1,
+        "explanationUk": "Despite + іменник, без of. Варіант despite of — типова помилка."
+      },
+      {
+        "id": "u09.g04",
+        "type": "choice",
+        "prompt": "The tests caught the bug early. ___, we avoided a hotfix.",
+        "options": ["As a result", "Despite", "Although"],
+        "answer": 0,
+        "explanationUk": "Друге речення — наслідок першого, тому as a result."
+      },
+      {
+        "id": "u09.g05",
+        "type": "choice",
+        "prompt": "___, we released the redesign two days early.",
+        "options": ["At the end", "In the end", "In the ending"],
+        "answer": 1,
+        "explanationUk": "In the end = зрештою. At the end потребує продовження: at the end of the sprint."
+      },
+      {
+        "id": "u09.g06",
+        "type": "choice",
+        "prompt": "First, I reproduced the bug. ___, I wrote a failing test.",
+        "options": ["Than", "Although", "Then"],
+        "answer": 2,
+        "explanationUk": "Then — потім. Than — ніж, вживається в порівняннях."
+      },
+      {
+        "id": "u09.g07",
+        "type": "order",
+        "uk": "Спершу я поговорив із продакт-менеджером.",
+        "answer": "First, I talked to the product manager.",
+        "explanationUk": "First на початку речення, після нього кома."
+      },
+      {
+        "id": "u09.g08",
+        "type": "order",
+        "uk": "Хоча дедлайн був жорсткий, ми все одно додали тести.",
+        "answer": "Although the deadline was tight, we still added tests.",
+        "explanationUk": "Although + речення; у другій частині без but."
+      },
+      {
+        "id": "u09.g09",
+        "type": "order",
+        "uk": "Попри тиск, ми не пропустили код-рев'ю.",
+        "answer": "Despite the pressure, we didn't skip code review.",
+        "explanationUk": "Despite + іменник без of."
+      },
+      {
+        "id": "u09.g10",
+        "type": "order",
+        "uk": "У результаті сторінка почала завантажуватися вдвічі швидше.",
+        "answer": "As a result, the page loaded twice as fast.",
+        "explanationUk": "As a result на початку речення, з комою."
+      },
+      {
+        "id": "u09.g11",
+        "type": "order",
+        "uk": "Зрештою ми випустили фічу на день раніше.",
+        "answer": "In the end, we shipped the feature a day early.",
+        "explanationUk": "In the end = зрештою."
+      },
+      {
+        "id": "u09.g12",
+        "type": "order",
+        "uk": "Після цього я поділився планом із командою.",
+        "answer": "After that, I shared the plan with the team.",
+        "explanationUk": "After that + повне речення."
+      }
+    ]
+  },
+
+  "dialogues": [
+    {
+      "id": "u09.d1",
+      "title": "A story about a tight deadline",
+      "contextUk": "Поведінкова співбесіда: інтерв'юер просить розповісти про роботу під жорстким дедлайном.",
+      "speakers": { "A": "Interviewer", "B": "Candidate" },
+      "lines": [
+        { "s": "A", "en": "Can you tell me about a time you worked under a tight deadline?", "uk": "Розкажіть, будь ласка, про випадок, коли ви працювали під жорстким дедлайном." },
+        { "s": "B", "en": "Sure. Last year, our marketing team moved a big launch two weeks earlier.", "uk": "Звісно. Минулого року наша маркетингова команда перенесла великий запуск на два тижні раніше." },
+        { "s": "A", "en": "That sounds stressful. What was your task?", "uk": "Звучить напружено. Яке було ваше завдання?" },
+        { "s": "B", "en": "I was responsible for the new pricing page and the checkout flow.", "uk": "Я відповідав за нову сторінку з цінами та процес оплати." },
+        { "s": "A", "en": "How did you approach it?", "uk": "Як ви до цього підійшли?" },
+        { "s": "B", "en": "First, I listed everything we had planned and estimated each part again.", "uk": "Спершу я виписав усе, що ми запланували, і заново оцінив кожну частину." },
+        { "s": "A", "en": "And what happened next?", "uk": "А що було далі?" },
+        { "s": "B", "en": "Then I sat down with the product manager, and we cut the nice-to-have features.", "uk": "Потім ми з продакт-менеджером сіли й прибрали необов'язкові фічі." },
+        { "s": "A", "en": "Did the team agree with that?", "uk": "Команда з цим погодилася?" },
+        { "s": "B", "en": "Not at first. However, once we looked at the dates together, everyone was on board.", "uk": "Не одразу. Однак коли ми разом подивилися на дати, усі погодилися." },
+        { "s": "A", "en": "What was the result?", "uk": "І який був результат?" },
+        { "s": "B", "en": "In the end, we launched on time and had no critical bugs in the first week.", "uk": "Зрештою ми запустилися вчасно і за перший тиждень не мали жодного критичного багу." },
+        { "s": "A", "en": "Is there anything you would do differently?", "uk": "Чи є щось, що ви зробили б інакше?" },
+        { "s": "B", "en": "I would involve QA earlier. Despite our planning, testing was a bit rushed.", "uk": "Я б раніше залучив QA. Попри все планування, тестували трохи поспіхом." }
+      ],
+      "questions": [
+        { "id": "u09.d1.q1", "q": "Why did the deadline become tight?", "options": ["Two developers left the team.", "The launch was moved two weeks earlier.", "The backend was not ready."], "answer": 1 },
+        { "id": "u09.d1.q2", "q": "What did the candidate do first?", "options": ["Re-estimated all the planned work", "Asked for more developers", "Talked to QA"], "answer": 0 },
+        { "id": "u09.d1.q3", "q": "What would the candidate change next time?", "options": ["Cut fewer features", "Work longer hours", "Involve QA earlier"], "answer": 2 }
+      ]
+    },
+    {
+      "id": "u09.d2",
+      "title": "Rehearsing a failure story",
+      "contextUk": "Перед співбесідою інженер репетирує з досвідченим колегою відповідь на питання про невдачу.",
+      "speakers": { "A": "Mentor", "B": "Engineer" },
+      "lines": [
+        { "s": "A", "en": "Okay, try your failure story again. Start with the situation.", "uk": "Гаразд, спробуй ще раз розповісти історію про невдачу. Почни з ситуації." },
+        { "s": "B", "en": "We were moving all our forms to a new validation library.", "uk": "Ми переводили всі наші форми на нову бібліотеку валідації." },
+        { "s": "A", "en": "Good. And what was your part in it?", "uk": "Добре. А яка була твоя роль?" },
+        { "s": "B", "en": "My task was to migrate the sign-up form before the end of the sprint.", "uk": "Моїм завданням було перенести форму реєстрації до кінця спринту." },
+        { "s": "A", "en": "So what went wrong?", "uk": "То що пішло не так?" },
+        { "s": "B", "en": "I didn't check how the old library handled empty fields, so some users couldn't register.", "uk": "Я не перевірив, як стара бібліотека обробляла порожні поля, тож частина користувачів не могла зареєструватися." },
+        { "s": "A", "en": "That's honest. What did you do after that?", "uk": "Чесно. А що ти зробив після цього?" },
+        { "s": "B", "en": "First, I reverted my change. Then I wrote tests for all the edge cases.", "uk": "Спершу я відкотив свою зміну. Потім написав тести для всіх граничних випадків." },
+        { "s": "A", "en": "Nice. Now don't forget the result. Interviewers really want to hear it.", "uk": "Чудово. Тепер не забудь про результат. Інтерв'юери дуже хочуть його почути." },
+        { "s": "B", "en": "As a result, the fix went out the same day, and we added a checklist for migrations.", "uk": "У результаті виправлення вийшло того ж дня, і ми додали чек-лист для міграцій." },
+        { "s": "A", "en": "Much better. And what's the lesson?", "uk": "Набагато краще. А який урок?" },
+        { "s": "B", "en": "Although the change looked small, it touched a critical flow. Now I test those flows first.", "uk": "Хоча зміна здавалася дрібною, вона зачіпала критичний сценарій. Тепер я спершу тестую такі сценарії." },
+        { "s": "A", "en": "Perfect. Just try to keep the whole story under two minutes.", "uk": "Ідеально. Тільки намагайся вкластися з усією історією у дві хвилини." },
+        { "s": "B", "en": "Got it. I'll practice it a couple more times tonight.", "uk": "Зрозумів. Сьогодні ввечері потренуюся ще кілька разів." }
+      ],
+      "questions": [
+        { "id": "u09.d2.q1", "q": "What was the team doing?", "options": ["Redesigning the payment page", "Moving forms to a new validation library", "Building a design system"], "answer": 1 },
+        { "id": "u09.d2.q2", "q": "What problem did some users have?", "options": ["They couldn't register.", "They couldn't log in.", "They saw the wrong prices."], "answer": 0 },
+        { "id": "u09.d2.q3", "q": "What advice does the mentor give at the end?", "options": ["Add more technical details", "Talk about the team, not yourself", "Keep the story under two minutes"], "answer": 2 }
+      ]
+    }
+  ],
+
+  "interview": [
+    {
+      "id": "u09.i1",
+      "q": "Tell me about a time you failed.",
+      "qUk": "Розкажіть про випадок, коли ви зазнали невдачі.",
+      "tipsUk": "Оберіть реальну, але не катастрофічну помилку. Не перекладайте провину на інших: покажіть, що ви визнали помилку, виправили її і що змінили у своїй роботі.",
+      "answer": "Sure. In my previous team, I was working on a new onboarding flow, and I estimated it at one sprint. However, I didn't check the analytics requirements early enough. Halfway through the sprint, I realized we needed a lot of extra tracking events, so I missed the deadline by almost a week. That was a mistake on my side, and I owned it. First, I told the product manager honestly what had happened. Then I split the remaining work, so we could release the main part earlier. In the end, the full flow went live a week late, but without bugs. The main lesson for me was to ask questions early. Since then, I always clarify the requirements before I estimate.",
+      "keyPhrases": ["However", "That was a mistake on my side", "First", "In the end", "The main lesson for me was"],
+      "followUps": ["How did the product manager react?", "What do you do differently now when you estimate?"]
+    },
+    {
+      "id": "u09.i2",
+      "q": "Tell me about a time you took initiative.",
+      "qUk": "Розкажіть про випадок, коли ви проявили ініціативу.",
+      "tipsUk": "Підкресліть, що вас ніхто не просив, і поясніть, чому це було важливо для команди. Обов'язково назвіть результат, хоча б у загальних цифрах.",
+      "answer": "In one of my projects, I noticed that new developers needed almost two weeks to set up the project and start working. Nobody asked me to do it, but I saw a clear need. First, I collected the most common questions from recent newcomers. After that, I wrote a short setup guide and added a script that prepared the local environment automatically. I shared it with the team and asked for feedback. Although it was a side task, my lead supported it and gave me time in the next sprint. As a result, the next two developers who joined opened their first merge request within a few days. It showed me that small improvements can save the team a lot of time.",
+      "keyPhrases": ["Nobody asked me to do it", "After that", "Although it was a side task", "As a result"],
+      "followUps": ["How did you find time for it?", "Did anyone disagree with your idea?"]
+    },
+    {
+      "id": "u09.i3",
+      "q": "Describe a situation with a tight deadline.",
+      "qUk": "Опишіть ситуацію з жорстким дедлайном.",
+      "tipsUk": "Покажіть, що ви не просто працювали допізна, а розставили пріоритети, скоротили обсяг і тримали всіх у курсі. Закінчіть результатом і висновком.",
+      "answer": "A few months ago, our company planned a big marketing campaign, and the launch date suddenly moved one week earlier. My task was to finish a new landing page with a payment form. First, I went through the remaining tickets and marked what was really critical for the launch. Then I agreed with the product manager to postpone a few animations and one extra language version. Meanwhile, I kept the stakeholders updated every day, so there were no surprises. Despite the pressure, we didn't skip code review or tests. In the end, we launched on time, and the page had no critical issues in the first week. It taught me that cutting scope early is better than working all night.",
+      "keyPhrases": ["My task was", "Meanwhile", "Despite the pressure", "In the end"],
+      "followUps": ["What did you postpone, and why?", "What would you do if cutting scope wasn't possible?"]
+    },
+    {
+      "id": "u09.i4",
+      "q": "Tell me about a time you had to prioritize.",
+      "qUk": "Розкажіть про випадок, коли вам довелося розставляти пріоритети.",
+      "tipsUk": "Назвіть конкретні задачі та критерій вибору: вплив на користувачів, гроші, блокери. Покажіть, що ви пояснили своє рішення людям, чиї задачі відклали.",
+      "answer": "In one sprint, I had three urgent requests at the same time: a bug in the checkout, a small feature for marketing, and a refactoring that our tech lead wanted. I couldn't do everything, so I ranked the tasks by user impact and effort. The checkout bug affected payments, so I fixed it first. After that, I talked to the marketing manager and explained why their feature would come a few days later. However, the refactoring was blocking another developer, so I did a minimal version of it right away. As a result, nothing critical was delayed, and everyone knew what to expect. Now I try to keep priorities visible on the board, so these conversations are easier.",
+      "keyPhrases": ["I ranked the tasks by user impact and effort", "After that", "However", "As a result"],
+      "followUps": ["How did the marketing manager react?", "Who usually sets priorities in your team?"]
+    }
+  ],
+
+  "aiPractice": [
+    {
+      "id": "u09.ai1",
+      "titleUk": "Поведінкова співбесіда за STAR",
+      "prompt": "You are an experienced hiring manager at an international product company. Run a behavioral interview with me for a frontend engineer role. Ask one behavioral question at a time, for example about a failure, taking initiative, a tight deadline, a conflict or prioritization. Wait for my answer. Then tell me whether my story had a clear situation, task, action and result, and suggest better linking words like first, after that, however, although, despite, as a result and in the end. Also correct my main grammar mistakes. My level is B1 plus, so speak clearly and not too fast. Start now."
+    },
+    {
+      "id": "u09.ai2",
+      "titleUk": "Переробити історію у формат STAR",
+      "prompt": "Help me turn my work stories into strong STAR answers for interviews. I will tell you a story from my work as a frontend engineer in simple, messy English. Ask me two or three short questions to fill the gaps, especially about my own actions and the result. Then rewrite my story as a STAR answer of about 120 words at B1 plus to B2 level, using linking words like first, then, however, although and as a result. Finally, ask me to retell it in my own words and give feedback. Wait for my first story."
+    }
+  ]
+}

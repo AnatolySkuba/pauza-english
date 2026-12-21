@@ -1,0 +1,505 @@
+{
+  "id": "u10",
+  "order": 10,
+  "title": "Explaining technical concepts",
+  "titleUk": "Пояснення технічних концепцій",
+  "level": "B2",
+  "goalsUk": [
+    "Пояснювати фронтенд-архітектуру, кешування та оптимізацію завантаження зрозумілою англійською",
+    "Уточнювати думку підрядними реченнями (that, which, where, whose) і обережно говорити про компроміси",
+    "Пояснювати технічні речі нетехнічним колегам простими словами"
+  ],
+
+  "phrases": [
+    {
+      "id": "u10.p01",
+      "en": "It's a component that renders the list of messages.",
+      "uk": "Це компонент, який рендерить список повідомлень.",
+      "tags": ["relative-clauses"]
+    },
+    {
+      "id": "u10.p02",
+      "en": "We keep the data in a cache that expires after five minutes.",
+      "uk": "Ми зберігаємо дані в кеші, який очищується через п'ять хвилин.",
+      "tags": ["relative-clauses", "caching"]
+    },
+    {
+      "id": "u10.p03",
+      "en": "This is the place where most of the loading time goes.",
+      "uk": "Саме тут іде більша частина часу завантаження.",
+      "tags": ["relative-clauses", "performance"]
+    },
+    {
+      "id": "u10.p04",
+      "en": "The main downside is that the first load gets heavier.",
+      "uk": "Головний недолік у тому, що перше завантаження стає важчим.",
+      "tags": ["hedging"]
+    },
+    {
+      "id": "u10.p05",
+      "en": "It depends on how often the data changes.",
+      "uk": "Це залежить від того, як часто змінюються дані.",
+      "noteUk": "depend on, а не depend from",
+      "tags": ["hedging", "caching"]
+    },
+    {
+      "id": "u10.p06",
+      "en": "It might be better to load this part lazily.",
+      "uk": "Можливо, цю частину краще підвантажувати лише тоді, коли вона потрібна.",
+      "noteUk": "load lazily — відкладене завантаження, lazy loading",
+      "tags": ["hedging", "performance"]
+    },
+    {
+      "id": "u10.p07",
+      "en": "We fire these requests in parallel instead of one by one.",
+      "uk": "Ми надсилаємо ці запити паралельно, а не по черзі.",
+      "tags": ["performance"]
+    },
+    {
+      "id": "u10.p08",
+      "en": "The page waits for three requests, which takes almost two seconds.",
+      "uk": "Сторінка чекає на три запити, і це займає майже дві секунди.",
+      "noteUk": ", which — коментар до всього попереднього речення",
+      "tags": ["relative-clauses", "performance"]
+    },
+    {
+      "id": "u10.p09",
+      "en": "A user whose connection is slow will see a skeleton first.",
+      "uk": "Користувач із повільним з'єднанням спершу побачить скелетон.",
+      "tags": ["relative-clauses", "performance"]
+    },
+    {
+      "id": "u10.p10",
+      "en": "We split the bundle, so users only download what they need.",
+      "uk": "Ми розділили бандл, щоб користувачі завантажували лише те, що їм потрібно.",
+      "tags": ["performance"]
+    },
+    {
+      "id": "u10.p11",
+      "en": "Think of a WebSocket as a phone call that stays open.",
+      "uk": "Уявіть WebSocket як телефонний дзвінок, який не завершується.",
+      "say": "Think of a web socket as a phone call that stays open.",
+      "tags": ["relative-clauses", "non-technical", "realtime"]
+    },
+    {
+      "id": "u10.p12",
+      "en": "With REST, the browser asks and the server answers, one request at a time.",
+      "uk": "У REST браузер запитує, а сервер відповідає, по одному запиту за раз.",
+      "say": "With rest, the browser asks and the server answers, one request at a time.",
+      "tags": ["non-technical", "api"]
+    },
+    {
+      "id": "u10.p13",
+      "en": "gRPC is faster, but it's harder to use directly from the browser.",
+      "uk": "gRPC швидший, але його складніше використовувати безпосередньо з браузера.",
+      "tags": ["hedging", "api"]
+    },
+    {
+      "id": "u10.p14",
+      "en": "In simple terms, the server pushes updates to the app as they happen.",
+      "uk": "Простими словами, сервер сам надсилає оновлення в застосунок, щойно вони з'являються.",
+      "tags": ["non-technical", "realtime"]
+    },
+    {
+      "id": "u10.p15",
+      "en": "Let me explain it without the technical details.",
+      "uk": "Дозвольте пояснити це без технічних подробиць.",
+      "tags": ["non-technical"]
+    },
+    {
+      "id": "u10.p16",
+      "en": "The trade-off here is speed versus simplicity.",
+      "uk": "Компроміс тут — між швидкістю та простотою.",
+      "tags": ["hedging"]
+    },
+    {
+      "id": "u10.p17",
+      "en": "On the one hand, it's faster. On the other hand, it's harder to debug.",
+      "uk": "З одного боку, це швидше. З іншого боку, це складніше дебажити.",
+      "tags": ["hedging"]
+    },
+    {
+      "id": "u10.p18",
+      "en": "I'd start with the simplest solution and measure it.",
+      "uk": "Я б почав із найпростішого рішення й виміряв результат.",
+      "tags": ["hedging", "system-design"]
+    },
+    {
+      "id": "u10.p19",
+      "en": "The store is the single place where we keep the chat state.",
+      "uk": "Стор — це єдине місце, де ми зберігаємо стан чату.",
+      "tags": ["relative-clauses", "system-design"]
+    },
+    {
+      "id": "u10.p20",
+      "en": "Messages that fail to send are marked and retried automatically.",
+      "uk": "Повідомлення, які не вдалося надіслати, позначаються й автоматично надсилаються повторно.",
+      "tags": ["relative-clauses", "system-design"]
+    },
+    {
+      "id": "u10.p21",
+      "en": "If the connection drops, the client reconnects and fetches missed messages.",
+      "uk": "Якщо з'єднання обривається, клієнт перепідключається й підтягує пропущені повідомлення.",
+      "tags": ["realtime", "system-design"]
+    },
+    {
+      "id": "u10.p22",
+      "en": "We render the first screen on the server to improve loading time.",
+      "uk": "Ми рендеримо перший екран на сервері, щоб пришвидшити завантаження.",
+      "tags": ["performance"]
+    },
+    {
+      "id": "u10.p23",
+      "en": "Images that are below the first screen load only when the user scrolls.",
+      "uk": "Зображення, які нижче першого екрана, завантажуються лише тоді, коли користувач гортає сторінку.",
+      "tags": ["relative-clauses", "performance"]
+    },
+    {
+      "id": "u10.p24",
+      "en": "Static files are served from a CDN, which is close to the user.",
+      "uk": "Статичні файли віддаються з CDN, який розташований близько до користувача.",
+      "say": "Static files are served from a C D N, which is close to the user.",
+      "tags": ["relative-clauses", "caching"]
+    },
+    {
+      "id": "u10.p25",
+      "en": "It's not a silver bullet, but it solves our main problem.",
+      "uk": "Це не панацея, але це розв'язує нашу головну проблему.",
+      "noteUk": "silver bullet — чарівне рішення всіх проблем",
+      "tags": ["hedging"]
+    },
+    {
+      "id": "u10.p26",
+      "en": "The main bottleneck was a huge third-party script.",
+      "uk": "Головним вузьким місцем був величезний сторонній скрипт.",
+      "tags": ["performance"]
+    },
+    {
+      "id": "u10.p27",
+      "en": "For a small team, a simple REST API is usually enough.",
+      "uk": "Для невеликої команди простого REST API зазвичай достатньо.",
+      "say": "For a small team, a simple rest A P I is usually enough.",
+      "tags": ["hedging", "api"]
+    },
+    {
+      "id": "u10.p28",
+      "en": "Let me draw a quick diagram to show how the data flows.",
+      "uk": "Дозвольте швиденько намалювати схему, щоб показати, як рухаються дані.",
+      "tags": ["system-design"]
+    },
+    {
+      "id": "u10.p29",
+      "en": "Does that make sense, or should I go into more detail?",
+      "uk": "Це зрозуміло, чи варто розповісти детальніше?",
+      "tags": ["non-technical"]
+    },
+    {
+      "id": "u10.p30",
+      "en": "We picked the option that was easier to maintain long term.",
+      "uk": "Ми обрали варіант, який було легше підтримувати в довгостроковій перспективі.",
+      "tags": ["relative-clauses", "hedging"]
+    },
+    {
+      "id": "u10.p31",
+      "en": "Users whose data is cached can open the app offline.",
+      "uk": "Користувачі, чиї дані закешовані, можуть відкрити застосунок офлайн.",
+      "tags": ["relative-clauses", "caching"]
+    }
+  ],
+
+  "vocab": [
+    {
+      "id": "u10.v01",
+      "en": "latency",
+      "uk": "затримка, час відгуку мережі",
+      "example": "Higher latency on mobile networks makes every extra request expensive.",
+      "exampleUk": "Через вищу затримку в мобільних мережах кожен зайвий запит дорого обходиться."
+    },
+    {
+      "id": "u10.v02",
+      "en": "payload",
+      "uk": "дані, що передаються в запиті чи відповіді",
+      "example": "We reduced the payload by removing fields the interface never used.",
+      "exampleUk": "Ми зменшили обсяг відповіді, прибравши поля, які інтерфейс ніколи не використовував."
+    },
+    {
+      "id": "u10.v03",
+      "en": "round trip",
+      "uk": "запит до сервера й назад",
+      "example": "Each round trip to the server adds about a hundred milliseconds.",
+      "exampleUk": "Кожен запит до сервера й назад додає приблизно сто мілісекунд."
+    },
+    {
+      "id": "u10.v04",
+      "en": "lazy loading",
+      "uk": "відкладене, «ліниве» завантаження",
+      "example": "Lazy loading made our main bundle almost two times smaller.",
+      "exampleUk": "Ліниве завантаження зменшило наш основний бандл майже вдвічі."
+    },
+    {
+      "id": "u10.v05",
+      "en": "cache invalidation",
+      "uk": "скидання кешу, інвалідація кешу",
+      "example": "Cache invalidation is the hardest part of this design.",
+      "exampleUk": "Скидання кешу — найскладніша частина цього рішення."
+    },
+    {
+      "id": "u10.v06",
+      "en": "bottleneck",
+      "uk": "вузьке місце",
+      "example": "The bottleneck wasn't the network but the rendering.",
+      "exampleUk": "Вузьким місцем була не мережа, а рендеринг."
+    },
+    {
+      "id": "u10.v07",
+      "en": "overhead",
+      "uk": "додаткові витрати ресурсів чи часу",
+      "example": "A separate service adds overhead that a small team might not need.",
+      "exampleUk": "Окремий сервіс додає накладних витрат, які невеликій команді можуть бути ні до чого."
+    },
+    {
+      "id": "u10.v08",
+      "en": "fallback",
+      "uk": "запасний варіант",
+      "example": "If the WebSocket connection fails, we use polling as a fallback.",
+      "exampleUk": "Якщо з'єднання через WebSocket не працює, ми як запасний варіант використовуємо опитування сервера."
+    },
+    {
+      "id": "u10.v09",
+      "en": "real-time",
+      "uk": "у реальному часі",
+      "example": "The chat needs real-time updates, so polling every minute won't work.",
+      "exampleUk": "Чату потрібні оновлення в реальному часі, тож опитування раз на хвилину не підійде."
+    },
+    {
+      "id": "u10.v10",
+      "en": "scalable",
+      "uk": "масштабований",
+      "example": "We need an architecture that stays scalable as the team grows.",
+      "exampleUk": "Нам потрібна архітектура, яка залишатиметься масштабованою, коли команда зростатиме."
+    },
+    {
+      "id": "u10.v11",
+      "en": "downside",
+      "uk": "недолік, мінус",
+      "example": "The downside of this approach is a more complex build.",
+      "exampleUk": "Мінус цього підходу — складніша збірка."
+    },
+    {
+      "id": "u10.v12",
+      "en": "under the hood",
+      "uk": "«під капотом», усередині",
+      "example": "Under the hood, the library opens a single connection and reuses it.",
+      "exampleUk": "Під капотом бібліотека відкриває одне з'єднання і використовує його повторно."
+    }
+  ],
+
+  "grammar": {
+    "id": "u10.g",
+    "title": "Relative clauses and hedging",
+    "titleUk": "Означальні підрядні речення та обережні формулювання",
+    "explanationUk": "Коли пояснюєте технічну річ, часто треба уточнити, *який саме* компонент, запит чи екран ви маєте на увазі. Для цього є означальні підрядні речення.\n\n- **that / which** — для речей: the request **that** loads the profile. *That* звучить природніше в розмові.\n- **who** — для людей: a developer **who** joined last month.\n- **where** — для місця: the store **where** we keep the chat state.\n- **whose** — «чий»: users **whose** data is cached.\n- **, which** — коментар до всього попереднього речення: The page waits for three requests, **which** takes two seconds. Тут *that* вжити не можна.\n\nЯкщо займенник не є підметом підрядного речення, його можна пропустити: the library (that) we chose.\n\n**Обережні формулювання (hedging)** звучать професійно й показують, що ви бачите компроміси, а не вірите в одне «правильне» рішення:\n- It depends on… — Це залежить від…\n- The main downside is that… — Головний недолік у тому, що…\n- It might be better to… / I'd probably… — Можливо, краще…\n\n**Типові помилки українців:**\n- Зайвий займенник у кінці: *the component which I wrote it*. Правильно: *the component (that) I wrote*.\n- *What* замість *that*: *the API what we use*. Правильно: *the API that we use*.\n- *It depends from* — калька з «залежить від». Правильно: *It depends on*.\n- *Whose* і *who's* звучать однаково, але *who's* = *who is*.",
+    "examples": [
+      { "en": "This is the hook that handles reconnection.", "uk": "Це хук, який відповідає за перепідключення." },
+      { "en": "The dashboard, which loads ten widgets, felt slow on mobile.", "uk": "Дашборд, який завантажує десять віджетів, працював повільно на мобільних." },
+      { "en": "It's the screen where users spend most of their time.", "uk": "Це екран, на якому користувачі проводять найбільше часу." },
+      { "en": "Users whose session has expired are sent to the login page.", "uk": "Користувачів, у яких закінчилася сесія, перенаправляють на сторінку входу." },
+      { "en": "It depends on the team, but the main downside of gRPC is browser support.", "uk": "Це залежить від команди, але головний недолік gRPC — підтримка в браузерах." },
+      { "en": "It might be better to cache the response for a few minutes.", "uk": "Можливо, краще кешувати відповідь на кілька хвилин." }
+    ],
+    "exercises": [
+      {
+        "id": "u10.g01",
+        "type": "choice",
+        "prompt": "This is the endpoint ___ returns the user profile.",
+        "options": ["what", "that", "where"],
+        "answer": 1,
+        "explanationUk": "Для речей — that або which. What у цій ролі не вживається."
+      },
+      {
+        "id": "u10.g02",
+        "type": "choice",
+        "prompt": "Users ___ connection is slow see a skeleton screen.",
+        "options": ["whose", "who", "which"],
+        "answer": 0,
+        "explanationUk": "З'єднання належить користувачам: «чиє» — whose."
+      },
+      {
+        "id": "u10.g03",
+        "type": "choice",
+        "prompt": "The page waits for three requests, ___ takes almost two seconds.",
+        "options": ["that", "what", "which"],
+        "answer": 2,
+        "explanationUk": "Після коми, коли коментуємо все попереднє речення, тільки which."
+      },
+      {
+        "id": "u10.g04",
+        "type": "choice",
+        "prompt": "The store is the place ___ we keep the chat state.",
+        "options": ["which", "where", "whose"],
+        "answer": 1,
+        "explanationUk": "Місце, де щось зберігається: where."
+      },
+      {
+        "id": "u10.g05",
+        "type": "choice",
+        "prompt": "It depends ___ how often the data changes.",
+        "options": ["from", "of", "on"],
+        "answer": 2,
+        "explanationUk": "Depend on — стале поєднання. Depend from — калька з української."
+      },
+      {
+        "id": "u10.g06",
+        "type": "choice",
+        "prompt": "The main ___ is that the first load gets heavier.",
+        "options": ["downside", "down", "minus side"],
+        "answer": 0,
+        "explanationUk": "The main downside is that… — типовий спосіб назвати мінус рішення."
+      },
+      {
+        "id": "u10.g07",
+        "type": "order",
+        "uk": "Це компонент, який рендерить список повідомлень.",
+        "answer": "This is the component that renders the message list.",
+        "explanationUk": "That одразу після слова, яке воно описує."
+      },
+      {
+        "id": "u10.g08",
+        "type": "order",
+        "uk": "Можливо, краще завантажувати цю частину пізніше.",
+        "answer": "It might be better to load this part later.",
+        "explanationUk": "It might be better to + дієслово — м'яка порада."
+      },
+      {
+        "id": "u10.g09",
+        "type": "order",
+        "uk": "Це залежить від розміру даних.",
+        "answer": "It depends on the size of the data.",
+        "explanationUk": "Depend on + іменник."
+      },
+      {
+        "id": "u10.g10",
+        "type": "order",
+        "uk": "Користувачі, чиї дані закешовані, бачать сторінку миттєво.",
+        "answer": "Users whose data is cached see the page instantly.",
+        "explanationUk": "Whose + іменник: whose data."
+      },
+      {
+        "id": "u10.g11",
+        "type": "order",
+        "uk": "Головний недолік у тому, що збірка стає складнішою.",
+        "answer": "The main downside is that the build gets more complex.",
+        "explanationUk": "The main downside is that + речення."
+      }
+    ]
+  },
+
+  "dialogues": [
+    {
+      "id": "u10.d1",
+      "title": "Designing a chat feature",
+      "contextUk": "Співбесіда з frontend system design: кандидат проєктує фронтенд для чату.",
+      "speakers": { "A": "Interviewer", "B": "Candidate" },
+      "lines": [
+        { "s": "A", "en": "Let's do a short design exercise. How would you build the frontend for a chat?", "uk": "Давайте зробимо невелику вправу з проєктування. Як би ви побудували фронтенд для чату?" },
+        { "s": "B", "en": "First, I'd like to clarify a few things. Do we need group chats or only one-to-one?", "uk": "Спершу я хотів би дещо уточнити. Нам потрібні групові чати чи лише особисті?" },
+        { "s": "A", "en": "Only one-to-one for now, but group chats might come later.", "uk": "Поки що лише особисті, але згодом можуть з'явитися групові." },
+        { "s": "B", "en": "Okay. For real-time messages, I'd use WebSockets, which keep one connection open.", "uk": "Гаразд. Для повідомлень у реальному часі я б використав WebSockets, які тримають одне відкрите з'єднання.", "say": "Okay. For real-time messages, I'd use web sockets, which keep one connection open." },
+        { "s": "A", "en": "What happens if the connection drops?", "uk": "А що буде, якщо з'єднання обірветься?" },
+        { "s": "B", "en": "The client reconnects and fetches the messages that it missed in the meantime.", "uk": "Клієнт перепідключається й підтягує повідомлення, які пропустив за цей час." },
+        { "s": "A", "en": "How would you store the messages on the client?", "uk": "Як би ви зберігали повідомлення на клієнті?" },
+        { "s": "B", "en": "I'd keep them in a store where each conversation has its own list.", "uk": "Я б тримав їх у сторі, де кожна розмова має власний список." },
+        { "s": "A", "en": "And what about very long conversations?", "uk": "А як щодо дуже довгих розмов?" },
+        { "s": "B", "en": "I'd load only the latest messages and fetch older ones when the user scrolls up.", "uk": "Я б завантажував лише останні повідомлення, а старіші підтягував, коли користувач гортає вгору." },
+        { "s": "A", "en": "Would you use virtualization for the list?", "uk": "Ви б використали віртуалізацію для списку?" },
+        { "s": "B", "en": "It depends on the numbers. If conversations are usually short, it might be overkill.", "uk": "Це залежить від цифр. Якщо розмови зазвичай короткі, це може бути зайвим." },
+        { "s": "A", "en": "Fair point. What's the main risk in your design?", "uk": "Слушно. Який головний ризик у вашому рішенні?" },
+        { "s": "B", "en": "The main downside is the complexity around reconnection, so I'd cover it with tests early.", "uk": "Головний недолік — складність із перепідключенням, тому я б рано покрив цю частину тестами." }
+      ],
+      "questions": [
+        { "id": "u10.d1.q1", "q": "What does the candidate choose for real-time messages?", "options": ["Polling every minute", "WebSockets", "Server-side rendering"], "answer": 1 },
+        { "id": "u10.d1.q2", "q": "When will older messages load?", "options": ["When the user scrolls up", "All at once on page load", "Only after a refresh"], "answer": 0 },
+        { "id": "u10.d1.q3", "q": "What does the candidate see as the main risk?", "options": ["High server cost", "Poor browser support", "Complexity around reconnection"], "answer": 2 }
+      ]
+    },
+    {
+      "id": "u10.d2",
+      "title": "Explaining a slow dashboard to a PM",
+      "contextUk": "Продакт-менеджер питає, чому дашборд повільний. Інженер пояснює без зайвих технічних деталей.",
+      "speakers": { "A": "Product manager", "B": "Frontend engineer" },
+      "lines": [
+        { "s": "A", "en": "Users keep saying the dashboard is slow. Can you explain what's going on?", "uk": "Користувачі постійно скаржаться, що дашборд повільний. Можеш пояснити, що відбувається?" },
+        { "s": "B", "en": "Sure. Right now, the page loads its data in three steps, one after another.", "uk": "Звісно. Зараз сторінка завантажує дані в три кроки, один за одним." },
+        { "s": "A", "en": "Why one after another? Is that necessary?", "uk": "Чому один за одним? Це обов'язково?" },
+        { "s": "B", "en": "Not really. Each request waits for the previous one, which adds almost two seconds.", "uk": "Насправді ні. Кожен запит чекає на попередній, і це додає майже дві секунди." },
+        { "s": "A", "en": "So what's the fix?", "uk": "І як це виправити?" },
+        { "s": "B", "en": "We can send the requests in parallel, so the page doesn't wait in a queue.", "uk": "Ми можемо надсилати запити паралельно, щоб сторінка не чекала в черзі." },
+        { "s": "A", "en": "Will that make it fast enough?", "uk": "Цього вистачить, щоб стало достатньо швидко?" },
+        { "s": "B", "en": "It should help a lot. However, there's also a heavy chart library that loads at the start.", "uk": "Це має дуже допомогти. Однак є ще важка бібліотека для графіків, яка завантажується на старті." },
+        { "s": "A", "en": "Can we just remove it?", "uk": "А можна її просто прибрати?" },
+        { "s": "B", "en": "We still need it, but it might be better to load it only when the chart is visible.", "uk": "Вона нам потрібна, але, можливо, краще завантажувати її лише тоді, коли графік видно на екрані." },
+        { "s": "A", "en": "Are there any risks?", "uk": "Чи є якісь ризики?" },
+        { "s": "B", "en": "The main downside is that the chart appears a moment later. Most users won't notice it.", "uk": "Головний мінус у тому, що графік з'являтиметься на мить пізніше. Більшість користувачів цього не помітить." },
+        { "s": "A", "en": "Okay. How long will it take?", "uk": "Гаразд. Скільки часу це займе?" },
+        { "s": "B", "en": "I'd estimate about three days, including testing on slow mobile connections.", "uk": "Я б оцінив приблизно в три дні, включно з тестуванням на повільному мобільному інтернеті." }
+      ],
+      "questions": [
+        { "id": "u10.d2.q1", "q": "Why is the dashboard slow?", "options": ["The server is in another country.", "The requests run one after another.", "The images are too large."], "answer": 1 },
+        { "id": "u10.d2.q2", "q": "What does the engineer suggest for the chart library?", "options": ["Replace it with a table", "Remove it completely", "Load it only when the chart is visible"], "answer": 2 },
+        { "id": "u10.d2.q3", "q": "What is the downside of the change?", "options": ["The chart appears a moment later.", "The page needs a new server.", "Users must log in again."], "answer": 0 }
+      ]
+    }
+  ],
+
+  "interview": [
+    {
+      "id": "u10.i1",
+      "q": "How would you design the frontend for a chat feature?",
+      "qUk": "Як би ви спроєктували фронтенд для чату?",
+      "tipsUk": "Не кидайтеся одразу в технології: спершу уточніть вимоги. Далі пройдіться шарами: зв'язок із сервером, стан, рендеринг, помилки. Назвіть хоча б один компроміс.",
+      "answer": "I'd start by clarifying the requirements, for example whether we need group chats, file uploads or read receipts. For real-time messages, I'd use WebSockets, which keep one connection open, with polling as a fallback. On the client, I'd keep messages in a store where each conversation has its own list, and I'd load only the latest messages first. Older messages would load when the user scrolls up. Messages that fail to send would be marked and retried automatically. The main downside is the complexity around reconnection, so I'd cover that part with tests early. I'd also think about performance for long conversations, but whether we need list virtualization depends on the real numbers.",
+      "keyPhrases": ["I'd start by clarifying the requirements", "which keep one connection open", "The main downside is", "depends on the real numbers"],
+      "followUps": ["How would you handle unread counters?", "What changes if we add group chats?"]
+    },
+    {
+      "id": "u10.i2",
+      "q": "How do you optimize page loading?",
+      "qUk": "Як ви оптимізуєте завантаження сторінки?",
+      "tipsUk": "Почніть з того, що спершу вимірюєте, а не вгадуєте. Дайте конкретний приклад із результатом у загальних цифрах.",
+      "answer": "First, I measure, because the real bottleneck is often not where we expect. I look at the network waterfall and at the main metrics in our monitoring. In one project, our dashboard was slow because the page waited for three requests that ran one after another. We fired them in parallel, which saved almost two seconds. After that, we split the bundle, so users only downloaded the code they needed for the first screen. We also loaded a heavy chart library lazily and moved static files to a CDN. As a result, the dashboard became noticeably faster, especially on mobile. In general, I'd start with the simplest fix and measure again before doing anything complex.",
+      "keyPhrases": ["the real bottleneck", "which saved almost two seconds", "we split the bundle", "I'd start with the simplest fix"],
+      "followUps": ["Which metrics do you track?", "How do you stop performance from getting worse over time?"]
+    },
+    {
+      "id": "u10.i3",
+      "q": "Explain REST and gRPC to a non-technical person.",
+      "qUk": "Поясніть REST і gRPC людині без технічної освіти.",
+      "tipsUk": "Використайте просту аналогію з повсякденного життя й уникайте жаргону. Закінчіть тим, коли що обрати.",
+      "answer": "I'd say that both are ways for the app to talk to the server. REST is like sending a letter in a common language that everyone understands. The browser asks a question, and the server answers in a readable format. It's simple, and it works everywhere. gRPC is more like a short code that both sides agreed on in advance. Messages are smaller and faster, which matters when services talk to each other a lot. However, gRPC is harder to use directly from the browser, and it needs more setup. So the trade-off is speed versus simplicity. For most web features, REST is usually enough, but for heavy internal traffic, gRPC might be the better choice.",
+      "keyPhrases": ["both are ways for the app to talk to the server", "which matters when", "the trade-off is speed versus simplicity", "might be the better choice"],
+      "followUps": ["Where have you used gRPC yourself?", "How would you explain WebSockets in the same way?"]
+    },
+    {
+      "id": "u10.i4",
+      "q": "What trade-offs did you make in a recent project?",
+      "qUk": "Які компроміси ви робили в нещодавньому проєкті?",
+      "tipsUk": "Назвіть два реальні варіанти, критерії вибору та недолік рішення, яке ви обрали. Покажіть, що рішення залежало від контексту команди.",
+      "answer": "In a recent project, we built a product catalog page that had to load fast on mobile. We considered rendering everything on the server, which would give the fastest first screen. However, it would also mean a new server setup that our small team didn't have time to maintain. So we chose a simpler option: a client-rendered page with aggressive caching and lazy loading for images. The main downside was a slightly slower first visit. On the other hand, repeat visits became very fast, and the setup stayed easy to maintain. I think it was the right call for our situation. If the team grows, it might be better to revisit server rendering later.",
+      "keyPhrases": ["which would give the fastest first screen", "The main downside was", "On the other hand", "it might be better to"],
+      "followUps": ["How did you measure the result?", "Would you make the same decision today?"]
+    }
+  ],
+
+  "aiPractice": [
+    {
+      "id": "u10.ai1",
+      "titleUk": "Співбесіда з frontend system design",
+      "prompt": "You are a senior frontend engineer running a system design interview at an international product company. Ask me to design the frontend for one feature, for example a chat, a news feed or a product dashboard. Ask one question at a time and push me to explain trade-offs: caching, loading strategy, real-time updates and error handling. After each of my answers, give short feedback on my English, especially relative clauses with that, which, where and whose, and hedging phrases like it depends on and the main downside is. My level is B1 plus to B2, so speak clearly. Start now."
+    },
+    {
+      "id": "u10.ai2",
+      "titleUk": "Пояснити технічне нетехнічній людині",
+      "prompt": "You are a product manager with no technical background. I am a frontend engineer. Ask me to explain technical topics in simple words, for example caching, WebSockets, REST versus gRPC, or why a page loads slowly. If my explanation is too technical, say that you don't understand and ask me to simplify it. After each explanation, tell me how clear it was and correct my main English mistakes. Start with the first topic now."
+    }
+  ]
+}

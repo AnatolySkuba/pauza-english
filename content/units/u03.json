@@ -1,0 +1,196 @@
+{
+  "id": "u03",
+  "order": 3,
+  "title": "Tech stack and tools",
+  "titleUk": "Технології та інструменти",
+  "level": "B1",
+  "goalsUk": [
+    "Розповідати про свій стек і пояснювати, чому команда обрала ті чи інші інструменти",
+    "Порівнювати фреймворки, бібліотеки й інструменти збирання",
+    "Висловлювати вподобання з prefer, would rather і говорити про минуле з used to",
+    "Пояснювати, як ви обираєте бібліотеки і стежите за новими технологіями"
+  ],
+
+  "phrases": [
+    { "id": "u03.p01", "en": "We use Vue 3 with the Composition API on the frontend.", "uk": "На фронтенді ми використовуємо Vue 3 з Composition API." },
+    { "id": "u03.p02", "en": "I prefer the Composition API to the Options API.", "uk": "Composition API мені подобається більше, ніж Options API.", "noteUk": "prefer X to Y — не prefer X than Y", "tags": ["prefer"] },
+    { "id": "u03.p03", "en": "For me, Vue templates are easier to read than JSX.", "uk": "Як на мене, шаблони Vue легше читати, ніж JSX.", "say": "For me, Vue templates are easier to read than J S X.", "tags": ["comparatives"] },
+    { "id": "u03.p04", "en": "React has a bigger ecosystem, so it's easier to find libraries.", "uk": "У React більша екосистема, тож простіше знайти бібліотеки.", "tags": ["comparatives"] },
+    { "id": "u03.p05", "en": "I'd rather use a well-known library than build everything from scratch.", "uk": "Я радше візьму відому бібліотеку, ніж писатиму все з нуля.", "noteUk": "would rather + дієслово без to + than", "tags": ["would-rather"] },
+    { "id": "u03.p06", "en": "We used to keep all our state in Vuex.", "uk": "Раніше ми тримали весь стан у Vuex.", "say": "We used to keep all our state in View ex.", "tags": ["used-to"] },
+    { "id": "u03.p07", "en": "Pinia is simpler and works much better with TypeScript.", "uk": "Pinia простіша і набагато краще працює з TypeScript.", "tags": ["comparatives"] },
+    { "id": "u03.p08", "en": "TypeScript catches a lot of bugs before they reach production.", "uk": "TypeScript ловить багато багів ще до того, як вони потраплять у продакшн." },
+    { "id": "u03.p09", "en": "Strict mode is a bit slower to write, but much safer.", "uk": "Зі strict mode писати трохи довше, зате набагато безпечніше.", "tags": ["comparatives"] },
+    { "id": "u03.p10", "en": "Vite is the fastest build tool I've worked with.", "uk": "Vite — найшвидший інструмент збирання, з яким я працював.", "say": "Veet is the fastest build tool I've worked with.", "tags": ["superlatives"] },
+    { "id": "u03.p11", "en": "The dev server starts much faster than it used to with Webpack.", "uk": "Дев-сервер запускається набагато швидше, ніж колись із Webpack.", "tags": ["comparatives", "used-to"] },
+    { "id": "u03.p12", "en": "We keep all our apps and shared libraries in an Nx monorepo.", "uk": "Усі наші застосунки та спільні бібліотеки ми тримаємо в монорепозиторії на Nx." },
+    { "id": "u03.p13", "en": "The monorepo makes it easier to share code between projects.", "uk": "Монорепозиторій спрощує повторне використання коду між проєктами.", "tags": ["comparatives"] },
+    { "id": "u03.p14", "en": "Every shared component has its own stories in Storybook.", "uk": "Для кожного спільного компонента є власні stories у Storybook." },
+    { "id": "u03.p15", "en": "Storybook is the best place to check a component in isolation.", "uk": "Storybook — найкраще місце, щоб перевірити компонент ізольовано.", "tags": ["superlatives"] },
+    { "id": "u03.p16", "en": "We use UnoCSS for styling because it's lighter than most alternatives.", "uk": "Для стилів ми використовуємо UnoCSS, бо він легший за більшість альтернатив.", "say": "We use Uno C S S for styling because it's lighter than most alternatives.", "tags": ["comparatives"] },
+    { "id": "u03.p17", "en": "We never hardcode text in components; everything goes through i18n.", "uk": "Ми ніколи не хардкодимо текст у компонентах — усе проходить через i18n." },
+    { "id": "u03.p18", "en": "Supporting right-to-left languages was harder than we expected.", "uk": "Підтримати мови з письмом справа наліво виявилося складніше, ніж ми очікували.", "tags": ["comparatives"] },
+    { "id": "u03.p19", "en": "Before adding a new library, I check its size and how actively it's maintained.", "uk": "Перш ніж додати нову бібліотеку, я перевіряю її розмір і те, наскільки активно її підтримують." },
+    { "id": "u03.p20", "en": "This library is smaller, but the other one has better documentation.", "uk": "Ця бібліотека менша, зате інша має кращу документацію.", "tags": ["comparatives"] },
+    { "id": "u03.p21", "en": "It's not the most popular option, but it fits our use case best.", "uk": "Це не найпопулярніший варіант, але він найкраще підходить для нашого випадку.", "tags": ["superlatives"] },
+    { "id": "u03.p22", "en": "Every tool is a trade-off between speed and flexibility.", "uk": "Кожен інструмент — це компроміс між швидкістю та гнучкістю." },
+    { "id": "u03.p23", "en": "I'd rather not add another dependency for such a small feature.", "uk": "Я б не хотів додавати ще одну залежність заради такої дрібної фічі.", "tags": ["would-rather"] },
+    { "id": "u03.p24", "en": "My favorite tool right now is Vue DevTools.", "uk": "Мій улюблений інструмент зараз — Vue DevTools." },
+    { "id": "u03.p25", "en": "I used to write plain JavaScript, but now I can't imagine working without types.", "uk": "Раніше я писав на чистому JavaScript, а тепер не уявляю роботи без типів.", "tags": ["used-to"] },
+    { "id": "u03.p26", "en": "I keep up with new tech by reading release notes and newsletters.", "uk": "Я стежу за новими технологіями: читаю нотатки до релізів і розсилки.", "noteUk": "keep up with — встигати за, стежити за" },
+    { "id": "u03.p27", "en": "I try a new tool on a side project before suggesting it to the team.", "uk": "Спершу я пробую новий інструмент на пет-проєкті, а вже потім пропоную його команді." },
+    { "id": "u03.p28", "en": "I don't jump on every new framework; I wait until it's stable.", "uk": "Я не кидаюся на кожен новий фреймворк — чекаю, поки він стане стабільним." },
+    { "id": "u03.p29", "en": "I prefer tools that the whole team can learn quickly.", "uk": "Я надаю перевагу інструментам, які вся команда може швидко опанувати.", "tags": ["prefer"] },
+    { "id": "u03.p30", "en": "Which one would you choose for a project like this?", "uk": "Який би ви обрали для такого проєкту?" },
+    { "id": "u03.p31", "en": "We use Vitest for unit tests because it's much faster than Jest.", "uk": "Для юніт-тестів ми використовуємо Vitest, бо він набагато швидший за Jest.", "say": "We use Veetest for unit tests because it's much faster than Jest.", "tags": ["comparatives"] }
+  ],
+
+  "vocab": [
+    { "id": "u03.v01", "en": "tech stack", "uk": "стек, набір технологій", "example": "Our tech stack is fairly standard for a Vue team.", "exampleUk": "Наш стек доволі типовий для команди, що пише на Vue." },
+    { "id": "u03.v02", "en": "trade-off", "uk": "компроміс (вибір між перевагами й недоліками)", "example": "Server-side rendering is a trade-off between speed and complexity.", "exampleUk": "Рендеринг на сервері — це компроміс між швидкістю та складністю." },
+    { "id": "u03.v03", "en": "ecosystem", "uk": "екосистема (бібліотеки, інструменти, спільнота)", "example": "The React ecosystem is huge, but the quality varies a lot.", "exampleUk": "Екосистема React величезна, але якість у ній дуже різна." },
+    { "id": "u03.v04", "en": "build tool", "uk": "інструмент збирання", "example": "Switching the build tool took us two sprints.", "exampleUk": "Перехід на інший інструмент збирання зайняв у нас два спринти." },
+    { "id": "u03.v05", "en": "monorepo", "uk": "монорепозиторій", "example": "In a monorepo, one change can affect several apps.", "exampleUk": "У монорепозиторії одна зміна може вплинути на кілька застосунків." },
+    { "id": "u03.v06", "en": "bundle size", "uk": "розмір бандла", "example": "This chart library would double our bundle size.", "exampleUk": "Ця бібліотека для графіків подвоїла б розмір нашого бандла." },
+    { "id": "u03.v07", "en": "type safety", "uk": "типобезпека", "example": "Type safety is the main reason we moved to TypeScript.", "exampleUk": "Типобезпека — головна причина, чому ми перейшли на TypeScript." },
+    { "id": "u03.v08", "en": "well-maintained", "uk": "активно підтримуваний (про бібліотеку)", "example": "I only add libraries that are well-maintained.", "exampleUk": "Я додаю лише бібліотеки, які активно підтримуються." },
+    { "id": "u03.v09", "en": "boilerplate", "uk": "шаблонний код, який доводиться писати щоразу", "example": "The new store needs much less boilerplate than the old one.", "exampleUk": "Новому стору потрібно набагато менше шаблонного коду, ніж старому." },
+    { "id": "u03.v10", "en": "learning curve", "uk": "складність освоєння", "example": "The learning curve is steeper for React than for Vue.", "exampleUk": "React освоїти складніше, ніж Vue." },
+    { "id": "u03.v11", "en": "keep up with", "uk": "встигати за, стежити за", "example": "It's hard to keep up with every new JavaScript framework.", "exampleUk": "Важко встигати за кожним новим JavaScript-фреймворком." },
+    { "id": "u03.v12", "en": "out of the box", "uk": "одразу, без додаткових налаштувань", "example": "This tool supports TypeScript out of the box.", "exampleUk": "Цей інструмент підтримує TypeScript одразу, без додаткових налаштувань." },
+    { "id": "u03.v13", "en": "component library", "uk": "бібліотека компонентів", "example": "Our component library is shared by three teams.", "exampleUk": "Нашою бібліотекою компонентів користуються три команди." }
+  ],
+
+  "grammar": {
+    "id": "u03.g",
+    "title": "Comparing tools and talking about preferences",
+    "titleUk": "Порівняння інструментів і вподобання",
+    "explanationUk": "**Ступені порівняння**\n- короткі прикметники: *fast → faster → the fastest*, *big → bigger → the biggest*\n- довгі: *flexible → more flexible → the most flexible*\n- винятки: *good → better → the best*, *bad → worse → the worst*\n- після порівняння — **than**: *Vite is faster than Webpack.*\n- підсилення: *much faster, a lot faster, a bit faster*; *twice as fast as*\n\n**Вподобання**\n- **prefer X to Y**: *I prefer Pinia to Vuex.*\n- **would rather + дієслово без to (+ than)**: *I'd rather use TypeScript than plain JavaScript.* Заперечення: *I'd rather not add a new dependency.*\n\n**used to** — те, що було раніше, а тепер ні: *We used to use Webpack.* У питаннях і запереченнях — *use to*: *Did you use to work with jQuery? We didn't use to write tests.*\n\nТипові помилки українськомовних:\n- *more faster, more better* → **faster, better**\n- *faster then Webpack* → **faster than Webpack** (then — «потім»)\n- *I prefer Vue than React* → **I prefer Vue to React**\n- *I would rather to use* → **I would rather use**\n- *the most fast* → **the fastest**\n- *I use to work with jQuery* (про минуле) → **I used to work with jQuery**\n\nПорада: на співбесіді порівнюйте чесно, з обох боків: *React has a bigger ecosystem, but Vue is easier to learn.* Це звучить зріліше, ніж «X найкращий».",
+    "examples": [
+      { "en": "Our new build is much faster than the old one.", "uk": "Наше нове збирання набагато швидше за старе." },
+      { "en": "This is the most flexible table component we've tried.", "uk": "Це найгнучкіший компонент таблиці з усіх, що ми пробували." },
+      { "en": "I prefer small focused libraries to large frameworks.", "uk": "Я віддаю перевагу невеликим вузьким бібліотекам, а не великим фреймворкам." },
+      { "en": "I'd rather write a few more tests than debug in production.", "uk": "Я краще напишу кілька зайвих тестів, ніж буду дебажити в продакшені." },
+      { "en": "We used to deploy manually, but now the pipeline does it.", "uk": "Раніше ми деплоїли вручну, а тепер це робить пайплайн." }
+    ],
+    "exercises": [
+      { "id": "u03.g01", "type": "choice", "prompt": "Pinia is ___ than Vuex for TypeScript projects.", "options": ["more good", "better", "best"], "answer": 1, "explanationUk": "good → better → the best. «More good» не кажемо." },
+      { "id": "u03.g02", "type": "choice", "prompt": "This is ___ date picker we've tested so far.", "options": ["the most simple", "simpler", "the simplest"], "answer": 2, "explanationUk": "simple — короткий прикметник: simple → simpler → the simplest." },
+      { "id": "u03.g03", "type": "choice", "prompt": "I prefer the Composition API ___ the Options API.", "options": ["to", "than", "from"], "answer": 0, "explanationUk": "prefer X to Y. Than — лише після порівняльного ступеня або would rather." },
+      { "id": "u03.g04", "type": "choice", "prompt": "I'd rather ___ a small utility than install a huge library.", "options": ["to write", "write", "writing"], "answer": 1, "explanationUk": "would rather + дієслово без to." },
+      { "id": "u03.g05", "type": "choice", "prompt": "We ___ use jQuery, but we removed it two years ago.", "options": ["use to", "were used to", "used to"], "answer": 2, "explanationUk": "Звичка в минулому, якої вже немає → used to + дієслово." },
+      { "id": "u03.g06", "type": "choice", "prompt": "The new dev server starts much faster ___ the old one.", "options": ["then", "than", "as"], "answer": 1, "explanationUk": "Після порівняльного ступеня — than. Then означає «потім»." },
+      { "id": "u03.g07", "type": "order", "uk": "Я віддаю перевагу TypeScript, а не чистому JavaScript.", "answer": "I prefer TypeScript to plain JavaScript.", "explanationUk": "Порівнюючи вподобання, кажемо prefer X to Y" },
+      { "id": "u03.g08", "type": "order", "uk": "Раніше ми зберігали весь стан у Vuex.", "answer": "We used to keep all our state in Vuex.", "explanationUk": "used to — те, що було раніше, а тепер ні" },
+      { "id": "u03.g09", "type": "order", "uk": "Vite — найшвидший інструмент збирання, який я пробував.", "answer": "Vite is the fastest build tool I've tried.", "explanationUk": "Найвищий ступінь: the + -est" },
+      { "id": "u03.g10", "type": "order", "uk": "Я б краще не додавав ще одну залежність.", "answer": "I'd rather not add another dependency.", "explanationUk": "Заперечення: would rather not + дієслово" },
+      { "id": "u03.g11", "type": "order", "uk": "Ця бібліотека набагато менша, ніж та.", "answer": "This library is much smaller than that one.", "explanationUk": "much підсилює порівняння: much smaller than" }
+    ]
+  },
+
+  "dialogues": [
+    {
+      "id": "u03.d1",
+      "title": "Vue or React?",
+      "contextUk": "Технічна співбесіда: інтерв'юер питає, яким фреймворком кандидат надає перевагу і як він керує станом.",
+      "speakers": { "A": "Interviewer", "B": "Candidate" },
+      "lines": [
+        { "s": "A", "en": "I see you've worked with both Vue and React. Which one do you prefer?", "uk": "Бачу, ви працювали і з Vue, і з React. Якому ви надаєте перевагу?" },
+        { "s": "B", "en": "Honestly, I prefer Vue for most product work, but I like React too.", "uk": "Чесно кажучи, для більшості продуктових задач я обираю Vue, але React мені теж подобається." },
+        { "s": "A", "en": "What makes Vue better for you?", "uk": "Чим Vue кращий для вас?" },
+        { "s": "B", "en": "The templates are easier to read, and the reactivity system feels more natural to me.", "uk": "Шаблони легше читати, а система реактивності здається мені природнішою." },
+        { "s": "A", "en": "And where is React stronger?", "uk": "А в чому сильніший React?" },
+        { "s": "B", "en": "React has a much bigger ecosystem and more job offers. Some libraries only exist for React.", "uk": "У React набагато більша екосистема і більше вакансій. Деякі бібліотеки існують лише для React." },
+        { "s": "A", "en": "Our team uses React. Would that be a problem for you?", "uk": "Наша команда використовує React. Це буде для вас проблемою?" },
+        { "s": "B", "en": "Not at all. The core ideas are the same: components, props and state.", "uk": "Зовсім ні. Основні ідеї ті самі: компоненти, пропси і стан." },
+        { "s": "A", "en": "What about state management?", "uk": "А як щодо керування станом?" },
+        { "s": "B", "en": "We used to use Vuex, but we moved to Pinia. It's simpler and has better TypeScript support.", "uk": "Раніше ми використовували Vuex, але перейшли на Pinia. Вона простіша й краще підтримує TypeScript.", "say": "We used to use View ex, but we moved to Pinia. It's simpler and has better TypeScript support." },
+        { "s": "A", "en": "Would you use a global store for everything?", "uk": "Ви б використовували глобальний стор для всього?" },
+        { "s": "B", "en": "No, I'd rather keep state local when I can. A global store is for shared data only.", "uk": "Ні, я радше тримаю стан локально, коли це можливо. Глобальний стор — лише для спільних даних." },
+        { "s": "A", "en": "That's a reasonable approach.", "uk": "Це розумний підхід." }
+      ],
+      "questions": [
+        { "id": "u03.d1.q1", "q": "Why does the candidate prefer Vue?", "options": ["It has more job offers", "Its templates are easier to read", "It has a bigger ecosystem"], "answer": 1 },
+        { "id": "u03.d1.q2", "q": "Which state manager does the candidate's team use now?", "options": ["Vuex", "Redux", "Pinia"], "answer": 2 },
+        { "id": "u03.d1.q3", "q": "When does the candidate use a global store?", "options": ["Only for shared data", "For all component state", "Never"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "u03.d2",
+      "title": "Choosing a date picker",
+      "contextUk": "Двоє фронтенд-інженерів на короткому дзвінку обирають бібліотеку для вибору дати у формі бронювання.",
+      "speakers": { "A": "Teammate", "B": "Frontend engineer" },
+      "lines": [
+        { "s": "A", "en": "We need a date picker for the booking form. Any ideas?", "uk": "Нам потрібен компонент вибору дати для форми бронювання. Є ідеї?" },
+        { "s": "B", "en": "I looked at three options yesterday. Two of them look good.", "uk": "Учора я переглянув три варіанти. Два з них виглядають непогано." },
+        { "s": "A", "en": "Which one is the most popular?", "uk": "Який із них найпопулярніший?" },
+        { "s": "B", "en": "The first one, but it's also the heaviest. It would add a lot to our bundle size.", "uk": "Перший, але він і найважчий. Він помітно збільшить розмір нашого бандла." },
+        { "s": "A", "en": "And the second one?", "uk": "А другий?" },
+        { "s": "B", "en": "It's much smaller and well-maintained. The documentation is a bit weaker, though.", "uk": "Він набагато менший і активно підтримується. Щоправда, документація трохи слабша." },
+        { "s": "A", "en": "Does it support localization? We need five languages.", "uk": "Він підтримує локалізацію? Нам потрібно п'ять мов." },
+        { "s": "B", "en": "Yes, it works with our i18n setup out of the box.", "uk": "Так, він одразу працює з нашим налаштуванням i18n." },
+        { "s": "A", "en": "What about writing our own component?", "uk": "А якщо написати власний компонент?" },
+        { "s": "B", "en": "I'd rather not. Dates and time zones are harder than they look.", "uk": "Я б не хотів. Дати й часові пояси складніші, ніж здається." },
+        { "s": "A", "en": "Fair point. Let's go with the smaller library then.", "uk": "Слушно. Тоді беремо меншу бібліотеку." },
+        { "s": "B", "en": "Great. I'll add a story in Storybook so everyone can try it.", "uk": "Чудово. Я додам story у Storybook, щоб усі могли її спробувати." }
+      ],
+      "questions": [
+        { "id": "u03.d2.q1", "q": "What is the problem with the most popular library?", "options": ["It is the heaviest", "It has no documentation", "It doesn't support TypeScript"], "answer": 0 },
+        { "id": "u03.d2.q2", "q": "Why doesn't the engineer want to build their own component?", "options": ["There is no time in the sprint", "The designer doesn't like it", "Dates and time zones are harder than they look"], "answer": 2 },
+        { "id": "u03.d2.q3", "q": "What will the engineer do next?", "options": ["Write a ticket for the backend", "Add a story in Storybook", "Remove the old library"], "answer": 1 }
+      ]
+    }
+  ],
+
+  "interview": [
+    {
+      "id": "u03.i1",
+      "q": "Which framework do you prefer and why?",
+      "qUk": "Якому фреймворку ви надаєте перевагу і чому?",
+      "tipsUk": "Дайте чітку відповідь і 2–3 аргументи з порівняннями. Покажіть, що ви не фанат одного інструмента і зважаєте на потреби команди.",
+      "answer": "I prefer Vue for most product work. I've used it every day for about three years, and I find the templates easier to read than React code, especially for new developers. The Composition API also makes it simple to reuse logic between components. That said, I don't think one framework is always better. React has a bigger ecosystem and more ready-made libraries, and I've used it on a couple of projects without problems. In the end, I'd rather choose the tool that fits the team and the product than my personal favorite.",
+      "keyPhrases": ["I prefer Vue", "easier to read than", "That said", "I'd rather choose"],
+      "followUps": ["Would you be comfortable joining a React team?", "What do you dislike about Vue?"]
+    },
+    {
+      "id": "u03.i2",
+      "q": "What is your favorite tool and why?",
+      "qUk": "Який ваш улюблений інструмент і чому?",
+      "tipsUk": "Оберіть один інструмент і поясніть конкретну користь для команди. Розкажіть, як було раніше (used to) і що змінилося.",
+      "answer": "My favorite tool right now is probably Storybook. In our team, we used to build components directly inside pages, and it was hard to see all the states, like loading, empty or error. Now every shared component has its own stories, so we can check it in isolation. It's also the easiest way to discuss a component with our designer, because she can open a link and click through every variant. It made our code reviews faster, and we find visual bugs much earlier than before. For me, that's the best kind of tool: it saves time for the whole team.",
+      "keyPhrases": ["My favorite tool right now", "we used to build", "the easiest way to", "much earlier than before"],
+      "followUps": ["How do you keep stories up to date?", "Is there a tool you stopped using?"]
+    },
+    {
+      "id": "u03.i3",
+      "q": "How do you keep up with new technologies?",
+      "qUk": "Як ви стежите за новими технологіями?",
+      "tipsUk": "Назвіть 2–3 конкретні звички. Покажіть баланс: ви цікавитеся новим, але не тягнете все в продакшн.",
+      "answer": "I try to make it a habit, not a big project. I follow the release notes of the tools we use every day, like Vue, TypeScript and Playwright, and I read one or two frontend newsletters a week. When something looks useful, I try it on a small side project first. I'd rather spend an evening testing a library than add it to production and regret it later. If it works well, I share a short summary with the team, and we decide together. Recently I've also been learning a lot by working with AI coding agents.",
+      "keyPhrases": ["I try to make it a habit", "When something looks useful", "I'd rather spend", "than add it to production"],
+      "followUps": ["What is the last new tool you tried?", "How do you convince the team to try something new?"]
+    },
+    {
+      "id": "u03.i4",
+      "q": "Why TypeScript?",
+      "qUk": "Чому TypeScript?",
+      "tipsUk": "Говоріть про користь для команди й продукту, а не лише «типи — це добре». Чесно згадайте недоліки — це звучить зріліше.",
+      "answer": "For me, TypeScript is mostly about confidence. We used to write plain JavaScript, and a lot of bugs came from simple things like a missing field in an API response. With TypeScript, the editor catches many of those problems before the code even runs. It also makes refactoring much safer, because you immediately see every place you need to update. And the types work as documentation, so new people understand the code faster. Of course, it's a bit slower to write at the start, and complex generic types can be hard to read. But on a bigger project, the trade-off is definitely worth it.",
+      "keyPhrases": ["TypeScript is mostly about confidence", "We used to write plain JavaScript", "much safer", "the trade-off is definitely worth it"],
+      "followUps": ["Do you use strict mode?", "When would you not use TypeScript?"]
+    }
+  ],
+
+  "aiPractice": [
+    {
+      "id": "u03.ai1",
+      "titleUk": "Технічна співбесіда про стек",
+      "prompt": "You are a friendly senior frontend interviewer at an international product company. Interview me about my tech stack: Vue, React, TypeScript, state management, build tools, monorepos and Storybook. Ask one question at a time and wait for my answer. Ask me to compare tools and explain my preferences. After each answer, give short feedback on my English, especially comparatives, superlatives, prefer, would rather and used to. My level is B1, so speak clearly and not too fast. Start now."
+    },
+    {
+      "id": "u03.ai2",
+      "titleUk": "Вибір бібліотеки з колегою",
+      "prompt": "Let's role-play. You are my teammate, a frontend engineer. We need to choose a library for a new feature, for example a chart library or a rich text editor. Suggest a library you like and ask for my opinion. Disagree with me politely at least once, so I have to compare the options and explain the trade-offs. Keep each message short. At the end, tell me which phrases I used well and which sentences I should improve. Start now."
+    }
+  ]
+}

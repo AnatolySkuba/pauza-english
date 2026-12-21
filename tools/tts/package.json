@@ -1,0 +1,10 @@
+{
+  "name": "pauza-tts",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Offline TTS generator for Pauza (kokoro-js for English, macOS say for Ukrainian). Kept separate so CI does not install the model runtime.",
+  "dependencies": {
+    "kokoro-js": "^1.2.1"
+  }
+}

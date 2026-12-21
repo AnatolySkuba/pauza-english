@@ -1,0 +1,119 @@
+{
+  "id": "it-english-b1-b2",
+  "title": "IT English: B1 → B2",
+  "titleUk": "Англійська для IT: B1 → B2",
+  "defaults": {
+    "newPerDay": 12,
+    "sessionMinutes": 3
+  },
+  "units": [
+    {
+      "id": "u01",
+      "title": "Tell me about yourself",
+      "titleUk": "Розкажіть про себе",
+      "level": "B1",
+      "grammar": "Present Simple vs Present Continuous vs Present Perfect (Continuous) for talking about your career: I work / I'm working on / I've been working since…",
+      "topics": "professional self-introduction, current role and company type, years of experience, main stack in one sentence, what you are looking for",
+      "interview": "Tell me about yourself; Walk me through your background; What are you working on right now?; What kind of role are you looking for?"
+    },
+    {
+      "id": "u02",
+      "title": "My role and responsibilities",
+      "titleUk": "Моя роль і обов'язки",
+      "level": "B1",
+      "grammar": "Present Simple for routines + adverbs of frequency; be responsible for / be in charge of / take care of + -ing",
+      "topics": "typical working day, sprint, stand-up, planning, tasks and tickets, team structure (PM, designer, backend, QA), communication channels",
+      "interview": "What does a typical day look like for you?; How is your team organized?; What is your development process?; What are you responsible for?"
+    },
+    {
+      "id": "u03",
+      "title": "Tech stack and tools",
+      "titleUk": "Технології та інструменти",
+      "level": "B1",
+      "grammar": "Comparatives and superlatives; prefer X to Y, would rather, used to",
+      "topics": "Vue vs React, TypeScript, state management, build tools, monorepo, component library and Storybook, localization, choosing a library, keeping up with new tech",
+      "interview": "Which framework do you prefer and why?; What is your favorite tool?; How do you keep up with new technologies?; Why TypeScript?"
+    },
+    {
+      "id": "u04",
+      "title": "Projects and achievements",
+      "titleUk": "Проєкти та досягнення",
+      "level": "B1+",
+      "grammar": "Past Simple vs Present Perfect; describing numbers and trends: increase/decrease/drop/grow by/to/from, cut in half, twice as fast",
+      "topics": "describing a project, my contribution, impact and metrics, performance gains, merged merge requests, shipping features, measuring success",
+      "interview": "Tell me about a project you are proud of; What is your biggest achievement?; How did you measure success?; What was your role in the project?"
+    },
+    {
+      "id": "u05",
+      "title": "Testing, quality and releases",
+      "titleUk": "Тестування, якість і релізи",
+      "level": "B1+",
+      "grammar": "Passive voice (present, past, present perfect, with modals): tests are run, the bug was found, the fix has been deployed, it should be covered",
+      "topics": "unit, component and end-to-end tests, flaky tests, test coverage, regression testing, CI pipelines, release validation, release blockers, monitoring",
+      "interview": "How do you approach testing?; How do you deal with flaky tests?; What does a good release process look like?; Who is responsible for quality?"
+    },
+    {
+      "id": "u06",
+      "title": "Bugs, incidents and problem solving",
+      "titleUk": "Баги, інциденти та розв'язання проблем",
+      "level": "B1+",
+      "grammar": "Narrative tenses: Past Continuous, Past Simple, Past Perfect (while we were deploying, users started…, the cache had expired)",
+      "topics": "investigating production issues, error tracking, logs and dashboards, reproducing a bug, root cause, hotfix, rollback, postmortem, communicating during an incident",
+      "interview": "Describe a difficult bug you fixed; Tell me about a production incident; How do you debug a problem you cannot reproduce?; What did you learn from it?"
+    },
+    {
+      "id": "u07",
+      "title": "Product thinking and experiments",
+      "titleUk": "Продуктове мислення та експерименти",
+      "level": "B1+",
+      "grammar": "First and second conditionals (If we ship it on Friday, we will…; If we had more data, we would…); unless, as long as",
+      "topics": "A/B tests, feature flags, metrics and conversion, monetization, user value, requirements and acceptance criteria, working with product managers, proposing initiatives",
+      "interview": "How do you decide what to build?; Tell me about an A/B test you worked on; How do you work with product managers?; Have you ever proposed a feature?"
+    },
+    {
+      "id": "u08",
+      "title": "Teamwork, code review and feedback",
+      "titleUk": "Командна робота, код-рев'ю та фідбек",
+      "level": "B1+",
+      "grammar": "Modal verbs for suggestions and politeness: could, might, should, would you mind, I'd suggest, it might be worth…",
+      "topics": "code review comments, giving and receiving feedback, disagreeing politely, collaborating with designers, backend and QA, aligning API contracts, asking for help",
+      "interview": "How do you handle disagreements in a team?; How do you give and receive feedback?; Tell me about working with a difficult colleague; What makes a good code review?"
+    },
+    {
+      "id": "u09",
+      "title": "Behavioral interview: STAR stories",
+      "titleUk": "Поведінкова співбесіда: історії за STAR",
+      "level": "B2",
+      "grammar": "Linking words and sequencing: first, then, after that, as a result, however, although, despite, in the end",
+      "topics": "STAR structure (situation, task, action, result), taking initiative, failure and lessons learned, tight deadlines, ownership, conflict, prioritization",
+      "interview": "Tell me about a time you failed; Tell me about a time you took initiative; Describe a situation with a tight deadline; Tell me about a time you had to prioritize"
+    },
+    {
+      "id": "u10",
+      "title": "Explaining technical concepts",
+      "titleUk": "Пояснення технічних концепцій",
+      "level": "B2",
+      "grammar": "Relative clauses (that, which, where, whose) and hedging / trade-offs: it depends on, the main downside is, it might be better to…",
+      "topics": "frontend architecture, performance and loading time, caching, parallel loading, REST versus gRPC, WebSockets and realtime, explaining to non-technical people, frontend system design",
+      "interview": "How would you design the frontend for a chat feature?; How do you optimize page loading?; Explain REST and gRPC to a non-technical person; What trade-offs did you make?"
+    },
+    {
+      "id": "u11",
+      "title": "AI-first development and growth",
+      "titleUk": "AI-first розробка та професійний розвиток",
+      "level": "B2",
+      "grammar": "Future forms: will, be going to, Present Continuous for plans, Future Perfect (by next year I will have…)",
+      "topics": "working with AI coding agents, writing specs, reviewing AI-generated code, risks and quality, productivity, continuous learning, career goals",
+      "interview": "How do you use AI in your daily work?; How do you make sure AI-generated code is good?; Where do you see yourself in five years?; How do you keep learning?"
+    },
+    {
+      "id": "u12",
+      "title": "Career, motivation and the offer",
+      "titleUk": "Кар'єра, мотивація та офер",
+      "level": "B2",
+      "grammar": "Indirect (polite) questions: Could you tell me what…, I was wondering whether…, Do you know if…",
+      "topics": "career change story, motivation, why remote and international teams, strengths and weaknesses, salary expectations, questions for the interviewer, next steps, negotiating an offer, polite closing",
+      "interview": "Why are you looking for a new job?; What are your strengths and weaknesses?; What are your salary expectations?; Do you have any questions for us?"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "updated": "2026-12-21",
+  "newPerDay": 12,
+  "sessionMinutes": 3,
+  "personalShare": 0.3,
+  "unitOrder": [],
+  "focus": [],
+  "suspend": [],
+  "notes": "Initial plan. Adjusted after progress analysis (see docs/WORKFLOW.md)."
+}

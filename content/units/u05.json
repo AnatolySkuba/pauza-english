@@ -1,0 +1,195 @@
+{
+  "id": "u05",
+  "order": 5,
+  "title": "Testing, quality and releases",
+  "titleUk": "Тестування, якість і релізи",
+  "level": "B1+",
+  "goalsUk": [
+    "Розповідати, як у команді організоване тестування: юніт-, компонентні та end-to-end тести",
+    "Пояснювати, як ви боретеся з нестабільними тестами і що для вас означає покриття тестами",
+    "Описувати процес релізу, його перевірку та моніторинг після випуску",
+    "Упевнено використовувати пасивний стан: tests are run, the bug was found, the fix has been deployed"
+  ],
+
+  "phrases": [
+    { "id": "u05.p01", "en": "All unit tests are run on every merge request.", "uk": "Усі юніт-тести запускаються в кожному мердж-реквесті.", "noteUk": "are run — пасив у Present Simple", "tags": ["testing", "passive"] },
+    { "id": "u05.p02", "en": "This change should be covered by a component test.", "uk": "Цю зміну варто покрити компонентним тестом.", "noteUk": "should be covered — пасив із модальним дієсловом", "tags": ["testing", "passive"] },
+    { "id": "u05.p03", "en": "The bug was caught by an end-to-end test before the release.", "uk": "Баг виявив end-to-end тест ще до релізу.", "tags": ["testing", "passive"] },
+    { "id": "u05.p04", "en": "The fix has already been deployed to staging.", "uk": "Виправлення вже задеплоїли на стейджинг.", "noteUk": "has been deployed — пасив у Present Perfect", "tags": ["release", "passive"] },
+    { "id": "u05.p05", "en": "This test is flaky. It fails about once in ten runs.", "uk": "Цей тест нестабільний: він падає приблизно раз на десять запусків.", "tags": ["flaky-tests"] },
+    { "id": "u05.p06", "en": "We've quarantined the flaky test until it's fixed.", "uk": "Ми тимчасово виключили нестабільний тест із прогону, доки його не виправлять.", "noteUk": "quarantine a test — тимчасово вимкнути тест, щоб він не блокував інших", "tags": ["flaky-tests", "passive"] },
+    { "id": "u05.p07", "en": "The pipeline is blocked because the end-to-end stage keeps failing.", "uk": "Пайплайн заблоковано, бо етап end-to-end тестів постійно падає.", "noteUk": "keep + -ing — постійно щось робити", "tags": ["ci", "passive"] },
+    { "id": "u05.p08", "en": "Can you rerun the job? It looks like a network timeout.", "uk": "Можеш перезапустити джобу? Схоже на мережевий тайм-аут.", "tags": ["ci"] },
+    { "id": "u05.p09", "en": "Our test coverage is around eighty percent for the core modules.", "uk": "Покриття тестами основних модулів — близько вісімдесяти відсотків.", "tags": ["coverage"] },
+    { "id": "u05.p10", "en": "I don't chase a coverage number. I focus on critical user flows.", "uk": "Я не женуся за відсотком покриття — я зосереджуюся на критичних сценаріях користувача.", "tags": ["coverage"] },
+    { "id": "u05.p11", "en": "Every release is checked against a short regression checklist.", "uk": "Кожен реліз перевіряють за коротким чеклистом регресії.", "tags": ["release", "passive"] },
+    { "id": "u05.p12", "en": "This is a release blocker. We can't ship until it's resolved.", "uk": "Це блокер релізу. Ми не можемо випускати, доки його не вирішено.", "tags": ["release"] },
+    { "id": "u05.p13", "en": "The release was postponed because a payment test failed.", "uk": "Реліз відклали, бо впав тест оплати.", "tags": ["release", "passive"] },
+    { "id": "u05.p14", "en": "The release candidate is tested by QA on staging first.", "uk": "Реліз-кандидат спершу тестують QA на стейджингу.", "tags": ["release", "passive"] },
+    { "id": "u05.p15", "en": "Snapshot tests broke too often, so we replaced most of them.", "uk": "Снепшот-тести ламалися надто часто, тому ми замінили більшість із них.", "tags": ["testing"] },
+    { "id": "u05.p16", "en": "I usually add a regression test for every bug I fix.", "uk": "Зазвичай я додаю регресійний тест для кожного бага, який виправляю.", "tags": ["testing"] },
+    { "id": "u05.p17", "en": "API calls are mocked in component tests, so they run fast.", "uk": "У компонентних тестах виклики API замокані, тому тести проходять швидко.", "noteUk": "mock — підмінити реальну залежність заглушкою", "tags": ["testing", "passive"] },
+    { "id": "u05.p18", "en": "The full end-to-end suite is run against staging every night.", "uk": "Повний набір end-to-end тестів щоночі проганяють на стейджингу.", "tags": ["testing", "passive"] },
+    { "id": "u05.p19", "en": "Linting and type checks are done before the tests even start.", "uk": "Лінтинг і перевірка типів виконуються ще до запуску тестів.", "tags": ["ci", "passive"] },
+    { "id": "u05.p20", "en": "The new version has been rolled out to ten percent of users.", "uk": "Нову версію розгорнули на десять відсотків користувачів.", "noteUk": "roll out — поступово розгортати", "tags": ["release", "passive"] },
+    { "id": "u05.p21", "en": "After each release, we watch error rates in Sentry for an hour.", "uk": "Після кожного релізу ми годину стежимо за кількістю помилок у Sentry.", "tags": ["monitoring"] },
+    { "id": "u05.p22", "en": "Alerts are sent to the team channel if the error rate goes up.", "uk": "Якщо кількість помилок зростає, сповіщення надходять у канал команди.", "tags": ["monitoring", "passive"] },
+    { "id": "u05.p23", "en": "Who owns quality? Honestly, the whole team does.", "uk": "Хто відповідає за якість? Чесно кажучи, уся команда.", "tags": ["quality"] },
+    { "id": "u05.p24", "en": "QA can't catch everything, so developers test their own code first.", "uk": "QA не можуть виловити все, тож розробники спершу самі тестують свій код.", "tags": ["quality"] },
+    { "id": "u05.p25", "en": "This edge case wasn't covered, and it reached production.", "uk": "Цей крайній випадок не був покритий тестами, і баг потрапив у продакшн.", "tags": ["quality", "passive"] },
+    { "id": "u05.p26", "en": "Let's not merge this until the pipeline is green.", "uk": "Давай не мерджити це, доки пайплайн не стане зеленим.", "tags": ["ci"] },
+    { "id": "u05.p27", "en": "The test passes locally but fails in CI.", "uk": "Тест проходить локально, але падає в CI.", "say": "The test passes locally but fails in C I.", "tags": ["flaky-tests"] },
+    { "id": "u05.p28", "en": "The test depended on the order of execution, so it failed randomly.", "uk": "Тест залежав від порядку виконання, тому падав випадковим чином.", "tags": ["flaky-tests"] },
+    { "id": "u05.p29", "en": "We replaced fixed timeouts with proper waits in Playwright.", "uk": "У Playwright ми замінили фіксовані тайм-аути на нормальні очікування.", "tags": ["flaky-tests"] },
+    { "id": "u05.p30", "en": "Release notes are written by the developer who owns the feature.", "uk": "Примітки до релізу пише розробник, відповідальний за фічу.", "tags": ["release", "passive"] },
+    { "id": "u05.p31", "en": "Has this been tested on mobile Safari?", "uk": "Це вже перевірили в мобільному Safari?", "noteUk": "Has it been tested? — питання в пасиві Present Perfect", "tags": ["testing", "passive"] }
+  ],
+
+  "vocab": [
+    { "id": "u05.v01", "en": "flaky test", "uk": "нестабільний тест (то проходить, то падає без змін у коді)", "example": "A flaky test is worse than no test, because people stop trusting the pipeline.", "exampleUk": "Нестабільний тест гірший, ніж відсутність тесту, бо люди перестають довіряти пайплайну." },
+    { "id": "u05.v02", "en": "test coverage", "uk": "покриття тестами", "example": "High test coverage doesn't mean the important flows are tested.", "exampleUk": "Високе покриття тестами не означає, що важливі сценарії протестовані." },
+    { "id": "u05.v03", "en": "regression", "uk": "регресія (поломка того, що раніше працювало)", "example": "The new filter caused a regression on the search page.", "exampleUk": "Новий фільтр спричинив регресію на сторінці пошуку." },
+    { "id": "u05.v04", "en": "release blocker", "uk": "блокер релізу (проблема, через яку не можна випускати реліз)", "example": "A broken payment form is always a release blocker.", "exampleUk": "Зламана форма оплати — це завжди блокер релізу." },
+    { "id": "u05.v05", "en": "pipeline", "uk": "пайплайн (послідовність автоматичних етапів збирання й перевірки)", "example": "Our pipeline runs linting, unit tests and a build in about ten minutes.", "exampleUk": "Наш пайплайн виконує лінтинг, юніт-тести і збирання приблизно за десять хвилин." },
+    { "id": "u05.v06", "en": "staging", "uk": "стейджинг (тестове середовище, максимально схоже на продакшн)", "example": "Every release is checked on staging before it goes live.", "exampleUk": "Кожен реліз перевіряють на стейджингу, перш ніж він потрапить у продакшн." },
+    { "id": "u05.v07", "en": "to mock", "uk": "мокати, підмінювати залежність заглушкою", "example": "We mock the payment API in component tests.", "exampleUk": "У компонентних тестах ми мокаємо API оплати." },
+    { "id": "u05.v08", "en": "edge case", "uk": "крайній (граничний) випадок", "example": "Empty lists and very long names are typical edge cases.", "exampleUk": "Порожні списки та дуже довгі імена — типові крайні випадки." },
+    { "id": "u05.v09", "en": "smoke test", "uk": "смоук-тест (швидка перевірка, що основні функції працюють)", "example": "After the deploy, we run a quick smoke test of login and checkout.", "exampleUk": "Після деплою ми робимо швидкий смоук-тест входу та оформлення замовлення." },
+    { "id": "u05.v10", "en": "to sign off", "uk": "дати остаточне схвалення, затвердити", "example": "We can release as soon as QA signs off.", "exampleUk": "Ми можемо випускати реліз, щойно QA дасть остаточне схвалення." },
+    { "id": "u05.v11", "en": "rollout", "uk": "розгортання (часто поступове, на частину користувачів)", "example": "We paused the rollout when the error rate went up.", "exampleUk": "Ми призупинили розгортання, коли кількість помилок зросла." },
+    { "id": "u05.v12", "en": "assertion", "uk": "перевірка в тесті (твердження, яке має бути істинним)", "example": "This test has no assertions, so it can never fail.", "exampleUk": "У цьому тесті немає жодної перевірки, тож він ніколи не впаде." }
+  ],
+
+  "grammar": {
+    "id": "u05.g",
+    "title": "Passive voice",
+    "titleUk": "Пасивний стан",
+    "explanationUk": "**Пасивний стан** (Passive voice) потрібен, коли важливо, *що сталося*, а не *хто це зробив*. В IT це дуже часто: тести запускаються, баг знайдено, фікс задеплоєно — і неважливо, хто саме натиснув кнопку.\n\nФормула: **be + третя форма дієслова (V3)**. Змінюється тільки be:\n- Present Simple: *Tests **are run** on every merge request.*\n- Past Simple: *The bug **was found** in production.*\n- Present Perfect: *The fix **has been deployed**.*\n- З модальними: *It **should be covered** by a test. It **can be reproduced** locally.*\n\nЯкщо треба сказати, хто виконав дію, додаємо **by**: *The issue was reported **by** a customer.*\n\nТипові помилки українськомовних:\n- Пропускають be: не *The fix deployed yesterday*, а *The fix **was** deployed yesterday*.\n- Плутають другу і третю форми: не *The test was wrote*, а *The test was **written***.\n- Додають to або гублять be після модального: не *should to be tested* і не *should tested*, а *should **be tested***.\n- Дослівно перекладають «було задеплоєно» як *was been deployed*. Правильно: *was deployed* або *has been deployed*.\n- Ставлять Present Perfect зі словом yesterday: не *The bug has been fixed yesterday*, а *The bug **was fixed** yesterday*.\n\nПорада: на стендапах і в звітах пасив звучить нейтрально й не перекладає провину на людей. *The release was delayed* звучить спокійніше, ніж *QA delayed the release*.",
+    "examples": [
+      { "en": "Unit tests are run on every commit.", "uk": "Юніт-тести запускаються на кожен коміт." },
+      { "en": "The bug was reported by a customer on Monday.", "uk": "Про баг повідомив клієнт у понеділок." },
+      { "en": "The hotfix has been deployed to production.", "uk": "Хотфікс уже задеплоєно в продакшн." },
+      { "en": "This logic should be covered by unit tests.", "uk": "Цю логіку варто покрити юніт-тестами." },
+      { "en": "The release can't be shipped until the blocker is fixed.", "uk": "Реліз не можна випускати, доки блокер не виправлено." }
+    ],
+    "exercises": [
+      { "id": "u05.g01", "type": "choice", "prompt": "All merge requests ___ by at least one teammate.", "options": ["review", "are reviewed", "are reviewing"], "answer": 1, "explanationUk": "Мердж-реквести не переглядають самі себе — їх переглядають. Пасив у Present Simple: are + V3." },
+      { "id": "u05.g02", "type": "choice", "prompt": "The bug ___ by QA yesterday afternoon.", "options": ["was found", "has been found", "is found"], "answer": 0, "explanationUk": "Є точний час у минулому (yesterday), тому Past Simple: was found. Present Perfect із yesterday не вживаємо." },
+      { "id": "u05.g03", "type": "choice", "prompt": "Good news: the fix ___ to production, so you can check it now.", "options": ["was deploying", "deployed", "has been deployed", "is deploy"], "answer": 2, "explanationUk": "Результат важливий зараз (you can check it now), тому Present Perfect Passive: has been + V3." },
+      { "id": "u05.g04", "type": "choice", "prompt": "This edge case should ___ by a unit test.", "options": ["cover", "be covered", "be cover", "to be covered"], "answer": 1, "explanationUk": "Після модального should — be + V3 без to: should be covered." },
+      { "id": "u05.g05", "type": "choice", "prompt": "The release ___ because two tests were failing.", "options": ["postponed", "is postponing", "was postponed"], "answer": 2, "explanationUk": "Реліз не відкладає сам себе — його відклали. Past Simple Passive: was + V3." },
+      { "id": "u05.g06", "type": "choice", "prompt": "Has the new checkout flow ___ on mobile yet?", "options": ["tested", "been tested", "being tested"], "answer": 1, "explanationUk": "Питання в Present Perfect Passive: Has + підмет + been + V3. Слово yet підказує Present Perfect." },
+      { "id": "u05.g07", "type": "order", "uk": "Тести запускаються в кожному мердж-реквесті.", "answer": "Tests are run on every merge request.", "explanationUk": "Present Simple Passive: are + run (V3 від run — run)." },
+      { "id": "u05.g08", "type": "order", "uk": "Баг виявили під час регресійного тестування.", "answer": "The bug was found during regression testing.", "explanationUk": "Пасив у Past Simple: was + found (третя форма від find)." },
+      { "id": "u05.g09", "type": "order", "uk": "Виправлення вже задеплоїли на стейджинг.", "answer": "The fix has already been deployed to staging.", "explanationUk": "already стоїть між has і been." },
+      { "id": "u05.g10", "type": "order", "uk": "Цю зміну варто покрити тестом.", "answer": "This change should be covered by a test.", "explanationUk": "should + be + V3; виконавця вводимо через by." },
+      { "id": "u05.g11", "type": "order", "uk": "Сповіщення надсилаються, коли зростає кількість помилок.", "answer": "Alerts are sent when the error rate goes up.", "explanationUk": "are sent — пасив; після when — звичайний Present Simple." }
+    ]
+  },
+
+  "dialogues": [
+    {
+      "id": "u05.d1",
+      "title": "A flaky test blocks the pipeline",
+      "contextUk": "Робочий чат-дзвінок: розробник скаржиться техліду, що нестабільний end-to-end тест блокує мердж.",
+      "speakers": { "A": "Frontend developer", "B": "Tech lead" },
+      "lines": [
+        { "s": "A", "en": "Hey, the pipeline on my merge request is red again.", "uk": "Привіт, пайплайн у моєму мердж-реквесті знову червоний." },
+        { "s": "B", "en": "Which job failed? Is it the end-to-end stage?", "uk": "Яка джоба впала? Етап end-to-end?" },
+        { "s": "A", "en": "Yes, the checkout test. It passed when I reran it.", "uk": "Так, тест оформлення замовлення. Після перезапуску він пройшов." },
+        { "s": "B", "en": "That test has been flaky for a week. It fails in about one run out of five.", "uk": "Цей тест нестабільний уже тиждень. Він падає приблизно в одному запуску з п'яти." },
+        { "s": "A", "en": "Do we know why? I looked at the logs, and it seems to be a timing issue.", "uk": "Ми знаємо чому? Я подивився логи, і, схоже, проблема в таймінгах." },
+        { "s": "B", "en": "Probably. The button is clicked before the payment form is fully loaded.", "uk": "Мабуть. На кнопку клікають раніше, ніж форма оплати повністю завантажиться." },
+        { "s": "A", "en": "So the test should wait for the form instead of using a fixed timeout.", "uk": "Тобто тест має чекати на форму, а не використовувати фіксований тайм-аут." },
+        { "s": "B", "en": "Exactly. Can you fix it today? Other merge requests are blocked too.", "uk": "Саме так. Зможеш виправити сьогодні? Інші мердж-реквести теж заблоковані." },
+        { "s": "A", "en": "Sure. Should I quarantine it first, so people can merge?", "uk": "Звісно. Може, спершу виключити його з прогону, щоб люди могли мерджити?" },
+        { "s": "B", "en": "Yes, but create a ticket, so it isn't forgotten.", "uk": "Так, але створи тікет, щоб про нього не забули." },
+        { "s": "A", "en": "Will do. I'll run it fifty times locally before I turn it back on.", "uk": "Добре. Перш ніж знову ввімкнути, прожену його локально п'ятдесят разів." },
+        { "s": "B", "en": "Great. Post an update in the team channel when it's done.", "uk": "Чудово. Напиши в канал команди, коли закінчиш." }
+      ],
+      "questions": [
+        { "id": "u05.d1.q1", "q": "Why does the checkout test fail?", "options": ["The payment API is down", "The button is clicked before the form is loaded", "The test data is wrong"], "answer": 1 },
+        { "id": "u05.d1.q2", "q": "What will the developer do first, so others can merge?", "options": ["Skip the whole end-to-end stage", "Delete the test", "Quarantine the test"], "answer": 2 },
+        { "id": "u05.d1.q3", "q": "How will the developer check the fix?", "options": ["Run the test fifty times locally", "Ask QA to test it manually", "Wait for the nightly run"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "u05.d2",
+      "title": "Can we ship today?",
+      "contextUk": "Коротка зустріч перед релізом: продакт-менеджер з'ясовує, чи можна випускати реліз сьогодні.",
+      "speakers": { "A": "Product manager", "B": "Frontend engineer" },
+      "lines": [
+        { "s": "A", "en": "Are we ready to ship today's release?", "uk": "Ми готові випускати сьогоднішній реліз?" },
+        { "s": "B", "en": "Almost. All automated tests have passed, and the regression checklist is done.", "uk": "Майже. Усі автотести пройшли, а чеклист регресії виконано." },
+        { "s": "A", "en": "Good. Is anything still open?", "uk": "Добре. Щось іще відкрите?" },
+        { "s": "B", "en": "One issue was reported by QA this morning. The discount isn't shown in the order summary.", "uk": "Сьогодні вранці QA повідомили про одну проблему. Знижка не відображається в підсумку замовлення." },
+        { "s": "A", "en": "Is that a release blocker?", "uk": "Це блокер релізу?" },
+        { "s": "B", "en": "I think so. Users would see the wrong price before they pay.", "uk": "Думаю, так. Користувачі бачили б неправильну ціну перед оплатою." },
+        { "s": "A", "en": "How long will the fix take?", "uk": "Скільки часу займе виправлення?" },
+        { "s": "B", "en": "The fix is small. It has already been reviewed, and it's being tested on staging now.", "uk": "Виправлення невелике. Його вже переглянули, і зараз його тестують на стейджингу." },
+        { "s": "A", "en": "So can we still release today?", "uk": "Тож ми все ще можемо випустити реліз сьогодні?" },
+        { "s": "B", "en": "Yes, if QA signs off by three. Otherwise, it should be moved to tomorrow morning.", "uk": "Так, якщо QA дадуть добро до третьої. Інакше його варто перенести на завтрашній ранок." },
+        { "s": "A", "en": "Tomorrow is fine. I'd rather wait than ship a pricing bug.", "uk": "Завтра — теж нормально. Краще почекати, ніж випустити баг із цінами." },
+        { "s": "B", "en": "Agreed. After the release, I'll keep an eye on the error dashboards for an hour.", "uk": "Згоден. Після релізу я годину стежитиму за дашбордами помилок." },
+        { "s": "A", "en": "Perfect. Please send a short summary to the release channel.", "uk": "Чудово. Надішли, будь ласка, короткий підсумок у канал релізів." }
+      ],
+      "questions": [
+        { "id": "u05.d2.q1", "q": "What problem did QA find?", "options": ["The page loads too slowly", "The discount isn't shown in the order summary", "The payment button doesn't work"], "answer": 1 },
+        { "id": "u05.d2.q2", "q": "What is the current status of the fix?", "options": ["It's being tested on staging", "It hasn't been written yet", "It's already in production"], "answer": 0 },
+        { "id": "u05.d2.q3", "q": "What will the engineer do after the release?", "options": ["Write release notes", "Start the next feature", "Watch the error dashboards"], "answer": 2 }
+      ]
+    }
+  ],
+
+  "interview": [
+    {
+      "id": "u05.i1",
+      "q": "How do you approach testing?",
+      "qUk": "Як ви підходите до тестування?",
+      "tipsUk": "Опишіть рівні тестів (юніт, компонентні, end-to-end) і чим ви керуєтеся, коли обираєте, що тестувати. Покажіть, що думаєте про ризики для користувачів, а не лише про відсоток покриття.",
+      "answer": "I think about testing in layers. Business logic, like price calculations or form validation, is covered by unit tests, because they're fast and cheap. For components, I test behavior, not implementation details: what the user sees and clicks. Critical user flows, like sign-up and checkout, are covered by end-to-end tests in Playwright, and they're run on every merge request. I don't chase a coverage number. Instead, I ask what would hurt users or the business if it broke, and I make sure that part is tested well. I usually add a regression test for every bug I fix, so the same issue doesn't come back.",
+      "keyPhrases": ["I think about testing in layers", "is covered by unit tests", "I don't chase a coverage number", "I usually add a regression test for every bug I fix"],
+      "followUps": ["What do you not test?", "How do you test components that call an API?"]
+    },
+    {
+      "id": "u05.i2",
+      "q": "How do you deal with flaky tests?",
+      "qUk": "Як ви боретеся з нестабільними тестами?",
+      "tipsUk": "Покажіть процес: не ігнорувати, ізолювати, знайти причину, виправити, перевірити стабільність. Назвіть типові причини — це демонструє реальний досвід.",
+      "answer": "First, I don't ignore them, because flaky tests slowly destroy trust in the pipeline. When a test starts failing randomly, it's quarantined, so it doesn't block other people, and a ticket is created right away. Then I look for the root cause. In my experience, it's usually a timing issue, shared test data, or a test that depends on the order of execution. On my last project, we had several end-to-end tests with fixed timeouts. I replaced them with proper waits for elements and network responses, and random failures dropped almost to zero. Before a test is turned back on, I run it many times in a loop to make sure it's stable.",
+      "keyPhrases": ["destroy trust in the pipeline", "it's quarantined", "a ticket is created right away", "dropped almost to zero"],
+      "followUps": ["How do you find out which tests are flaky?"]
+    },
+    {
+      "id": "u05.i3",
+      "q": "What does a good release process look like?",
+      "qUk": "Як виглядає хороший процес релізу?",
+      "tipsUk": "Пройдіться етапами: перевірка до мерджу, стейджинг, поступове розгортання, моніторинг, відкат. Пасив тут звучить природно: is reviewed, is deployed, is rolled out.",
+      "answer": "For me, a good release process is boring and predictable. Every change is reviewed and tested in the pipeline before it's merged. Then the release candidate is deployed to staging, where we run smoke tests and a short regression checklist. Ideally, new code is rolled out gradually, first to a small share of users. After the release, someone watches error tracking and dashboards for at least an hour, and alerts are sent to the team channel automatically. It's also important that a rollback can be done in a few minutes. If something goes wrong, we should be able to go back quickly and then fix the problem calmly, without pressure.",
+      "keyPhrases": ["boring and predictable", "is deployed to staging", "is rolled out gradually", "a rollback can be done in a few minutes"],
+      "followUps": ["How often do you release?", "What would you improve in your current release process?"]
+    },
+    {
+      "id": "u05.i4",
+      "q": "Who is responsible for quality in a team?",
+      "qUk": "Хто відповідає за якість у команді?",
+      "tipsUk": "Почніть із чіткої позиції (уся команда), потім покажіть, що конкретно робите ви як розробник. Не перекладайте відповідальність на QA.",
+      "answer": "Honestly, the whole team is. QA engineers play a big role, but they can't catch everything, and quality can't be added at the end. As a frontend engineer, I'm responsible for testing my own code first. I write tests together with the feature, I check edge cases like empty states and slow networks, and I test on real devices when the change is risky. In code review, I also ask whether a change is covered by tests. Product managers help too, because clear acceptance criteria make it much easier to know what should be tested. When quality is shared, bugs are found earlier, and they're much cheaper to fix.",
+      "keyPhrases": ["the whole team is", "quality can't be added at the end", "I'm responsible for testing my own code first", "bugs are found earlier"],
+      "followUps": ["What do you do if QA finds a lot of bugs in your feature?"]
+    }
+  ],
+
+  "aiPractice": [
+    {
+      "id": "u05.ai1",
+      "titleUk": "Співбесіда: тестування і релізи",
+      "prompt": "You are a senior frontend engineer interviewing me for a mid-level frontend role at an international product company. Ask me about testing and releases: unit, component and end-to-end tests, flaky tests, test coverage, CI pipelines and monitoring after a release. Ask one question at a time and wait for my answer. After each answer, give short feedback on my English, especially on the passive voice, for example tests are run, the bug was found, the fix has been deployed. My level is B1 plus, so speak clearly and not too fast. Start now."
+    },
+    {
+      "id": "u05.ai2",
+      "titleUk": "Рольова гра: чи випускаємо реліз сьогодні?",
+      "prompt": "Let's role-play a short release meeting. You are a product manager, and I am the frontend engineer. Today's release has one open bug that QA reported this morning. Ask me about the status of the tests, the bug and the fix, and whether we can ship today. Push back a little if my answers are unclear. Keep your lines short. After about eight exchanges, stop and give me feedback on my English, with three more natural ways to say what I said. Start now."
+    }
+  ]
+}

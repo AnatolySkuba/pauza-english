@@ -1,0 +1,192 @@
+{
+  "id": "u02",
+  "order": 2,
+  "title": "My role and responsibilities",
+  "titleUk": "Моя роль і обов'язки",
+  "level": "B1",
+  "goalsUk": [
+    "Описувати свій типовий робочий день, спринт і командні зустрічі",
+    "Пояснювати, як організована команда і хто за що відповідає",
+    "Говорити про свої обов'язки з be responsible for, be in charge of, take care of",
+    "Правильно ставити прислівники частотності (usually, often, hardly ever)"
+  ],
+
+  "phrases": [
+    { "id": "u02.p01", "en": "I usually start my day by checking Slack and my merge requests.", "uk": "Зазвичай я починаю день із перевірки Slack і своїх мердж-реквестів.", "tags": ["adverbs-of-frequency"] },
+    { "id": "u02.p02", "en": "We have a short stand-up every morning at ten.", "uk": "Щоранку о десятій у нас короткий стендап.", "tags": ["present-simple"] },
+    { "id": "u02.p03", "en": "At the stand-up, I share what I did yesterday and what I'm doing today.", "uk": "На стендапі я розповідаю, що зробив учора і що роблю сьогодні.", "tags": ["present-simple"] },
+    { "id": "u02.p04", "en": "We work in two-week sprints.", "uk": "Ми працюємо двотижневими спринтами.", "tags": ["present-simple"] },
+    { "id": "u02.p05", "en": "Sprint planning usually takes about an hour.", "uk": "Планування спринту зазвичай триває близько години.", "tags": ["adverbs-of-frequency"] },
+    { "id": "u02.p06", "en": "I'm responsible for the frontend of our payment flow.", "uk": "Я відповідаю за фронтенд процесу оплати.", "noteUk": "be responsible for + іменник або -ing", "tags": ["responsibilities"] },
+    { "id": "u02.p07", "en": "I'm in charge of releasing the web app every week.", "uk": "Я відповідаю за щотижневий реліз вебзастосунку.", "noteUk": "be in charge of — відповідати й керувати процесом", "tags": ["responsibilities"] },
+    { "id": "u02.p08", "en": "I also take care of updating our dependencies.", "uk": "Також я займаюся оновленням наших залежностей.", "noteUk": "take care of + -ing — займатися чимось, брати на себе", "tags": ["responsibilities"] },
+    { "id": "u02.p09", "en": "I'm responsible for reviewing most frontend merge requests.", "uk": "На мені рев'ю більшості фронтенд-мердж-реквестів.", "tags": ["responsibilities"] },
+    { "id": "u02.p10", "en": "I'm in charge of onboarding new frontend developers.", "uk": "Я відповідаю за онбординг нових фронтенд-розробників.", "tags": ["responsibilities"] },
+    { "id": "u02.p11", "en": "Our team has a product manager, a designer, two backend engineers and a QA engineer.", "uk": "У нашій команді є продакт-менеджер, дизайнер, двоє бекенд-інженерів і QA-інженер.", "tags": ["present-simple"] },
+    { "id": "u02.p12", "en": "I work closely with our designer on new screens.", "uk": "Я тісно співпрацюю з нашим дизайнером над новими екранами.", "tags": ["present-simple"] },
+    { "id": "u02.p13", "en": "Our product manager writes the tickets, and we estimate them together.", "uk": "Наш продакт-менеджер пише тікети, а ми разом їх оцінюємо.", "tags": ["present-simple"] },
+    { "id": "u02.p14", "en": "I usually pick up tickets from the top of the backlog.", "uk": "Зазвичай я беру тікети з верхівки беклогу.", "noteUk": "pick up a ticket — взяти тікет у роботу", "tags": ["adverbs-of-frequency"] },
+    { "id": "u02.p15", "en": "I always move the ticket to In Review when I open a merge request.", "uk": "Коли я відкриваю мердж-реквест, я завжди переводжу тікет у статус In Review.", "tags": ["adverbs-of-frequency"] },
+    { "id": "u02.p16", "en": "We hardly ever have meetings on Fridays, so it's a good focus day.", "uk": "У п'ятницю в нас майже ніколи немає зустрічей, тож це хороший день для зосередженої роботи.", "noteUk": "hardly ever = майже ніколи; not не додаємо", "tags": ["adverbs-of-frequency"] },
+    { "id": "u02.p17", "en": "Most of our communication happens in Slack threads.", "uk": "Здебільшого ми спілкуємося в тредах у Slack." },
+    { "id": "u02.p18", "en": "For bigger questions, we usually jump on a quick call.", "uk": "Якщо питання складніше, ми зазвичай коротко зідзвонюємося.", "noteUk": "jump on a call — швидко зідзвонитися", "tags": ["adverbs-of-frequency"] },
+    { "id": "u02.p19", "en": "We document decisions in Confluence so nobody has to ask twice.", "uk": "Ми фіксуємо рішення в Confluence, щоб нікому не доводилося питати двічі." },
+    { "id": "u02.p20", "en": "I'm often the person who checks the designs before development starts.", "uk": "Часто саме я переглядаю макети до початку розробки.", "tags": ["adverbs-of-frequency"] },
+    { "id": "u02.p21", "en": "Once a sprint, we have a retro to discuss what went well.", "uk": "Раз на спринт у нас ретро, де ми обговорюємо, що вдалося." },
+    { "id": "u02.p22", "en": "We have a demo at the end of every sprint.", "uk": "Наприкінці кожного спринту в нас демо." },
+    { "id": "u02.p23", "en": "I spend about half of my time on new features.", "uk": "Приблизно половину часу я витрачаю на нові фічі." },
+    { "id": "u02.p24", "en": "The rest of the time goes to bug fixes, reviews and meetings.", "uk": "Решта часу йде на виправлення багів, рев'ю та зустрічі." },
+    { "id": "u02.p25", "en": "I sometimes help our QA engineer with test cases for new features.", "uk": "Іноді я допомагаю нашому QA-інженеру з тест-кейсами для нових фіч.", "tags": ["adverbs-of-frequency"] },
+    { "id": "u02.p26", "en": "I never merge my own code without at least one approval.", "uk": "Я ніколи не мерджу власний код без принаймні одного схвалення.", "tags": ["adverbs-of-frequency"] },
+    { "id": "u02.p27", "en": "Before I start a ticket, I make sure the requirements are clear.", "uk": "Перш ніж братися за тікет, я переконуюся, що вимоги зрозумілі." },
+    { "id": "u02.p28", "en": "If a ticket is too big, I split it into smaller tasks.", "uk": "Якщо тікет завеликий, я розбиваю його на менші задачі." },
+    { "id": "u02.p29", "en": "I keep our product manager updated in the ticket comments.", "uk": "Я тримаю продакт-менеджера в курсі через коментарі в тікеті.", "noteUk": "keep someone updated — тримати когось у курсі" },
+    { "id": "u02.p30", "en": "I'm also the go-to person for our design system.", "uk": "Також із питань нашої дизайн-системи звертаються саме до мене." },
+    { "id": "u02.p31", "en": "My job is to turn designs and requirements into working features.", "uk": "Моя робота — перетворювати макети й вимоги на робочі фічі." }
+  ],
+
+  "vocab": [
+    { "id": "u02.v01", "en": "stand-up", "uk": "стендап, коротка щоденна зустріч команди", "example": "Our stand-up never takes more than fifteen minutes.", "exampleUk": "Наш стендап ніколи не триває довше ніж п'ятнадцять хвилин." },
+    { "id": "u02.v02", "en": "sprint planning", "uk": "планування спринту", "example": "During sprint planning, we decide what goes into the next two weeks.", "exampleUk": "Під час планування спринту ми вирішуємо, що робитимемо найближчі два тижні." },
+    { "id": "u02.v03", "en": "backlog", "uk": "беклог, список запланованих задач", "example": "The backlog is sorted by priority.", "exampleUk": "Беклог відсортовано за пріоритетом." },
+    { "id": "u02.v04", "en": "ticket", "uk": "тікет, задача в трекері", "example": "Every change should have a ticket in Jira.", "exampleUk": "Для кожної зміни має бути тікет у Jira." },
+    { "id": "u02.v05", "en": "estimate", "uk": "оцінювати обсяг роботи; оцінка", "example": "We estimate tickets in story points.", "exampleUk": "Ми оцінюємо тікети в стор-поінтах." },
+    { "id": "u02.v06", "en": "go-to person", "uk": "людина, до якої звертаються з певних питань", "example": "She's the go-to person for anything related to payments.", "exampleUk": "З усього, що стосується платежів, звертаються до неї." },
+    { "id": "u02.v07", "en": "workload", "uk": "робоче навантаження", "example": "My workload is usually heavier at the start of a sprint.", "exampleUk": "На початку спринту моє навантаження зазвичай більше." },
+    { "id": "u02.v08", "en": "retrospective", "uk": "ретроспектива, ретро", "example": "In the last retrospective, we agreed to write smaller tickets.", "exampleUk": "На останній ретроспективі ми домовилися писати менші тікети." },
+    { "id": "u02.v09", "en": "point of contact", "uk": "контактна особа", "example": "I'm the main point of contact for the mobile team.", "exampleUk": "Я основна контактна особа для мобільної команди." },
+    { "id": "u02.v10", "en": "hand off", "uk": "передавати роботу далі", "example": "Designers hand off final mockups in Figma.", "exampleUk": "Дизайнери передають фінальні макети у Figma." },
+    { "id": "u02.v11", "en": "day-to-day", "uk": "щоденний, повсякденний", "example": "My day-to-day work is mostly in Vue and TypeScript.", "exampleUk": "У повсякденній роботі я здебільшого пишу на Vue і TypeScript." },
+    { "id": "u02.v12", "en": "async communication", "uk": "асинхронна комунікація (без очікування миттєвої відповіді)", "example": "We prefer async communication, so we write a lot in Slack.", "exampleUk": "Ми надаємо перевагу асинхронній комунікації, тому багато пишемо в Slack." },
+    { "id": "u02.v13", "en": "set priorities", "uk": "визначати пріоритети", "example": "Our product manager sets the priorities for each sprint.", "exampleUk": "Наш продакт-менеджер визначає пріоритети на кожен спринт." }
+  ],
+
+  "grammar": {
+    "id": "u02.g",
+    "title": "Routines and responsibilities",
+    "titleUk": "Рутина та обов'язки",
+    "explanationUk": "**Present Simple** описує рутину і те, що відбувається регулярно: *We have a stand-up every morning. I review merge requests after lunch.* Не забувайте закінчення **-s** у третій особі однини: *Our designer prepares the mockups.*\n\n**Прислівники частотності** (always, usually, often, sometimes, rarely, hardly ever, never) ставимо **перед основним дієсловом**, але **після to be**:\n- *I usually start with code review.*\n- *I'm always on time for the stand-up.*\n- Вирази *every day, once a sprint, twice a week* зазвичай стоять у кінці речення.\n\n**Як говорити про обов'язки:**\n- **be responsible for + -ing** — відповідати за: *I'm responsible for maintaining the design system.*\n- **be in charge of + -ing** — звучить сильніше, «керую цим процесом»: *I'm in charge of releasing the app.*\n- **take care of + -ing** — займатися, брати на себе: *I take care of updating dependencies.*\n\nПісля прийменників for і of дієслово завжди має форму **-ing**.\n\nТипові помилки:\n- *I responsible for…* → **I'm responsible for…** (не губіть am, is, are)\n- *I'm responsible to review* → **I'm responsible for reviewing**\n- *I check always my email* → **I always check my email**\n- *Our designer make the mockups* → **Our designer makes the mockups**\n- *I don't hardly ever work late* → **I hardly ever work late** (hardly ever уже заперечення)\n- *We have meeting every Monday* → **We have a meeting every Monday**",
+    "examples": [
+      { "en": "I usually review merge requests right after the stand-up.", "uk": "Зазвичай я роблю рев'ю мердж-реквестів одразу після стендапу." },
+      { "en": "Our designer is always available for quick questions.", "uk": "Наш дизайнер завжди на зв'язку, якщо є швидкі питання." },
+      { "en": "I'm responsible for maintaining our component library.", "uk": "Я відповідаю за підтримку нашої бібліотеки компонентів." },
+      { "en": "Our team lead is in charge of planning releases.", "uk": "Наш тимлід відповідає за планування релізів." },
+      { "en": "I take care of writing the release notes.", "uk": "Я займаюся написанням нотаток до релізу." }
+    ],
+    "exercises": [
+      { "id": "u02.g01", "type": "choice", "prompt": "I ___ my merge requests before the stand-up.", "options": ["check usually", "usually check", "usually checks"], "answer": 1, "explanationUk": "Прислівник частотності стоїть перед основним дієсловом; з I — без -s." },
+      { "id": "u02.g02", "type": "choice", "prompt": "Our designer ___ the final mockups in Figma.", "options": ["prepare", "is prepare", "prepares"], "answer": 2, "explanationUk": "Третя особа однини в Present Simple — закінчення -s." },
+      { "id": "u02.g03", "type": "choice", "prompt": "I'm responsible for ___ our design system.", "options": ["maintaining", "maintain", "to maintain"], "answer": 0, "explanationUk": "Після прийменника for — дієслово з -ing." },
+      { "id": "u02.g04", "type": "choice", "prompt": "Our tech lead is ___ charge of the release schedule.", "options": ["on", "in", "at"], "answer": 1, "explanationUk": "Стійкий вираз: be in charge of." },
+      { "id": "u02.g05", "type": "choice", "prompt": "We ___ late for the stand-up.", "options": ["rarely are", "rarely is", "are rarely"], "answer": 2, "explanationUk": "З дієсловом to be прислівник частотності ставимо після нього: we are rarely." },
+      { "id": "u02.g06", "type": "choice", "prompt": "I take care ___ updating our dependencies.", "options": ["about", "for", "of", "with"], "answer": 2, "explanationUk": "Стійкий вираз: take care of + -ing. Не плутайте з «турбуватися про» — care about." },
+      { "id": "u02.g07", "type": "order", "uk": "Зазвичай я починаю день із перевірки мердж-реквестів.", "answer": "I usually start my day by checking merge requests.", "explanationUk": "usually перед дієсловом; by + -ing — «з того, що…»" },
+      { "id": "u02.g08", "type": "order", "uk": "Я відповідаю за випуск вебзастосунку.", "answer": "I'm responsible for releasing the web app.", "explanationUk": "Після be responsible for дієслово має форму -ing" },
+      { "id": "u02.g09", "type": "order", "uk": "У нас стендап щоранку о десятій.", "answer": "We have a stand-up every morning at ten.", "explanationUk": "Регулярна подія — Present Simple; every morning у кінці речення" },
+      { "id": "u02.g10", "type": "order", "uk": "Наш продакт-менеджер завжди пише чіткі тікети.", "answer": "Our product manager always writes clear tickets.", "explanationUk": "always перед дієсловом, writes — з -s у третій особі" },
+      { "id": "u02.g11", "type": "order", "uk": "Я майже ніколи не працюю у вихідні.", "answer": "I hardly ever work on weekends.", "explanationUk": "hardly ever уже має заперечне значення, тому без don't" }
+    ]
+  },
+
+  "dialogues": [
+    {
+      "id": "u02.d1",
+      "title": "A typical day in your team",
+      "contextUk": "Співбесіда з hiring-менеджером: кандидат описує свій робочий день і зону відповідальності.",
+      "speakers": { "A": "Hiring manager", "B": "Candidate" },
+      "lines": [
+        { "s": "A", "en": "Can you describe a typical working day in your current team?", "uk": "Чи можете описати типовий робочий день у вашій поточній команді?" },
+        { "s": "B", "en": "Sure. I usually start around nine and check my messages and open merge requests.", "uk": "Звісно. Зазвичай я починаю близько дев'ятої і переглядаю повідомлення та відкриті мердж-реквести." },
+        { "s": "A", "en": "Do you have a daily stand-up?", "uk": "У вас є щоденний стендап?" },
+        { "s": "B", "en": "Yes, at ten. It's short, usually about fifteen minutes.", "uk": "Так, о десятій. Він короткий, зазвичай близько п'ятнадцяти хвилин." },
+        { "s": "A", "en": "And after that?", "uk": "А після цього?" },
+        { "s": "B", "en": "After that I focus on my tickets. I try to keep a few hours free for deep work.", "uk": "Після цього я зосереджуюся на своїх тікетах. Намагаюся залишати кілька годин для зосередженої роботи." },
+        { "s": "A", "en": "Who decides what you work on?", "uk": "Хто вирішує, над чим ви працюєте?" },
+        { "s": "B", "en": "Our product manager sets the priorities, and we choose tickets together during sprint planning.", "uk": "Наш продакт-менеджер визначає пріоритети, а ми разом обираємо тікети під час планування спринту." },
+        { "s": "A", "en": "What are you personally responsible for?", "uk": "За що ви відповідаєте особисто?" },
+        { "s": "B", "en": "I'm responsible for the payment pages, and I'm in charge of our weekly web release.", "uk": "Я відповідаю за сторінки оплати, а також за наш щотижневий вебреліз." },
+        { "s": "A", "en": "How do you communicate with the backend team?", "uk": "Як ви комунікуєте з бекенд-командою?" },
+        { "s": "B", "en": "Mostly in Slack threads. For anything complicated, we jump on a quick call.", "uk": "Здебільшого в тредах у Slack. Якщо щось складне — коротко зідзвонюємося." },
+        { "s": "A", "en": "Sounds like a well-organized process.", "uk": "Схоже на добре організований процес." },
+        { "s": "B", "en": "It is. We also have a retro every two weeks, so we keep improving it.", "uk": "Так і є. Також кожні два тижні в нас ретро, тож ми постійно його вдосконалюємо." }
+      ],
+      "questions": [
+        { "id": "u02.d1.q1", "q": "How long does the stand-up usually take?", "options": ["About an hour", "About five minutes", "About fifteen minutes"], "answer": 2 },
+        { "id": "u02.d1.q2", "q": "Who sets the priorities for the team?", "options": ["The tech lead", "The product manager", "The candidate"], "answer": 1 },
+        { "id": "u02.d1.q3", "q": "What is the candidate in charge of?", "options": ["The weekly web release", "Hiring new developers", "The backend API"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "u02.d2",
+      "title": "How things work here",
+      "contextUk": "Новий QA-інженер щойно приєднався до команди й питає фронтенд-інженера, як усе влаштовано.",
+      "speakers": { "A": "New QA engineer", "B": "Frontend engineer" },
+      "lines": [
+        { "s": "A", "en": "Hi! I'm the new QA engineer. Do you have a minute to explain how the team works?", "uk": "Привіт! Я новий QA-інженер у команді. Маєш хвилинку пояснити, як у нас усе працює?" },
+        { "s": "B", "en": "Of course. With you, we're eight: a product manager, a designer, three backend engineers, two frontend engineers and you.", "uk": "Звісно. Разом із тобою нас восьмеро: продакт-менеджер, дизайнер, троє бекенд-інженерів, двоє фронтенд-інженерів і ти." },
+        { "s": "A", "en": "And where do the tasks come from?", "uk": "А звідки беруться задачі?" },
+        { "s": "B", "en": "Our product manager writes tickets in Jira. We estimate them together at sprint planning.", "uk": "Наш продакт-менеджер пише тікети в Jira. Ми разом оцінюємо їх на плануванні спринту." },
+        { "s": "A", "en": "When should I start testing a ticket?", "uk": "Коли мені починати тестувати тікет?" },
+        { "s": "B", "en": "When it's in the Ready for QA column. We always add a link to the test environment.", "uk": "Коли він у колонці Ready for QA. Ми завжди додаємо посилання на тестове середовище." },
+        { "s": "A", "en": "Great. Who should I ask about frontend bugs?", "uk": "Чудово. Кого питати про баги на фронтенді?" },
+        { "s": "B", "en": "Me. I'm the go-to person for the frontend, so feel free to ask.", "uk": "Мене. З питань фронтенду зазвичай звертаються до мене, тож питай сміливо." },
+        { "s": "A", "en": "Do you prefer messages or calls?", "uk": "Тобі зручніше, щоб писали чи дзвонили?" },
+        { "s": "B", "en": "Messages first, please. I often have focus time in the afternoon.", "uk": "Спершу повідомлення, будь ласка. Після обіду в мене часто час для зосередженої роботи." },
+        { "s": "A", "en": "Got it. And how often do we release?", "uk": "Зрозумів. А як часто в нас релізи?" },
+        { "s": "B", "en": "Every Thursday. I'm in charge of the web release, so we'll work together a lot.", "uk": "Щочетверга. Я відповідаю за вебреліз, тож ми багато працюватимемо разом." }
+      ],
+      "questions": [
+        { "id": "u02.d2.q1", "q": "How many frontend engineers are on the team?", "options": ["Three", "Four", "Two"], "answer": 2 },
+        { "id": "u02.d2.q2", "q": "When should QA start testing a ticket?", "options": ["Right after sprint planning", "When it's in the Ready for QA column", "When the product manager sends a message"], "answer": 1 },
+        { "id": "u02.d2.q3", "q": "How often does the team release?", "options": ["Every Thursday", "Every day", "Once a sprint"], "answer": 0 }
+      ]
+    }
+  ],
+
+  "interview": [
+    {
+      "id": "u02.i1",
+      "q": "What does a typical day look like for you?",
+      "qUk": "Як виглядає ваш типовий робочий день?",
+      "tipsUk": "Опишіть день у хронологічному порядку, використовуючи прислівники частотності. Покажіть баланс між кодом, комунікацією та рев'ю.",
+      "answer": "My day usually starts with messages and code review. I check the merge requests that are waiting for me, because I don't want to block anyone. At ten we have a short stand-up, where everyone shares progress and blockers. After that I focus on my main ticket for a few hours. In the afternoon I often have a call with our designer or the backend team to clarify details. I always try to leave some time at the end of the day to update my tickets and write a short summary in Slack. On Fridays we hardly ever have meetings, so I use that time for bigger tasks.",
+      "keyPhrases": ["My day usually starts with", "At ten we have a short stand-up", "After that I focus on", "we hardly ever have meetings"],
+      "followUps": ["How do you handle interruptions?", "How much of your time is spent on meetings?"]
+    },
+    {
+      "id": "u02.i2",
+      "q": "How is your team organized?",
+      "qUk": "Як організована ваша команда?",
+      "tipsUk": "Назвіть ролі й кількість людей, потім розкажіть, як ви співпрацюєте. Не називайте реальних колег і компанію.",
+      "answer": "We're a cross-functional product team of about eight people. We have a product manager, a designer, a QA engineer, three backend engineers and two frontend engineers, including me. The product manager is in charge of priorities and talks to stakeholders. The designer prepares mockups in Figma, and we usually review them together before development starts. Backend and frontend engineers work on the same tickets, so we stay in close contact. Most of our communication happens in Slack, and we document important decisions in Confluence. I like this setup because everyone understands the goal of a feature, not only their own part.",
+      "keyPhrases": ["cross-functional product team", "is in charge of", "we stay in close contact", "Most of our communication happens in Slack"],
+      "followUps": ["Who do you work with most closely?", "What would you change in your team's setup?"]
+    },
+    {
+      "id": "u02.i3",
+      "q": "What is your development process?",
+      "qUk": "Який у вас процес розробки?",
+      "tipsUk": "Пройдіться кроками: тікет → розробка → рев'ю → тестування → реліз. Скажіть, що саме ви робите на кожному етапі.",
+      "answer": "We work in two-week sprints. At sprint planning, we estimate tickets and agree on what we can deliver. When I pick up a ticket, I first make sure the requirements and designs are clear. If something is missing, I ask the product manager before I start coding. I usually open a draft merge request early, so the team can see the direction. Every merge request needs at least one approval and green tests in the pipeline. After that, our QA engineer tests it on a staging environment, and we release every week. At the end of the sprint, we have a demo and a retro.",
+      "keyPhrases": ["We work in two-week sprints", "When I pick up a ticket", "I first make sure", "Every merge request needs"],
+      "followUps": ["What happens if a ticket is not finished by the end of the sprint?", "How do you estimate tasks?"]
+    },
+    {
+      "id": "u02.i4",
+      "q": "What are you responsible for in your current role?",
+      "qUk": "За що ви відповідаєте на поточній посаді?",
+      "tipsUk": "Використайте be responsible for, be in charge of, take care of + -ing. Назвіть 3–4 зони відповідальності — від головної до другорядних.",
+      "answer": "My main area is the payment and subscription part of our web app. I'm responsible for building new features there and keeping them stable. I'm also in charge of our weekly web release, so I check that everything is merged, tested and ready to go. Besides that, I take care of maintaining our shared component library and updating dependencies. I review a lot of frontend merge requests, and I help new developers during their first weeks. So my role is not only writing code, but also making sure the frontend side of the team runs smoothly.",
+      "keyPhrases": ["My main area is", "I'm responsible for building", "I'm also in charge of", "I take care of maintaining"],
+      "followUps": ["Which of these responsibilities do you enjoy most?", "What happens when you are on vacation?"]
+    }
+  ],
+
+  "aiPractice": [
+    {
+      "id": "u02.ai1",
+      "titleUk": "Співбесіда: ваш робочий день і обов'язки",
+      "prompt": "You are a hiring manager at an international product company interviewing me for a frontend engineer position. Ask me about my typical working day, how my team is organized, our development process and what I'm responsible for. Ask one question at a time and wait for my answer. After each answer, correct my mistakes with adverbs of frequency and phrases like responsible for, in charge of and take care of, then ask a natural follow-up question. My level is B1, so speak clearly. Start now."
+    }
+  ]
+}

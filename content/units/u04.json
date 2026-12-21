@@ -1,0 +1,194 @@
+{
+  "id": "u04",
+  "order": 4,
+  "title": "Projects and achievements",
+  "titleUk": "Проєкти та досягнення",
+  "level": "B1+",
+  "goalsUk": [
+    "Розповідати про проєкт: контекст, ваш внесок і результат",
+    "Описувати вплив роботи через цифри й тенденції (increased by, dropped from … to, twice as fast)",
+    "Правильно обирати Past Simple чи Present Perfect, коли говорите про досягнення",
+    "Пояснювати, як команда вимірювала успіх"
+  ],
+
+  "phrases": [
+    { "id": "u04.p01", "en": "One project I'm really proud of is the redesign of our onboarding.", "uk": "Один із проєктів, яким я справді пишаюся, — це редизайн нашого онбордингу." },
+    { "id": "u04.p02", "en": "I led the frontend part of the project from start to finish.", "uk": "Я вів фронтенд-частину проєкту від початку до кінця.", "tags": ["past-simple"] },
+    { "id": "u04.p03", "en": "My main contribution was the new payment form and its validation.", "uk": "Моїм головним внеском були нова платіжна форма та її валідація.", "tags": ["past-simple"] },
+    { "id": "u04.p04", "en": "We launched the first version in about six weeks.", "uk": "Ми запустили першу версію приблизно за шість тижнів.", "tags": ["past-simple"] },
+    { "id": "u04.p05", "en": "Conversion on the payment page increased by about fifteen percent.", "uk": "Конверсія на сторінці оплати зросла приблизно на п'ятнадцять відсотків.", "noteUk": "increase by — зрости на (різниця)", "tags": ["trends"] },
+    { "id": "u04.p06", "en": "The page load time dropped from four seconds to under two.", "uk": "Час завантаження сторінки скоротився з чотирьох секунд до менш ніж двох.", "noteUk": "from … to — з якого значення до якого", "tags": ["trends"] },
+    { "id": "u04.p07", "en": "We cut the bundle size almost in half.", "uk": "Ми зменшили розмір бандла майже вдвічі.", "tags": ["trends"] },
+    { "id": "u04.p08", "en": "The search page now loads twice as fast as before.", "uk": "Сторінка пошуку тепер завантажується вдвічі швидше, ніж раніше.", "noteUk": "twice as fast as — не twice faster", "tags": ["trends"] },
+    { "id": "u04.p09", "en": "The number of support tickets about payments went down noticeably.", "uk": "Кількість звернень у підтримку щодо платежів помітно зменшилася.", "tags": ["trends"] },
+    { "id": "u04.p10", "en": "I've merged over two hundred merge requests in the last year.", "uk": "За останній рік я змерджив понад двісті мердж-реквестів.", "tags": ["present-perfect"] },
+    { "id": "u04.p11", "en": "So far, we've shipped three major features this quarter.", "uk": "Цього кварталу ми вже випустили три великі фічі.", "tags": ["present-perfect"] },
+    { "id": "u04.p12", "en": "We released it behind a feature flag and rolled it out gradually.", "uk": "Ми випустили це під фіче-флагом і поступово відкрили для всіх користувачів.", "noteUk": "roll out — поступово випускати на користувачів", "tags": ["past-simple"] },
+    { "id": "u04.p13", "en": "We measured success by conversion and the number of errors in Sentry.", "uk": "Успіх ми вимірювали конверсією та кількістю помилок у Sentry.", "tags": ["past-simple"] },
+    { "id": "u04.p14", "en": "Before the launch, we agreed on the metrics with the product manager.", "uk": "Перед запуском ми узгодили метрики з продакт-менеджером.", "tags": ["past-simple"] },
+    { "id": "u04.p15", "en": "The biggest challenge was migrating without breaking anything for existing users.", "uk": "Найскладніше було мігрувати так, щоб нічого не зламати для наявних користувачів." },
+    { "id": "u04.p16", "en": "I suggested splitting the migration into smaller steps.", "uk": "Я запропонував розбити міграцію на менші кроки.", "noteUk": "suggest + -ing, не suggest to do", "tags": ["past-simple"] },
+    { "id": "u04.p17", "en": "It wasn't only my work; the whole team contributed.", "uk": "Це була не лише моя заслуга — свій внесок зробила вся команда." },
+    { "id": "u04.p18", "en": "I was responsible for the frontend, and two backend engineers handled the API.", "uk": "Я відповідав за фронтенд, а двоє бекенд-інженерів займалися API.", "tags": ["past-simple"] },
+    { "id": "u04.p19", "en": "I've never worked on such a high-traffic page before.", "uk": "Я ще ніколи не працював над сторінкою з таким високим трафіком.", "tags": ["present-perfect"] },
+    { "id": "u04.p20", "en": "Since the release, we've had almost no complaints about that page.", "uk": "Після релізу скарг на цю сторінку майже не було.", "noteUk": "since + момент у минулому → Present Perfect", "tags": ["present-perfect"] },
+    { "id": "u04.p21", "en": "The error rate went down from about two percent to almost zero.", "uk": "Частка помилок знизилася приблизно з двох відсотків майже до нуля.", "tags": ["trends"] },
+    { "id": "u04.p22", "en": "Daily active users grew steadily after the redesign.", "uk": "Після редизайну кількість щоденних активних користувачів стабільно зростала.", "tags": ["trends"] },
+    { "id": "u04.p23", "en": "Our Lighthouse score went up from sixty to ninety.", "uk": "Наш показник у Lighthouse зріс із шістдесяти до дев'яноста.", "tags": ["trends"] },
+    { "id": "u04.p24", "en": "It took longer than we planned, but the result was worth it.", "uk": "Це зайняло більше часу, ніж ми планували, але результат був того вартий." },
+    { "id": "u04.p25", "en": "Looking back, I would start with user research earlier.", "uk": "Оглядаючись назад, я б раніше почав із дослідження користувачів." },
+    { "id": "u04.p26", "en": "I've learned a lot about performance from this project.", "uk": "Цей проєкт багато чого навчив мене щодо продуктивності.", "tags": ["present-perfect"] },
+    { "id": "u04.p27", "en": "We got positive feedback from users and from the support team.", "uk": "Ми отримали позитивні відгуки і від користувачів, і від команди підтримки." },
+    { "id": "u04.p28", "en": "This feature now brings in a noticeable part of our revenue.", "uk": "Ця фіча тепер приносить помітну частку нашого доходу." },
+    { "id": "u04.p29", "en": "I wrote a short internal doc so other teams could reuse the solution.", "uk": "Я написав короткий внутрішній документ, щоб інші команди могли повторно використати це рішення." },
+    { "id": "u04.p30", "en": "Let me give you some numbers to show the impact.", "uk": "Дозвольте навести кілька цифр, щоб показати результат." }
+  ],
+
+  "vocab": [
+    { "id": "u04.v01", "en": "impact", "uk": "вплив, результат для бізнесу чи користувачів", "example": "Try to describe the business impact of your work.", "exampleUk": "Намагайтеся описувати, як ваша робота вплинула на бізнес." },
+    { "id": "u04.v02", "en": "contribution", "uk": "внесок", "example": "My contribution was the whole frontend part.", "exampleUk": "Моїм внеском була вся фронтенд-частина." },
+    { "id": "u04.v03", "en": "launch", "uk": "запуск; запускати", "example": "The launch went smoothly, with no rollbacks.", "exampleUk": "Запуск пройшов гладко, без жодного відкату." },
+    { "id": "u04.v04", "en": "conversion rate", "uk": "коефіцієнт конверсії", "example": "The new design improved the conversion rate.", "exampleUk": "Новий дизайн підвищив коефіцієнт конверсії." },
+    { "id": "u04.v05", "en": "metric", "uk": "метрика, показник", "example": "Which metric did you use to measure success?", "exampleUk": "Яку метрику ви використовували, щоб виміряти успіх?" },
+    { "id": "u04.v06", "en": "increase by, increase to", "uk": "зрости на (різниця) / зрости до (кінцеве значення)", "example": "Sign-ups increased by ten percent, to about five thousand a week.", "exampleUk": "Кількість реєстрацій зросла на десять відсотків — приблизно до п'яти тисяч на тиждень." },
+    { "id": "u04.v07", "en": "drop", "uk": "падати, різко знижуватися; падіння", "example": "Load time dropped below two seconds.", "exampleUk": "Час завантаження впав нижче двох секунд." },
+    { "id": "u04.v08", "en": "cut in half", "uk": "скоротити вдвічі", "example": "We cut the build time in half.", "exampleUk": "Ми скоротили час збирання вдвічі." },
+    { "id": "u04.v09", "en": "milestone", "uk": "важливий етап, віха", "example": "The first milestone was a working prototype.", "exampleUk": "Першим важливим етапом був робочий прототип." },
+    { "id": "u04.v10", "en": "roll out", "uk": "поступово випускати на користувачів", "example": "We rolled out the new design to ten percent of users first.", "exampleUk": "Спершу ми відкрили новий дизайн для десяти відсотків користувачів." },
+    { "id": "u04.v11", "en": "outcome", "uk": "результат, підсумок", "example": "The outcome was better than we expected.", "exampleUk": "Результат виявився кращим, ніж ми очікували." },
+    { "id": "u04.v12", "en": "revenue", "uk": "дохід, виручка", "example": "Upsells became an important source of revenue.", "exampleUk": "Апсейли стали важливим джерелом доходу." },
+    { "id": "u04.v13", "en": "guardrail metric", "uk": "захисна метрика (показник, який не повинен погіршитися)", "example": "Page speed was our main guardrail metric.", "exampleUk": "Швидкість сторінки була нашою головною захисною метрикою." }
+  ],
+
+  "grammar": {
+    "id": "u04.g",
+    "title": "Past Simple vs Present Perfect; numbers and trends",
+    "titleUk": "Past Simple чи Present Perfect; цифри й тенденції",
+    "explanationUk": "**Past Simple** — завершена дія в минулому, коли час відомий або зрозумілий із контексту: *We launched the feature last spring. I led the migration in my previous team.* Коли ви розповідаєте історію конкретного проєкту, майже все буде в Past Simple.\n\n**Present Perfect** — важливий результат або досвід зараз, час не названо або період ще триває: *I've shipped several big features. We've reduced errors this quarter. I've never worked with GraphQL.* Слова-маркери: *already, ever, never, so far, this year, since*.\n\nНе поєднуйте Present Perfect з точним часом у минулому: *We have released it last week* → **We released it last week**.\n\n**Цифри й тенденції**\n- **increase, grow, go up** — зростати; **decrease, drop, go down** — знижуватися\n- **by** — на скільки змінилося: *Conversion increased by 10 percent.*\n- **from … to** — з якого значення до якого: *Load time dropped from 4 to 2 seconds.*\n- **cut in half** — скоротити вдвічі; **twice as fast as** — удвічі швидше, ніж; **three times faster** — утричі швидше\n\nТипові помилки українськомовних:\n- *increased on 10 percent* → **increased by 10 percent** (українське «на» тут не on)\n- *twice faster* → **twice as fast**\n- *I have finished this project in 2023* → **I finished this project in 2023**\n- *The conversion grew up* → **Conversion grew** (grow up — «дорослішати»)\n- *We decreased on half* → **We cut it in half**",
+    "examples": [
+      { "en": "We launched the new onboarding last spring.", "uk": "Ми запустили новий онбординг минулої весни." },
+      { "en": "I've shipped five major features since I joined the team.", "uk": "Відколи я приєднався до команди, я випустив п'ять великих фіч." },
+      { "en": "Conversion increased by twelve percent after the redesign.", "uk": "Після редизайну конверсія зросла на дванадцять відсотків." },
+      { "en": "The bundle size dropped from two megabytes to under one.", "uk": "Розмір бандла зменшився з двох мегабайтів до менш ніж одного." },
+      { "en": "The new page is twice as fast as the old one.", "uk": "Нова сторінка вдвічі швидша за стару." }
+    ],
+    "exercises": [
+      { "id": "u04.g01", "type": "choice", "prompt": "We ___ the new checkout last March.", "options": ["have launched", "launched", "launch"], "answer": 1, "explanationUk": "Точний час у минулому (last March) → Past Simple." },
+      { "id": "u04.g02", "type": "choice", "prompt": "I ___ three big features so far this year.", "options": ["shipped", "ship", "have shipped"], "answer": 2, "explanationUk": "so far, this year — період ще триває → Present Perfect." },
+      { "id": "u04.g03", "type": "choice", "prompt": "Conversion increased ___ about ten percent.", "options": ["by", "on", "with"], "answer": 0, "explanationUk": "Різниця в цифрах — by. Українське «на» тут не перекладаємо як on." },
+      { "id": "u04.g04", "type": "choice", "prompt": "Thanks to caching, the page is now twice ___ fast as before.", "options": ["more", "as", "so"], "answer": 1, "explanationUk": "Конструкція twice as … as — удвічі …, ніж." },
+      { "id": "u04.g05", "type": "choice", "prompt": "Load time dropped ___ five seconds to two.", "options": ["since", "between", "from"], "answer": 2, "explanationUk": "Початкове й кінцеве значення: from … to." },
+      { "id": "u04.g06", "type": "choice", "prompt": "___ you ever worked on a high-traffic project?", "options": ["Did", "Have", "Were"], "answer": 1, "explanationUk": "ever — питання про досвід → Present Perfect: Have you ever worked…?" },
+      { "id": "u04.g07", "type": "order", "uk": "Ми скоротили час збирання вдвічі.", "answer": "We cut the build time in half.", "explanationUk": "cut something in half — скоротити вдвічі" },
+      { "id": "u04.g08", "type": "order", "uk": "Цього року я випустив кілька великих фіч.", "answer": "I have shipped several big features this year.", "explanationUk": "this year ще триває → Present Perfect" },
+      { "id": "u04.g09", "type": "order", "uk": "Ми запустили першу версію минулого місяця.", "answer": "We launched the first version last month.", "explanationUk": "Точний час у минулому (last month) — Past Simple" },
+      { "id": "u04.g10", "type": "order", "uk": "Кількість помилок зменшилася на тридцять відсотків.", "answer": "The number of errors decreased by thirty percent.", "explanationUk": "decrease by — зменшитися на" },
+      { "id": "u04.g11", "type": "order", "uk": "Наш дашборд тепер завантажується втричі швидше.", "answer": "Our dashboard now loads three times faster.", "explanationUk": "three times faster — утричі швидше" }
+    ]
+  },
+
+  "dialogues": [
+    {
+      "id": "u04.d1",
+      "title": "A project you're proud of",
+      "contextUk": "Співбесіда: кандидат розповідає про проєкт, яким пишається, і про його результати.",
+      "speakers": { "A": "Interviewer", "B": "Candidate" },
+      "lines": [
+        { "s": "A", "en": "Can you tell me about a project you're proud of?", "uk": "Розкажіть, будь ласка, про проєкт, яким ви пишаєтеся." },
+        { "s": "B", "en": "Sure. Last year I led the frontend part of a new onboarding flow for our app.", "uk": "Звісно. Минулого року я вів фронтенд-частину нового онбордингу в нашому застосунку." },
+        { "s": "A", "en": "What was the problem with the old one?", "uk": "Яка була проблема зі старим?" },
+        { "s": "B", "en": "It was too long. Many users left before they even saw the main screen.", "uk": "Він був задовгий. Багато користувачів ішли ще до того, як бачили головний екран." },
+        { "s": "A", "en": "What exactly did you do?", "uk": "Що саме робили ви?" },
+        { "s": "B", "en": "I built the new screens, added analytics events and set up an A/B test with our product manager.", "uk": "Я зробив нові екрани, додав аналітичні події та разом із продакт-менеджером налаштував A/B-тест." },
+        { "s": "A", "en": "How did you measure success?", "uk": "Як ви вимірювали успіх?" },
+        { "s": "B", "en": "Mainly by the completion rate. It went up from about forty to almost sixty percent.", "uk": "Головно за часткою користувачів, які пройшли онбординг до кінця. Вона зросла приблизно з сорока майже до шістдесяти відсотків." },
+        { "s": "A", "en": "That's a big improvement. Were there any problems?", "uk": "Це суттєве покращення. Чи були якісь проблеми?" },
+        { "s": "B", "en": "Yes, the first version was slow on older phones, so we cut the bundle size almost in half.", "uk": "Так, перша версія повільно працювала на старих телефонах, тож ми зменшили розмір бандла майже вдвічі." },
+        { "s": "A", "en": "Have you worked on anything similar since then?", "uk": "Чи працювали ви відтоді над чимось подібним?" },
+        { "s": "B", "en": "Yes, I've used the same approach for our upsell screens, and it has worked well.", "uk": "Так, я застосував той самий підхід до екранів апсейлу, і він добре спрацював." }
+      ],
+      "questions": [
+        { "id": "u04.d1.q1", "q": "What was wrong with the old onboarding?", "options": ["It had no analytics", "It was too long", "It didn't work on desktop"], "answer": 1 },
+        { "id": "u04.d1.q2", "q": "How did the completion rate change?", "options": ["It dropped to forty percent", "It stayed the same", "It went up to almost sixty percent"], "answer": 2 },
+        { "id": "u04.d1.q3", "q": "Why did the team cut the bundle size?", "options": ["The first version was slow on older phones", "The designer asked for it", "The A/B test failed"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "u04.d2",
+      "title": "Two weeks after the release",
+      "contextUk": "Дзвінок із продакт-менеджером через два тижні після релізу нової сторінки пошуку: обговорюють цифри.",
+      "speakers": { "A": "Product manager", "B": "Frontend engineer" },
+      "lines": [
+        { "s": "A", "en": "It's been two weeks since the release. How is the new search page doing?", "uk": "Минуло два тижні після релізу. Як почувається нова сторінка пошуку?" },
+        { "s": "B", "en": "Pretty well. The page now loads twice as fast as the old one.", "uk": "Досить добре. Сторінка тепер завантажується вдвічі швидше, ніж стара." },
+        { "s": "A", "en": "Great. Do we see any effect on user behavior?", "uk": "Чудово. Чи бачимо ми якийсь вплив на поведінку користувачів?" },
+        { "s": "B", "en": "Yes, searches per user increased by about twelve percent.", "uk": "Так, кількість пошуків на одного користувача зросла приблизно на дванадцять відсотків." },
+        { "s": "A", "en": "What about errors? The old page had quite a few.", "uk": "А що з помилками? На старій сторінці їх було чимало." },
+        { "s": "B", "en": "Errors in Sentry dropped from around fifty a day to almost zero.", "uk": "Кількість помилок у Sentry впала приблизно з п'ятдесяти на день майже до нуля." },
+        { "s": "A", "en": "Excellent. Have we turned off the old version yet?", "uk": "Чудово. Ми вже вимкнули стару версію?" },
+        { "s": "B", "en": "Not yet. Ninety percent of users see the new one. I'd like to wait one more week.", "uk": "Ще ні. Нову версію бачать дев'яносто відсотків користувачів. Я б хотів почекати ще тиждень." },
+        { "s": "A", "en": "Makes sense. Can you prepare a few slides for the sprint demo?", "uk": "Логічно. Можеш підготувати кілька слайдів для демо спринту?" },
+        { "s": "B", "en": "Sure. I'll show the numbers before and after, with a short chart.", "uk": "Звісно. Покажу цифри до і після, з невеликим графіком." },
+        { "s": "A", "en": "Perfect. This is a great result for the whole team.", "uk": "Ідеально. Це чудовий результат для всієї команди." },
+        { "s": "B", "en": "Thanks! The backend team did a lot of work on the search API too.", "uk": "Дякую! Бекенд-команда теж багато зробила для API пошуку." }
+      ],
+      "questions": [
+        { "id": "u04.d2.q1", "q": "How much faster is the new search page?", "options": ["About ten percent faster", "Twice as fast", "Three times as fast"], "answer": 1 },
+        { "id": "u04.d2.q2", "q": "What happened to errors in Sentry?", "options": ["They increased a little", "They stayed at fifty a day", "They dropped to almost zero"], "answer": 2 },
+        { "id": "u04.d2.q3", "q": "Why hasn't the team turned off the old version yet?", "options": ["The new version has bugs", "The engineer wants to wait one more week", "The product manager disagrees"], "answer": 1 }
+      ]
+    }
+  ],
+
+  "interview": [
+    {
+      "id": "u04.i1",
+      "q": "Tell me about a project you're proud of.",
+      "qUk": "Розкажіть про проєкт, яким ви пишаєтеся.",
+      "tipsUk": "Структура: контекст → ваша роль → що ви зробили → результат у цифрах. Past Simple для самої історії, Present Perfect — для того, що актуально зараз.",
+      "answer": "One project I'm really proud of is the redesign of our onboarding flow. The old version had too many steps, and a lot of new users left before they reached the main screen. I led the frontend part of the project. I built the new screens in Vue, added analytics events and worked with our product manager on an A/B test. We launched the first version in about six weeks. The share of users who finished onboarding went up from around forty to almost sixty percent. Since then, we've used the same approach for other flows in the app.",
+      "keyPhrases": ["One project I'm really proud of", "I led the frontend part", "We launched the first version", "went up from", "Since then, we've used"],
+      "followUps": ["What would you do differently today?", "What was the hardest technical part?"]
+    },
+    {
+      "id": "u04.i2",
+      "q": "What is your biggest achievement?",
+      "qUk": "Яке ваше найбільше досягнення?",
+      "tipsUk": "Оберіть одне досягнення з вимірюваним результатом. Не перебільшуйте: чітко скажіть, що зробили ви, а що — команда.",
+      "answer": "I think my biggest achievement so far is improving the performance of our main web app. Users on slower phones complained that the app felt heavy, and our metrics showed the same. I suggested a plan: we removed unused libraries, split the code by routes and optimized images. As a result, we cut the bundle size almost in half, and the time to first interaction dropped from about five seconds to under three. It wasn't only my work, of course, but I drove the project and kept everyone updated. I've learned a lot about performance from it.",
+      "keyPhrases": ["my biggest achievement so far", "I suggested a plan", "As a result", "cut the bundle size almost in half", "It wasn't only my work"],
+      "followUps": ["How did you convince the team to prioritize performance?", "How do you prevent performance from getting worse again?"]
+    },
+    {
+      "id": "u04.i3",
+      "q": "How did you measure success?",
+      "qUk": "Як ви вимірювали успіх?",
+      "tipsUk": "Покажіть, що метрики узгодили ще до запуску. Назвіть основну метрику і захисні метрики (помилки, швидкість), які не мали погіршитися.",
+      "answer": "Before we started, we agreed on the metrics with our product manager. For the new checkout, the main metric was conversion on the payment step. We also watched a few guardrail metrics, like the number of errors in Sentry and the page load time, because we didn't want to make anything worse. We released the feature behind a feature flag and compared the new version with the old one for two weeks. Conversion increased by about eight percent, and errors went down at the same time. After that, we rolled it out to all users.",
+      "keyPhrases": ["we agreed on the metrics", "the main metric was", "guardrail metrics", "Conversion increased by", "we rolled it out"],
+      "followUps": ["What would you do if the main metric didn't change?", "Who decided which metrics to track?"]
+    },
+    {
+      "id": "u04.i4",
+      "q": "What was your role in the project?",
+      "qUk": "Якою була ваша роль у проєкті?",
+      "tipsUk": "Чітко розділяйте «я» і «ми». Назвіть свої конкретні рішення та людей, з якими співпрацювали.",
+      "answer": "I was the main frontend engineer on the project. The team also had a product manager, a designer and two backend engineers. I was responsible for the frontend architecture and most of the implementation. I split the work into smaller tickets, reviewed the merge requests of another frontend developer and agreed on the API format with the backend team. When we found performance problems, I suggested the solution and implemented it. I also prepared the release checklist and presented the results at the sprint demo. So my role was partly technical and partly about coordination.",
+      "keyPhrases": ["I was the main frontend engineer", "I was responsible for", "I split the work into smaller tickets", "I suggested the solution"],
+      "followUps": ["What did you learn from coordinating the work?", "Was there any disagreement in the team?"]
+    }
+  ],
+
+  "aiPractice": [
+    {
+      "id": "u04.ai1",
+      "titleUk": "Розповідь про проєкт і досягнення",
+      "prompt": "You are an experienced hiring manager at an international product company. Ask me to tell you about a project I'm proud of. Then ask follow-up questions about my exact role, the problems we faced, how we measured success and what the results were in numbers. Ask one question at a time and wait for my answer. After each answer, give short feedback on my English, especially Past Simple versus Present Perfect and phrases like increased by, dropped from and to, and twice as fast. My level is B1 plus, so speak clearly. Start now."
+    },
+    {
+      "id": "u04.ai2",
+      "titleUk": "Звіт про результати релізу для продакт-менеджера",
+      "prompt": "Let's role-play. You are a product manager, and I am a frontend engineer. Two weeks ago we released a new version of a page in our app. Ask me how the release is going, what the numbers look like and what we should do next. React like a real product manager: ask for details and challenge me if my numbers are unclear. Keep your messages short. At the end, give me three tips to describe numbers and trends more naturally in English. Start now."
+    }
+  ]
+}

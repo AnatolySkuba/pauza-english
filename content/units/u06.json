@@ -1,0 +1,197 @@
+{
+  "id": "u06",
+  "order": 6,
+  "title": "Bugs, incidents and problem solving",
+  "titleUk": "Баги, інциденти та розв'язання проблем",
+  "level": "B1+",
+  "goalsUk": [
+    "Розповідати історію складного бага чи інциденту, правильно поєднуючи Past Simple, Past Continuous і Past Perfect",
+    "Пояснювати, як ви шукали причину: логи, дашборди, трекінг помилок, відтворення бага",
+    "Чітко комунікувати під час інциденту й підсумовувати його в постмортемі"
+  ],
+
+  "phrases": [
+    { "id": "u06.p01", "en": "While we were deploying the new version, error rates started to climb.", "uk": "Поки ми деплоїли нову версію, кількість помилок почала зростати.", "noteUk": "while + Past Continuous — фонова дія", "tags": ["incident", "past-continuous"] },
+    { "id": "u06.p02", "en": "Users started reporting a blank screen right after the release.", "uk": "Одразу після релізу користувачі почали повідомляти про білий екран.", "tags": ["incident", "past-simple"] },
+    { "id": "u06.p03", "en": "I checked Sentry and saw hundreds of new errors.", "uk": "Я перевірив Sentry й побачив сотні нових помилок.", "tags": ["error-tracking", "past-simple"] },
+    { "id": "u06.p04", "en": "The page crashed because the API had changed the response format.", "uk": "Сторінка падала, бо в API змінили формат відповіді.", "noteUk": "had changed — це сталося раніше, ніж сторінка почала падати", "tags": ["root-cause", "past-perfect"] },
+    { "id": "u06.p05", "en": "Someone had removed a field that the frontend still used.", "uk": "Хтось прибрав поле, яке фронтенд досі використовував.", "tags": ["root-cause", "past-perfect"] },
+    { "id": "u06.p06", "en": "I couldn't reproduce the bug on my machine at first.", "uk": "Спочатку я не міг відтворити баг на своєму комп'ютері.", "tags": ["debugging", "past-simple"] },
+    { "id": "u06.p07", "en": "It only happened on older Android devices with a slow connection.", "uk": "Це траплялося лише на старіших Android-пристроях із повільним інтернетом.", "tags": ["debugging"] },
+    { "id": "u06.p08", "en": "I was looking through the logs when I noticed a pattern.", "uk": "Я переглядав логи, коли помітив закономірність.", "noteUk": "was + -ing … when + Past Simple — тривалу дію перервала подія", "tags": ["debugging", "past-continuous"] },
+    { "id": "u06.p09", "en": "The errors were coming from just one browser version.", "uk": "Помилки надходили лише з однієї версії браузера.", "tags": ["debugging", "past-continuous"] },
+    { "id": "u06.p10", "en": "We rolled back the release within fifteen minutes.", "uk": "Ми відкотили реліз протягом п'ятнадцяти хвилин.", "noteUk": "roll back — відкотити до попередньої версії", "tags": ["incident", "past-simple"] },
+    { "id": "u06.p11", "en": "The rollback helped, but we still needed to find the root cause.", "uk": "Відкат допоміг, але нам усе одно треба було знайти першопричину.", "tags": ["root-cause"] },
+    { "id": "u06.p12", "en": "The root cause was a race condition between two requests.", "uk": "Першопричиною був стан гонитви між двома запитами.", "tags": ["root-cause"] },
+    { "id": "u06.p13", "en": "We shipped a hotfix the same evening.", "uk": "Того ж вечора ми випустили хотфікс.", "tags": ["incident", "past-simple"] },
+    { "id": "u06.p14", "en": "I'm looking into it and will post an update in thirty minutes.", "uk": "Я розбираюся і напишу оновлення за тридцять хвилин.", "noteUk": "look into — розбиратися, з'ясовувати", "tags": ["communication"] },
+    { "id": "u06.p15", "en": "The issue affects about five percent of users, mostly on mobile.", "uk": "Проблема зачіпає близько п'яти відсотків користувачів, переважно на мобільних.", "tags": ["communication"] },
+    { "id": "u06.p16", "en": "Is it happening for everyone or only for some users?", "uk": "Це відбувається в усіх чи лише в деяких користувачів?", "tags": ["communication"] },
+    { "id": "u06.p17", "en": "Let's focus on mitigation first and investigate later.", "uk": "Спершу зосередьмося на мінімізації наслідків, а розслідуємо потім.", "tags": ["incident"] },
+    { "id": "u06.p18", "en": "Can you share the steps to reproduce?", "uk": "Можеш надіслати кроки для відтворення?", "tags": ["debugging"] },
+    { "id": "u06.p19", "en": "I added extra logging to understand what was happening.", "uk": "Я додав додаткове логування, щоб зрозуміти, що відбувалося.", "tags": ["debugging", "past-continuous"] },
+    { "id": "u06.p20", "en": "The dashboard showed a spike in failed payments around midnight.", "uk": "Дашборд показав сплеск невдалих платежів близько опівночі.", "tags": ["monitoring", "past-simple"] },
+    { "id": "u06.p21", "en": "By the time we noticed, the bug had been live for two hours.", "uk": "Коли ми це помітили, баг був у продакшні вже дві години.", "noteUk": "by the time — на момент, коли; після нього часто Past Perfect", "tags": ["incident", "past-perfect"] },
+    { "id": "u06.p22", "en": "We hadn't tested that scenario because it seemed very unlikely.", "uk": "Ми не тестували цей сценарій, бо він здавався дуже малоймовірним.", "tags": ["root-cause", "past-perfect"] },
+    { "id": "u06.p23", "en": "Nobody had touched the frontend, so we checked the backend logs.", "uk": "Фронтенд ніхто не чіпав, тож ми перевірили логи бекенду.", "tags": ["debugging", "past-perfect"] },
+    { "id": "u06.p24", "en": "We wrote a blameless postmortem the next day.", "uk": "Наступного дня ми написали постмортем без пошуку винних.", "noteUk": "blameless — без звинувачень; мета — виправити процес, а не покарати людей", "tags": ["postmortem", "past-simple"] },
+    { "id": "u06.p25", "en": "The main lesson was that we needed better alerts.", "uk": "Головний урок полягав у тому, що нам потрібні кращі алерти.", "tags": ["postmortem"] },
+    { "id": "u06.p26", "en": "I narrowed it down to one commit using git bisect.", "uk": "Я звузив пошук до одного коміту за допомогою git bisect.", "say": "I narrowed it down to one commit using git bi-sect.", "noteUk": "narrow down — звузити коло пошуку", "tags": ["debugging", "past-simple"] },
+    { "id": "u06.p27", "en": "The bug only appeared after the session token had expired.", "uk": "Баг з'являвся лише після того, як спливав термін дії токена сесії.", "tags": ["root-cause", "past-perfect"] },
+    { "id": "u06.p28", "en": "I was testing the fix on staging when the alert went off again.", "uk": "Я тестував виправлення на стейджингу, коли знову спрацював алерт.", "noteUk": "go off — спрацювати (про сигнал, алерт)", "tags": ["incident", "past-continuous"] },
+    { "id": "u06.p29", "en": "In the end, it was a one-line fix, but finding it took a whole day.", "uk": "Зрештою, виправлення було в один рядок, але щоб його знайти, знадобився цілий день.", "tags": ["debugging"] },
+    { "id": "u06.p30", "en": "Here's a quick summary: what happened, the impact, and the next steps.", "uk": "Ось короткий підсумок: що сталося, який вплив і що робимо далі.", "tags": ["communication"] }
+  ],
+
+  "vocab": [
+    { "id": "u06.v01", "en": "root cause", "uk": "першопричина", "example": "The rollback fixed the symptoms, but not the root cause.", "exampleUk": "Відкат прибрав симптоми, але не першопричину." },
+    { "id": "u06.v02", "en": "hotfix", "uk": "хотфікс, термінове виправлення в продакшні", "example": "We shipped a hotfix outside the normal release schedule.", "exampleUk": "Ми випустили хотфікс поза звичайним графіком релізів." },
+    { "id": "u06.v03", "en": "to roll back", "uk": "відкотити (повернути попередню версію)", "example": "If the error rate doesn't drop, we roll back.", "exampleUk": "Якщо кількість помилок не знизиться, ми відкотимо реліз." },
+    { "id": "u06.v04", "en": "postmortem", "uk": "постмортем (розбір інциденту після його завершення)", "example": "The postmortem has a timeline, the root cause and action items.", "exampleUk": "У постмортемі є хронологія, першопричина і завдання на виконання." },
+    { "id": "u06.v05", "en": "to reproduce", "uk": "відтворити (баг)", "example": "I could only reproduce the bug with a slow network.", "exampleUk": "Я зміг відтворити баг лише з повільною мережею." },
+    { "id": "u06.v06", "en": "race condition", "uk": "стан гонитви (результат залежить від порядку асинхронних подій)", "example": "Two requests finished in the wrong order because of a race condition.", "exampleUk": "Через стан гонитви два запити завершилися в неправильному порядку." },
+    { "id": "u06.v07", "en": "spike", "uk": "різкий сплеск", "example": "We saw a spike in errors right after the deploy.", "exampleUk": "Одразу після деплою ми побачили сплеск помилок." },
+    { "id": "u06.v08", "en": "workaround", "uk": "обхідне рішення", "example": "Support gave users a workaround until the fix was ready.", "exampleUk": "Підтримка дала користувачам обхідне рішення, поки виправлення не було готове." },
+    { "id": "u06.v09", "en": "mitigation", "uk": "мінімізація наслідків", "example": "Turning off the new widget was a quick mitigation.", "exampleUk": "Вимкнення нового віджета стало швидким способом мінімізувати наслідки." },
+    { "id": "u06.v10", "en": "impact", "uk": "вплив, масштаб наслідків", "example": "First, tell us the impact: how many users are affected?", "exampleUk": "Спочатку скажи масштаб: скільки користувачів зачеплено?" },
+    { "id": "u06.v11", "en": "stack trace", "uk": "стек викликів (трасування стека)", "example": "The stack trace pointed to a third-party library.", "exampleUk": "Стек викликів указував на сторонню бібліотеку." },
+    { "id": "u06.v12", "en": "to be on call", "uk": "чергувати, бути на чергуванні", "example": "I was on call that week, so I got the alert at night.", "exampleUk": "Того тижня я чергував, тож алерт прийшов мені вночі." },
+    { "id": "u06.v13", "en": "to narrow down", "uk": "звузити (коло пошуку)", "example": "Feature flags helped us narrow down the problem.", "exampleUk": "Фіча-флаги допомогли нам звузити коло пошуку проблеми." }
+  ],
+
+  "grammar": {
+    "id": "u06.g",
+    "title": "Narrative tenses",
+    "titleUk": "Часи для розповіді про минуле",
+    "explanationUk": "Коли ви розповідаєте історію про баг чи інцидент, знадобляться три часи.\n\n**Past Simple** — основні події по черзі: *We deployed the release. Users started reporting errors. We rolled back.*\n\n**Past Continuous** (was/were + -ing) — фон, дія, яка тривала, коли сталося щось інше: *While we **were deploying**, the error rate **went up**.* Тривала дія — Past Continuous, коротка подія, що її перервала, — Past Simple. Після **while** зазвичай Past Continuous, після **when** — Past Simple.\n\n**Past Perfect** (had + V3) — те, що сталося *ще раніше* за основні події, «минуле в минулому»: *The page crashed because the backend **had changed** the response format.* Часто стоїть після *because*, *by the time*, *it turned out that*.\n\nТипові помилки українськомовних:\n- Усе розповідають у Past Simple. Це не катастрофа, але губиться порядок подій: *When we arrived, the cache expired* і *When we arrived, the cache had expired* означають різне.\n- Ставлять Past Perfect для звичайної послідовності: не *I had checked the logs and had found the bug*, а *I checked the logs and found the bug*.\n- Ставлять Past Continuous із дієсловами стану: не *I was knowing*, а *I knew*; не *The test was depending on the data*, а *The test depended on the data*.\n- Забувають was/were: не *I testing the fix when…*, а *I **was testing** the fix when…*\n\nПорада для співбесіди: контекст (Past Continuous) → події (Past Simple) → причина (Past Perfect) → урок (Present Simple).",
+    "examples": [
+      { "en": "While we were deploying, users started seeing errors.", "uk": "Поки ми деплоїли, користувачі почали бачити помилки." },
+      { "en": "I was reading the logs when I found the problem.", "uk": "Я читав логи, коли знайшов проблему." },
+      { "en": "The app crashed because someone had deleted a config value.", "uk": "Застосунок упав, бо хтось видалив значення з конфігу." },
+      { "en": "By the time we rolled back, the bug had affected thousands of users.", "uk": "Поки ми відкочували реліз, баг уже зачепив тисячі користувачів." },
+      { "en": "We checked the dashboards, found the spike and called the backend team.", "uk": "Ми перевірили дашборди, знайшли сплеск і зателефонували команді бекенду." }
+    ],
+    "exercises": [
+      { "id": "u06.g01", "type": "choice", "prompt": "While I ___ the fix, another alert came in.", "options": ["tested", "was testing", "had tested"], "answer": 1, "explanationUk": "Після while — тривала фонова дія: Past Continuous (was testing). Подія, що її перервала, — Past Simple (came in)." },
+      { "id": "u06.g02", "type": "choice", "prompt": "The page was empty because the API team ___ the field the day before.", "options": ["removed", "was removing", "had removed"], "answer": 2, "explanationUk": "Поле прибрали ще раніше, ніж сторінка стала порожньою, тому Past Perfect: had removed." },
+      { "id": "u06.g03", "type": "choice", "prompt": "We ___ the logs, found the error and shipped a hotfix.", "options": ["checked", "were checking", "had checked"], "answer": 0, "explanationUk": "Послідовність подій одна за одною — Past Simple для всіх дієслів." },
+      { "id": "u06.g04", "type": "choice", "prompt": "By the time QA reported the bug, we ___ already found it.", "options": ["have", "had", "were"], "answer": 1, "explanationUk": "by the time + Past Simple, а те, що сталося раніше, — Past Perfect: had found." },
+      { "id": "u06.g05", "type": "choice", "prompt": "I ___ through the logs when I noticed something strange.", "options": ["had looked", "looked", "was looking"], "answer": 2, "explanationUk": "Тривала дія, яку перервала подія (when I noticed), — Past Continuous: was looking." },
+      { "id": "u06.g06", "type": "choice", "prompt": "Nobody realized that the token ___ until we opened the network tab.", "options": ["expires", "had expired", "was expiring"], "answer": 1, "explanationUk": "Токен закінчився ще до того, як ми це зрозуміли, тому Past Perfect: had expired." },
+      { "id": "u06.g07", "type": "order", "uk": "Поки ми деплоїли, сайт упав.", "answer": "While we were deploying, the site went down.", "explanationUk": "while + Past Continuous, головна подія — Past Simple (went down)." },
+      { "id": "u06.g08", "type": "order", "uk": "Я читав логи, коли помітив помилку.", "answer": "I was reading the logs when I noticed the error.", "explanationUk": "Тривала дія (was reading) + подія, що її перервала (noticed)." },
+      { "id": "u06.g09", "type": "order", "uk": "Тест упав, бо хтось змінив дані.", "answer": "The test failed because someone had changed the data.", "explanationUk": "Дані змінили раніше, ніж тест упав, — had changed." },
+      { "id": "u06.g10", "type": "order", "uk": "Ми відкотили реліз і написали постмортем.", "answer": "We rolled back the release and wrote a postmortem.", "explanationUk": "Дві послідовні події — обидві в Past Simple." },
+      { "id": "u06.g11", "type": "order", "uk": "Коли ми помітили, баг уже потрапив у продакшн.", "answer": "When we noticed, the bug had already reached production.", "explanationUk": "already стоїть між had і третьою формою дієслова." }
+    ]
+  },
+
+  "dialogues": [
+    {
+      "id": "u06.d1",
+      "title": "Incident call: blank checkout page",
+      "contextUk": "Термінова зустріч під час інциденту: менеджер з'ясовує в чергового фронтенд-інженера, що відбувається.",
+      "speakers": { "A": "Engineering manager", "B": "Frontend engineer" },
+      "lines": [
+        { "s": "A", "en": "Thanks for joining. What do we know so far?", "uk": "Дякую, що доєдналися. Що нам відомо на цей момент?" },
+        { "s": "B", "en": "About twenty minutes ago, users started seeing a blank page at checkout.", "uk": "Приблизно двадцять хвилин тому користувачі почали бачити порожню сторінку під час оформлення замовлення." },
+        { "s": "A", "en": "How many users are affected?", "uk": "Скільки користувачів зачеплено?" },
+        { "s": "B", "en": "Around ten percent, mostly on mobile. Sentry shows the same error again and again.", "uk": "Близько десяти відсотків, переважно з мобільних. Sentry показує одну й ту саму помилку знову і знову." },
+        { "s": "A", "en": "Did anything change today?", "uk": "Сьогодні щось змінювалося?" },
+        { "s": "B", "en": "Yes, we deployed a new release at two. The errors started right after that.", "uk": "Так, о другій ми задеплоїли новий реліз. Помилки почалися одразу після цього." },
+        { "s": "A", "en": "Should we roll back?", "uk": "Може, відкотимо?" },
+        { "s": "B", "en": "I think so. A rollback takes five minutes, and then we can investigate calmly.", "uk": "Думаю, так. Відкат займає п'ять хвилин, а потім можна спокійно розібратися." },
+        { "s": "A", "en": "Okay, do it. I'll update the support team.", "uk": "Добре, роби. Я повідомлю команду підтримки." },
+        { "s": "B", "en": "The rollback is done. The error rate is already going down.", "uk": "Відкат завершено. Кількість помилок уже знижується." },
+        { "s": "A", "en": "Great. Any idea what caused it?", "uk": "Чудово. Є припущення, що це спричинило?" },
+        { "s": "B", "en": "Not yet. The stack trace points to the new price component. It looks like a field was missing.", "uk": "Поки ні. Стек викликів указує на новий компонент ціни. Схоже, бракувало якогось поля." },
+        { "s": "A", "en": "Okay. Let's write a short postmortem tomorrow, and no blame, please.", "uk": "Гаразд. Завтра напишемо короткий постмортем, і, будь ласка, без пошуку винних." },
+        { "s": "B", "en": "Sure. I'll prepare a timeline of what happened before the meeting.", "uk": "Звісно. До зустрічі я підготую хронологію подій." }
+      ],
+      "questions": [
+        { "id": "u06.d1.q1", "q": "When did the errors start?", "options": ["Right after the new release", "During the night", "After the rollback"], "answer": 0 },
+        { "id": "u06.d1.q2", "q": "What did they decide to do first?", "options": ["Fix the bug in production", "Roll back the release", "Call the backend team"], "answer": 1 },
+        { "id": "u06.d1.q3", "q": "What will the engineer prepare for the postmortem?", "options": ["A list of people to blame", "A new test plan", "A timeline of what happened"], "answer": 2 }
+      ]
+    },
+    {
+      "id": "u06.d2",
+      "title": "Interview: a bug you couldn't reproduce",
+      "contextUk": "Поведінкова співбесіда: кандидат розповідає про баг, який довго не вдавалося відтворити.",
+      "speakers": { "A": "Interviewer", "B": "Candidate" },
+      "lines": [
+        { "s": "A", "en": "Can you tell me about a difficult bug you fixed?", "uk": "Можете розповісти про складний баг, який ви виправили?" },
+        { "s": "B", "en": "Sure. Some users were complaining that their chat messages sometimes disappeared.", "uk": "Звісно. Деякі користувачі скаржилися, що їхні повідомлення в чаті іноді зникали." },
+        { "s": "A", "en": "Were you able to reproduce it?", "uk": "Вам вдалося це відтворити?" },
+        { "s": "B", "en": "Not at first. Everything worked fine on my machine and on staging.", "uk": "Спочатку ні. На моєму комп'ютері й на стейджингу все працювало нормально." },
+        { "s": "A", "en": "So what did you do?", "uk": "І що ви зробили?" },
+        { "s": "B", "en": "I added extra logging and waited. After two days, I noticed a pattern.", "uk": "Я додав додаткове логування і чекав. Через два дні я помітив закономірність." },
+        { "s": "A", "en": "What kind of pattern?", "uk": "Яку саме закономірність?" },
+        { "s": "B", "en": "It only happened when users were switching networks, for example, from Wi-Fi to mobile data.", "uk": "Це траплялося лише тоді, коли користувачі перемикалися між мережами, наприклад із Wi-Fi на мобільний інтернет." },
+        { "s": "A", "en": "Interesting. And what was the root cause?", "uk": "Цікаво. А що було першопричиною?" },
+        { "s": "B", "en": "The WebSocket reconnected, but the client had already dropped the messages it was sending.", "uk": "WebSocket перепідключився, але клієнт уже відкинув повідомлення, які надсилав." },
+        { "s": "A", "en": "How did you fix it?", "uk": "Як ви це виправили?" },
+        { "s": "B", "en": "I added a small queue, so unsent messages are kept and sent again after reconnecting.", "uk": "Я додав невелику чергу, тож невідправлені повідомлення зберігаються й надсилаються знову після перепідключення." },
+        { "s": "A", "en": "And what did you learn from it?", "uk": "І чого ви з цього навчилися?" },
+        { "s": "B", "en": "That good logs save a lot of time, especially when you can't reproduce a bug locally.", "uk": "Що хороші логи економлять багато часу, особливо коли баг не вдається відтворити локально." }
+      ],
+      "questions": [
+        { "id": "u06.d2.q1", "q": "Why was the bug hard to fix at first?", "options": ["The logs were deleted", "It couldn't be reproduced locally", "Nobody reported it"], "answer": 1 },
+        { "id": "u06.d2.q2", "q": "When did the messages disappear?", "options": ["When users switched between networks", "When the server restarted", "When users logged out"], "answer": 0 },
+        { "id": "u06.d2.q3", "q": "How did the candidate fix the bug?", "options": ["By removing WebSockets", "By asking users to refresh the page", "By adding a queue for unsent messages"], "answer": 2 }
+      ]
+    }
+  ],
+
+  "interview": [
+    {
+      "id": "u06.i1",
+      "q": "Describe a difficult bug you fixed.",
+      "qUk": "Опишіть складний баг, який ви виправили.",
+      "tipsUk": "Структура: контекст → як ви шукали причину → першопричина → виправлення → урок. Past Continuous — для фону, Past Perfect — для причини. Не заглиблюйтеся в код, говоріть про хід думок.",
+      "answer": "On one project, users were reporting that the price on the checkout page was sometimes wrong. It didn't happen often, so at first we thought it was a caching problem. I was looking through the network requests when I noticed that two requests were going out almost at the same time. The older response sometimes arrived later and overwrote the newer one. So the root cause was a race condition. I fixed it by canceling the previous request when a new one started, and I added a test that simulated slow responses. After the fix, the complaints stopped completely. Since then, I always think about request order when I work with async code.",
+      "keyPhrases": ["users were reporting", "I was looking through the network requests when I noticed", "the root cause was a race condition", "I added a test that simulated slow responses"],
+      "followUps": ["How long did it take to find the cause?", "How would you prevent bugs like this?"]
+    },
+    {
+      "id": "u06.i2",
+      "q": "Tell me about a production incident.",
+      "qUk": "Розкажіть про інцидент у продакшні.",
+      "tipsUk": "Покажіть не лише технічне рішення, а й комунікацію: кого ви повідомили, як швидко зменшили вплив. Завершіть тим, що змінилося в процесі після інциденту.",
+      "answer": "One evening, while we were releasing a new version, our error dashboard showed a big spike. Users on older mobile browsers were getting a blank screen. I was on call, so I joined the incident channel and posted a short update: what we knew, the impact, and when the next update would come. We rolled back the release within about fifteen minutes, and the errors dropped. Then we looked for the cause. A new dependency had started using a JavaScript feature that older browsers didn't support, and our build hadn't converted it. We fixed the build config, added those browsers to our test list, and wrote a blameless postmortem the next day.",
+      "keyPhrases": ["while we were releasing a new version", "I was on call", "We rolled back the release", "had started using", "a blameless postmortem"],
+      "followUps": ["What would you do differently next time?"]
+    },
+    {
+      "id": "u06.i3",
+      "q": "How do you debug a problem you cannot reproduce?",
+      "qUk": "Як ви налагоджуєте проблему, яку не вдається відтворити?",
+      "tipsUk": "Опишіть системний підхід крок за кроком: зібрати контекст, шукати закономірність, додати логування, відтворити умови. Конкретні інструменти (трекінг помилок, дашборди) додають довіри.",
+      "answer": "First, I collect as much context as possible: browser, device, user actions, and the exact time. Error tracking helps a lot here, because Sentry usually shows the stack trace and the events before the error. Then I look for a pattern. Is it one browser, one country, or one type of account? If I still can't reproduce it, I add extra logging around the suspicious code and ship it, so the next time it happens, I have real data. Sometimes I try to recreate the conditions, for example a slow network or an expired session. Once I can reproduce the bug, fixing it is usually the easy part.",
+      "keyPhrases": ["I collect as much context as possible", "I look for a pattern", "I add extra logging around the suspicious code", "fixing it is usually the easy part"],
+      "followUps": ["What if the logs don't help?"]
+    },
+    {
+      "id": "u06.i4",
+      "q": "What did you learn from a serious incident?",
+      "qUk": "Чого ви навчилися із серйозного інциденту?",
+      "tipsUk": "Оберіть один-два чіткі уроки й покажіть, як вони змінили вашу поведінку або процес команди. Чесно визнайте помилку, але не звинувачуйте інших.",
+      "answer": "The biggest lesson for me was that communication matters as much as a quick fix. During one incident, we were so busy debugging that nobody told the support team what was going on. They were getting angry messages from users and had no answers. After that, we agreed on a simple rule: one person fixes the problem, and another person posts updates every thirty minutes. I also learned to roll back first and investigate later, instead of trying to fix things under pressure. And on the technical side, we added alerts for the error rate, because users had noticed the problem before we did.",
+      "keyPhrases": ["The biggest lesson for me was", "we were so busy debugging that", "roll back first and investigate later", "users had noticed the problem before we did"],
+      "followUps": ["How do you write a good postmortem?"]
+    }
+  ],
+
+  "aiPractice": [
+    {
+      "id": "u06.ai1",
+      "titleUk": "Співбесіда: баги та інциденти",
+      "prompt": "You are an engineering manager interviewing me for a frontend engineer role at an international product company. Ask me behavioral questions about bugs and production incidents: a difficult bug, an incident I handled, a bug I could not reproduce, and what I learned. Ask one question at a time and add follow-up questions about the root cause and my own actions. After each answer, give short feedback on my English, especially narrative tenses: Past Simple, Past Continuous and Past Perfect. My level is B1 plus, so speak clearly. Start now."
+    },
+    {
+      "id": "u06.ai2",
+      "titleUk": "Рольова гра: дзвінок під час інциденту",
+      "prompt": "Let's role-play a live incident call. You are my engineering manager, and I am the on-call frontend engineer. Users are seeing errors on the payment page after today's release. Ask me what I know, how many users are affected, what I am doing now and when the next update will be. Add new details as the incident develops and react to my decisions. Keep your lines short. After ten exchanges, stop and give me feedback on how clearly I communicated and on my English. Start now."
+    }
+  ]
+}

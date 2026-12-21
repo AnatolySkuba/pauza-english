@@ -1,0 +1,497 @@
+{
+  "id": "u11",
+  "order": 11,
+  "title": "AI-first development and growth",
+  "titleUk": "AI-first розробка та професійний розвиток",
+  "level": "B2",
+  "goalsUk": [
+    "Розповідати, як ви працюєте з AI-агентами: специфікації, рев'ю згенерованого коду, ризики",
+    "Говорити про плани й цілі різними формами майбутнього: will, be going to, Present Continuous, Future Perfect",
+    "Упевнено відповідати на питання про навчання та кар'єру через п'ять років"
+  ],
+
+  "phrases": [
+    {
+      "id": "u11.p01",
+      "en": "I'm going to write a short spec before I ask the agent to code.",
+      "uk": "Перш ніж просити агента писати код, я складу коротку специфікацію.",
+      "noteUk": "be going to — намір, який уже є",
+      "tags": ["future", "going-to", "ai"]
+    },
+    {
+      "id": "u11.p02",
+      "en": "The agent will generate the boilerplate, and I'll review every line.",
+      "uk": "Агент згенерує шаблонний код, а я перегляну кожен рядок.",
+      "tags": ["future", "will", "ai"]
+    },
+    {
+      "id": "u11.p03",
+      "en": "I treat AI-generated code like a pull request from a new teammate.",
+      "uk": "Я ставлюся до коду від AI як до пул-реквесту від нового колеги.",
+      "tags": ["ai", "review"]
+    },
+    {
+      "id": "u11.p04",
+      "en": "I never merge code that I don't fully understand.",
+      "uk": "Я ніколи не мерджу код, якого до кінця не розумію.",
+      "tags": ["ai", "review"]
+    },
+    {
+      "id": "u11.p05",
+      "en": "A clear spec saves more time than a clever prompt.",
+      "uk": "Чітка специфікація економить більше часу, ніж хитромудрий промпт.",
+      "tags": ["ai", "spec"]
+    },
+    {
+      "id": "u11.p06",
+      "en": "I always ask the agent to write the tests first.",
+      "uk": "Я завжди прошу агента спершу написати тести.",
+      "tags": ["ai", "review"]
+    },
+    {
+      "id": "u11.p07",
+      "en": "The agent sometimes invents APIs that don't exist.",
+      "uk": "Агент іноді вигадує API, яких не існує.",
+      "say": "The agent sometimes invents A P Is that don't exist.",
+      "tags": ["ai", "risks"]
+    },
+    {
+      "id": "u11.p08",
+      "en": "I double-check anything related to security or payments.",
+      "uk": "Усе, що стосується безпеки чи платежів, я перевіряю двічі.",
+      "tags": ["ai", "risks"]
+    },
+    {
+      "id": "u11.p09",
+      "en": "AI helps me most with refactoring and writing tests.",
+      "uk": "AI найбільше допомагає мені з рефакторингом і написанням тестів.",
+      "tags": ["ai", "productivity"]
+    },
+    {
+      "id": "u11.p10",
+      "en": "We're rolling out coding agents to the whole team next month.",
+      "uk": "Наступного місяця ми запроваджуємо агентів для програмування в усій команді.",
+      "noteUk": "Present Continuous для запланованих домовленостей",
+      "tags": ["future", "present-continuous", "ai"]
+    },
+    {
+      "id": "u11.p11",
+      "en": "I'm meeting the team lead on Friday to discuss our AI guidelines.",
+      "uk": "У п'ятницю я зустрічаюся з тимлідом, щоб обговорити наші правила роботи з AI.",
+      "tags": ["future", "present-continuous"]
+    },
+    {
+      "id": "u11.p12",
+      "en": "By the end of the quarter, we'll have documented our main workflows.",
+      "uk": "До кінця кварталу ми вже задокументуємо наші основні робочі процеси.",
+      "noteUk": "Future Perfect: will have + третя форма — буде завершено до певного моменту",
+      "tags": ["future", "future-perfect"]
+    },
+    {
+      "id": "u11.p13",
+      "en": "By next year, I will have led a small project end to end.",
+      "uk": "До наступного року я вже встигну очолити невеликий проєкт від початку до кінця.",
+      "tags": ["future", "future-perfect", "career"]
+    },
+    {
+      "id": "u11.p14",
+      "en": "I think AI will change how we review code, not replace reviewers.",
+      "uk": "Думаю, AI змінить те, як ми переглядаємо код, але не замінить рев'юерів.",
+      "noteUk": "will — для прогнозів і думок про майбутнє",
+      "tags": ["future", "will", "ai"]
+    },
+    {
+      "id": "u11.p15",
+      "en": "In five years, I see myself as a senior engineer who helps others grow.",
+      "uk": "Через п'ять років я бачу себе сеніор-інженером, який допомагає рости іншим.",
+      "tags": ["career"]
+    },
+    {
+      "id": "u11.p16",
+      "en": "I'm going to focus more on system design this year.",
+      "uk": "Цього року я збираюся більше зосередитися на системному дизайні.",
+      "tags": ["future", "going-to", "career"]
+    },
+    {
+      "id": "u11.p17",
+      "en": "I'm taking an online course on accessibility at the moment.",
+      "uk": "Зараз я проходжу онлайн-курс із доступності.",
+      "tags": ["learning"]
+    },
+    {
+      "id": "u11.p18",
+      "en": "I learn best by building small side projects.",
+      "uk": "Найкраще я навчаюся, коли роблю невеликі пет-проєкти.",
+      "tags": ["learning"]
+    },
+    {
+      "id": "u11.p19",
+      "en": "Every week, I set aside a couple of hours for learning.",
+      "uk": "Щотижня я виділяю пару годин на навчання.",
+      "noteUk": "set aside time — виділити час",
+      "tags": ["learning"]
+    },
+    {
+      "id": "u11.p20",
+      "en": "The agent works well when the task is small and clearly defined.",
+      "uk": "Агент добре справляється, коли задача невелика й чітко сформульована.",
+      "tags": ["ai", "spec"]
+    },
+    {
+      "id": "u11.p21",
+      "en": "For bigger tasks, I break the spec into small steps.",
+      "uk": "Для більших задач я розбиваю специфікацію на маленькі кроки.",
+      "tags": ["ai", "spec"]
+    },
+    {
+      "id": "u11.p22",
+      "en": "We keep prompts and specs in the repo, next to the code.",
+      "uk": "Ми зберігаємо промпти та специфікації в репозиторії, поруч із кодом.",
+      "tags": ["ai", "spec"]
+    },
+    {
+      "id": "u11.p23",
+      "en": "AI makes me faster, but it doesn't make decisions for me.",
+      "uk": "AI робить мене швидшим, але не ухвалює рішень за мене.",
+      "tags": ["ai", "productivity"]
+    },
+    {
+      "id": "u11.p24",
+      "en": "We never paste customer data or secrets into AI tools.",
+      "uk": "Ми ніколи не вставляємо дані клієнтів чи секрети в AI-інструменти.",
+      "tags": ["ai", "risks"]
+    },
+    {
+      "id": "u11.p25",
+      "en": "The generated code passed the tests but missed an edge case.",
+      "uk": "Згенерований код пройшов тести, але не врахував граничний випадок.",
+      "tags": ["ai", "risks"]
+    },
+    {
+      "id": "u11.p26",
+      "en": "I'm going to measure whether it actually saves us time.",
+      "uk": "Я збираюся виміряти, чи це справді економить нам час.",
+      "tags": ["future", "going-to", "productivity"]
+    },
+    {
+      "id": "u11.p27",
+      "en": "Next quarter, I'll probably take on more architecture work.",
+      "uk": "Наступного кварталу я, мабуть, візьму на себе більше архітектурної роботи.",
+      "noteUk": "will probably — порядок слів: will стоїть перед probably",
+      "tags": ["future", "will", "career"]
+    },
+    {
+      "id": "u11.p28",
+      "en": "By the time I join a new team, I'll have finished this course.",
+      "uk": "На момент, коли я приєднаюся до нової команди, я вже закінчу цей курс.",
+      "noteUk": "Після by the time — Present Simple, у головній частині — Future Perfect",
+      "tags": ["future", "future-perfect", "learning"]
+    },
+    {
+      "id": "u11.p29",
+      "en": "I want to grow into a role with more ownership.",
+      "uk": "Я хочу дорости до ролі, де буде більше відповідальності.",
+      "tags": ["career"]
+    },
+    {
+      "id": "u11.p30",
+      "en": "With spec-driven development, we agree on the behavior before any code is written.",
+      "uk": "У spec-driven розробці ми узгоджуємо поведінку ще до того, як написано бодай рядок коду.",
+      "tags": ["ai", "spec"]
+    }
+  ],
+
+  "vocab": [
+    {
+      "id": "u11.v01",
+      "en": "coding agent",
+      "uk": "агент для програмування: AI, що сам пише й змінює код",
+      "example": "The coding agent opened a merge request with the first draft.",
+      "exampleUk": "Агент для програмування відкрив мердж-реквест із першою чернеткою."
+    },
+    {
+      "id": "u11.v02",
+      "en": "spec",
+      "uk": "специфікація, опис задачі й очікуваної поведінки",
+      "example": "A good spec lists the edge cases and the expected behavior.",
+      "exampleUk": "У добрій специфікації перелічено граничні випадки та очікувану поведінку."
+    },
+    {
+      "id": "u11.v03",
+      "en": "prompt",
+      "uk": "промпт, запит до AI",
+      "example": "I keep my prompts short and specific.",
+      "exampleUk": "Я пишу короткі й конкретні промпти."
+    },
+    {
+      "id": "u11.v04",
+      "en": "hallucination",
+      "uk": "галюцинація, вигадана відповідь AI",
+      "example": "The function name was a hallucination, so the build failed.",
+      "exampleUk": "Назва функції виявилася галюцинацією, тому збірка впала."
+    },
+    {
+      "id": "u11.v05",
+      "en": "edge case",
+      "uk": "граничний випадок",
+      "example": "Agents often miss edge cases like empty lists or slow networks.",
+      "exampleUk": "Агенти часто пропускають граничні випадки, як-от порожні списки чи повільна мережа."
+    },
+    {
+      "id": "u11.v06",
+      "en": "guardrails",
+      "uk": "запобіжники, обмеження",
+      "example": "We added guardrails, so the agent can't change the payment module.",
+      "exampleUk": "Ми додали обмеження, щоб агент не міг змінювати платіжний модуль."
+    },
+    {
+      "id": "u11.v07",
+      "en": "boilerplate",
+      "uk": "шаблонний код",
+      "example": "AI is great for boilerplate, like forms and API clients.",
+      "exampleUk": "AI чудово пише шаблонний код, як-от форми та клієнти для API."
+    },
+    {
+      "id": "u11.v08",
+      "en": "upskill",
+      "uk": "підвищувати кваліфікацію",
+      "example": "Our company gives every engineer time to upskill.",
+      "exampleUk": "Компанія дає кожному інженерові час на підвищення кваліфікації."
+    },
+    {
+      "id": "u11.v09",
+      "en": "career path",
+      "uk": "кар'єрний шлях",
+      "example": "We discussed my career path in our last one-on-one.",
+      "exampleUk": "Ми обговорили мій кар'єрний шлях на останній зустрічі один на один."
+    },
+    {
+      "id": "u11.v10",
+      "en": "mentor",
+      "uk": "наставник; бути наставником",
+      "example": "I'd like to mentor junior developers in the future.",
+      "exampleUk": "У майбутньому я хотів би бути наставником для джуніорів."
+    },
+    {
+      "id": "u11.v11",
+      "en": "workflow",
+      "uk": "робочий процес",
+      "example": "We changed our workflow after we started using coding agents.",
+      "exampleUk": "Ми змінили робочий процес, коли почали використовувати агентів для програмування."
+    },
+    {
+      "id": "u11.v12",
+      "en": "human in the loop",
+      "uk": "людина в циклі: остаточне рішення ухвалює людина",
+      "example": "For production code, we always keep a human in the loop.",
+      "exampleUk": "Для продакшн-коду остаточне рішення в нас завжди ухвалює людина."
+    }
+  ],
+
+  "grammar": {
+    "id": "u11.g",
+    "title": "Future forms",
+    "titleUk": "Способи говорити про майбутнє",
+    "explanationUk": "В англійській немає одного «майбутнього часу». Форма залежить від того, *наскільки* план уже визначений.\n\n- **will** — рішення в момент мовлення, прогноз, обіцянка: I'll check it after lunch. I think AI will change code review.\n- **be going to** — намір, який у вас уже є: I'm going to focus on system design this year.\n- **Present Continuous** — домовленість із конкретним часом і людьми: I'm meeting the team lead on Friday. We're rolling out agents next month.\n- **Future Perfect** (will have + третя форма) — що *буде завершено до* певного моменту: By next year, I will have led a project. Сигнальні слова: by Friday, by the end of the quarter, by the time.\n\n**Типові помилки українців:**\n- Після *when, if, before, as soon as, by the time* — Present Simple, а не will. Правильно: *When the agent finishes, I'll review the code*. Неправильно: *When the agent will finish…*\n- *I will meet the team lead tomorrow* звучить як щойно ухвалене рішення. Про домовленість природніше сказати *I'm meeting the team lead tomorrow*.\n- *Will probably*, а не *probably will* у стверджувальних реченнях: *I'll probably take on more architecture work*.\n- На питання *Where do you see yourself in five years?* не будуйте всю відповідь лише з *I will*. Поєднуйте *I'm going to*, *I'd like to*, *I hope I will have…*",
+    "examples": [
+      { "en": "I'll review the agent's changes after lunch.", "uk": "Я перегляну зміни агента після обіду." },
+      { "en": "I'm going to write the spec first.", "uk": "Я збираюся спершу написати специфікацію." },
+      { "en": "We're moving to the new design system next sprint.", "uk": "Наступного спринту ми переходимо на нову дизайн-систему." },
+      { "en": "By the end of the year, I will have finished the course.", "uk": "До кінця року я вже закінчу цей курс." },
+      { "en": "When the tests pass, I'll open a merge request.", "uk": "Коли тести пройдуть, я відкрию мердж-реквест." },
+      { "en": "I think AI will make code review more important, not less.", "uk": "Думаю, AI зробить код-рев'ю важливішим, а не менш важливим." }
+    ],
+    "exercises": [
+      {
+        "id": "u11.g01",
+        "type": "choice",
+        "prompt": "The build is red again. — Okay, I ___ look at it right now.",
+        "options": ["will have", "will", "am looking to"],
+        "answer": 1,
+        "explanationUk": "Рішення в момент мовлення — will."
+      },
+      {
+        "id": "u11.g02",
+        "type": "choice",
+        "prompt": "I ___ meeting the team lead on Friday to discuss our AI guidelines.",
+        "options": ["going to", "will", "am"],
+        "answer": 2,
+        "explanationUk": "Домовленість на конкретний час — Present Continuous: I'm meeting."
+      },
+      {
+        "id": "u11.g03",
+        "type": "choice",
+        "prompt": "By the end of the quarter, we ___ documented all our main workflows.",
+        "options": ["will have", "will", "are going"],
+        "answer": 0,
+        "explanationUk": "By the end of… + завершена дія — Future Perfect: will have documented."
+      },
+      {
+        "id": "u11.g04",
+        "type": "choice",
+        "prompt": "When the agent ___, I'll review the changes.",
+        "options": ["will finish", "finishes", "will have finish"],
+        "answer": 1,
+        "explanationUk": "Після when про майбутнє — Present Simple, не will."
+      },
+      {
+        "id": "u11.g05",
+        "type": "choice",
+        "prompt": "I've already decided: I ___ focus on system design this year.",
+        "options": ["am focusing to", "will have", "am going to"],
+        "answer": 2,
+        "explanationUk": "Рішення вже ухвалене заздалегідь — be going to."
+      },
+      {
+        "id": "u11.g06",
+        "type": "choice",
+        "prompt": "By the time I join a new team, I ___ this course.",
+        "options": ["finish", "will have finished", "am finishing"],
+        "answer": 1,
+        "explanationUk": "By the time + Present Simple, а в головній частині — Future Perfect."
+      },
+      {
+        "id": "u11.g07",
+        "type": "order",
+        "uk": "Я збираюся спершу написати специфікацію.",
+        "answer": "I'm going to write the spec first.",
+        "explanationUk": "be going to + дієслово — намір."
+      },
+      {
+        "id": "u11.g08",
+        "type": "order",
+        "uk": "Наступного тижня ми запускаємо нову фічу.",
+        "answer": "We're launching the new feature next week.",
+        "explanationUk": "Present Continuous для запланованої події."
+      },
+      {
+        "id": "u11.g09",
+        "type": "order",
+        "uk": "До п'ятниці я вже закінчу міграцію.",
+        "answer": "I will have finished the migration by Friday.",
+        "explanationUk": "Future Perfect: will have + третя форма, часто з by Friday."
+      },
+      {
+        "id": "u11.g10",
+        "type": "order",
+        "uk": "Коли тести пройдуть, я відкрию мердж-реквест.",
+        "answer": "When the tests pass, I'll open a merge request.",
+        "explanationUk": "Після when — Present Simple (pass), у головній частині — will."
+      },
+      {
+        "id": "u11.g11",
+        "type": "order",
+        "uk": "Думаю, AI змінить наш процес рев'ю.",
+        "answer": "I think AI will change our review process.",
+        "explanationUk": "Прогноз або думка — will."
+      }
+    ]
+  },
+
+  "dialogues": [
+    {
+      "id": "u11.d1",
+      "title": "Using AI in daily work",
+      "contextUk": "Співбесіда: тимлід питає кандидата, як той використовує AI-інструменти в роботі.",
+      "speakers": { "A": "Interviewer", "B": "Candidate" },
+      "lines": [
+        { "s": "A", "en": "How do you use AI tools in your daily work?", "uk": "Як ви використовуєте AI-інструменти у щоденній роботі?" },
+        { "s": "B", "en": "Mostly with a coding agent. I write a short spec, and the agent does the first draft.", "uk": "Здебільшого з агентом для програмування. Я пишу коротку специфікацію, а агент робить першу чернетку." },
+        { "s": "A", "en": "What does a good spec look like for you?", "uk": "Як для вас виглядає добра специфікація?" },
+        { "s": "B", "en": "It describes the behavior, the edge cases and how we're going to test it.", "uk": "У ній описано поведінку, граничні випадки і те, як ми будемо це тестувати." },
+        { "s": "A", "en": "How do you make sure the generated code is good?", "uk": "Як ви переконуєтеся, що згенерований код якісний?" },
+        { "s": "B", "en": "I review it like a pull request from a new teammate. I never merge what I don't understand.", "uk": "Я переглядаю його, як пул-реквест від нового колеги. Ніколи не мерджу те, чого не розумію." },
+        { "s": "A", "en": "Have you ever had problems with it?", "uk": "У вас колись були з цим проблеми?" },
+        { "s": "B", "en": "Yes. Once the agent invented a library method that didn't exist, but the tests caught it.", "uk": "Так. Якось агент вигадав метод бібліотеки, якого не існувало, але тести це виявили." },
+        { "s": "A", "en": "Are there areas where you're more careful with AI?", "uk": "Чи є сфери, де ви обережніші з AI?" },
+        { "s": "B", "en": "Security and payments. I always double-check those parts myself.", "uk": "Безпека та платежі. Ці частини я завжди перевіряю сам." },
+        { "s": "A", "en": "Do you think it actually makes you faster?", "uk": "Як вважаєте, це справді робить вас швидшим?" },
+        { "s": "B", "en": "For tests and refactoring, definitely. For complex business logic, the gain is smaller.", "uk": "Для тестів і рефакторингу — безумовно. Для складної бізнес-логіки виграш менший." },
+        { "s": "A", "en": "How is your team going to use it in the future?", "uk": "А як ваша команда збирається використовувати це надалі?" },
+        { "s": "B", "en": "We're writing shared guidelines this month, so everyone will follow the same process.", "uk": "Цього місяця ми пишемо спільні правила, щоб усі працювали за одним процесом." }
+      ],
+      "questions": [
+        { "id": "u11.d1.q1", "q": "What does the candidate write before the agent starts?", "options": ["A design mockup", "A short spec", "A full test plan"], "answer": 1 },
+        { "id": "u11.d1.q2", "q": "How was the invented method found?", "options": ["By users in production", "During a code review", "By the tests"], "answer": 2 },
+        { "id": "u11.d1.q3", "q": "What is the team doing this month?", "options": ["Writing shared guidelines", "Hiring an AI engineer", "Switching to a new agent"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "u11.d2",
+      "title": "Career goals in a one-on-one",
+      "contextUk": "Зустріч один на один: менеджер обговорює з інженером цілі на наступний рік.",
+      "speakers": { "A": "Manager", "B": "Engineer" },
+      "lines": [
+        { "s": "A", "en": "Let's talk about your goals for next year. Where do you want to grow?", "uk": "Поговорімо про твої цілі на наступний рік. У чому ти хочеш розвиватися?" },
+        { "s": "B", "en": "I'm going to focus more on system design and architecture.", "uk": "Я збираюся більше зосередитися на системному дизайні та архітектурі." },
+        { "s": "A", "en": "That sounds good. Do you have a concrete plan?", "uk": "Звучить добре. У тебе є конкретний план?" },
+        { "s": "B", "en": "Yes. I'm taking a course on frontend architecture, and I'll finish it in March.", "uk": "Так. Я проходжу курс із фронтенд-архітектури й закінчу його в березні." },
+        { "s": "A", "en": "Great. How can I support you?", "uk": "Чудово. Як я можу тебе підтримати?" },
+        { "s": "B", "en": "I'd like to lead a small project end to end, from the spec to the release.", "uk": "Я хотів би повністю провести невеликий проєкт — від специфікації до релізу." },
+        { "s": "A", "en": "We're starting a new settings page next quarter. Would that work for you?", "uk": "Наступного кварталу ми починаємо нову сторінку налаштувань. Тобі це підійде?" },
+        { "s": "B", "en": "That would be perfect. By the summer, I will have led my first project.", "uk": "Це було б ідеально. До літа я вже проведу свій перший проєкт." },
+        { "s": "A", "en": "What about mentoring? We have two juniors joining soon.", "uk": "А як щодо наставництва? Незабаром до нас приєднаються двоє джуніорів." },
+        { "s": "B", "en": "I'd be happy to help them. I think it will improve my own skills too.", "uk": "Із радістю їм допоможу. Думаю, це покращить і мої власні навички." },
+        { "s": "A", "en": "Okay. Let's set clear goals and check progress every month.", "uk": "Гаразд. Поставмо чіткі цілі й перевірятимемо прогрес щомісяця." },
+        { "s": "B", "en": "Sounds good. I'll write them down and share them with you tomorrow.", "uk": "Домовились. Я їх запишу й завтра надішлю тобі." }
+      ],
+      "questions": [
+        { "id": "u11.d2.q1", "q": "What is the engineer going to focus on?", "options": ["Backend development", "System design and architecture", "Team management"], "answer": 1 },
+        { "id": "u11.d2.q2", "q": "What project will the engineer lead?", "options": ["A new settings page", "A design system", "The onboarding flow"], "answer": 0 },
+        { "id": "u11.d2.q3", "q": "What will the engineer do tomorrow?", "options": ["Start the course", "Meet the juniors", "Share the written goals"], "answer": 2 }
+      ]
+    }
+  ],
+
+  "interview": [
+    {
+      "id": "u11.i1",
+      "q": "How do you use AI in your daily work?",
+      "qUk": "Як ви використовуєте AI у щоденній роботі?",
+      "tipsUk": "Покажіть зрілий підхід: AI — помічник, а відповідальність ваша. Опишіть свій процес кроками й чесно скажіть, де AI допомагає менше.",
+      "answer": "I use AI every day, but mostly as a fast assistant, not as a decision maker. My usual workflow is spec-driven. First, I write a short spec with the expected behavior and edge cases. Then the coding agent writes a first draft and the tests. After that, I review the code like a pull request from a new teammate. AI helps me most with refactoring and writing tests, and it saves me a lot of time on boilerplate. For complex business logic, I still write most of the code myself. Next quarter, I'm going to measure more carefully how much time it saves our team, because I think we'll need real numbers to improve the process.",
+      "keyPhrases": ["My usual workflow is spec-driven", "like a pull request from a new teammate", "AI helps me most with refactoring and writing tests", "I'm going to measure"],
+      "followUps": ["Which tasks do you never give to AI?", "How do you write a good spec?"]
+    },
+    {
+      "id": "u11.i2",
+      "q": "How do you make sure AI-generated code is good?",
+      "qUk": "Як ви переконуєтеся, що код, згенерований AI, якісний?",
+      "tipsUk": "Назвіть 3–4 конкретні правила, а не загальні слова. Обов'язково згадайте безпеку й дані клієнтів, а наприкінці — що відповідальність за код на вас.",
+      "answer": "I have a few simple rules. First, I never merge code that I don't fully understand. If the agent writes something too clever, I ask it to explain or simplify it. Second, I ask the agent to write tests first, and I check that the tests really cover the edge cases, not just the happy path. The agent sometimes invents APIs that don't exist, so type checks and the pipeline are important too. For anything related to security or payments, I review every line myself. We also never paste customer data or secrets into AI tools. In the end, I'm responsible for the code, not the agent.",
+      "keyPhrases": ["I never merge code that I don't fully understand", "write tests first", "invents APIs that don't exist", "I'm responsible for the code"],
+      "followUps": ["Tell me about a time AI-generated code caused a problem.", "How does your team review AI-generated changes?"]
+    },
+    {
+      "id": "u11.i3",
+      "q": "Where do you see yourself in five years?",
+      "qUk": "Ким ви бачите себе через п'ять років?",
+      "tipsUk": "Поєднайте довгострокову ціль із конкретними кроками на найближчий рік. Покажіть амбіції, але пов'яжіть їх із роботою в цій компанії, а не з бажанням швидко піти.",
+      "answer": "In five years, I see myself as a senior engineer who owns big parts of the product and helps other developers grow. In the short term, I'm going to focus on system design, because that's my weakest area right now. I'm also taking a course on frontend architecture. By next year, I hope I will have led at least one project end to end, from the spec to the release. I think AI will change our work a lot, so I want to be good at both building features and guiding coding agents. Honestly, the exact title is less important to me than having real impact and working with a strong team.",
+      "keyPhrases": ["I see myself as a senior engineer", "I'm going to focus on", "I will have led", "I think AI will change"],
+      "followUps": ["What are you doing right now to get there?", "Would you prefer a management or a technical path?"]
+    },
+    {
+      "id": "u11.i4",
+      "q": "How do you keep learning?",
+      "qUk": "Як ви продовжуєте навчатися?",
+      "tipsUk": "Опишіть систему, а не разові зусилля: скільки часу, які джерела, як застосовуєте знання на практиці. Назвіть, що вивчаєте зараз.",
+      "answer": "I try to make learning a habit, not a big project. Every week, I set aside a couple of hours for learning, usually on Friday afternoon. I learn best by building small side projects, so when I read about a new tool, I try it on something real. At the moment, I'm taking an online course on accessibility, and next month I'm going to apply it to our component library. I also read the release notes of the main libraries we use and follow a few engineers whose blogs I trust. AI helps here too: I ask it to explain unfamiliar code, but I always check the official docs.",
+      "keyPhrases": ["I set aside a couple of hours for learning", "I learn best by building small side projects", "At the moment", "I'm going to apply it"],
+      "followUps": ["What is the last thing you learned?", "How do you decide what to learn next?"]
+    }
+  ],
+
+  "aiPractice": [
+    {
+      "id": "u11.ai1",
+      "titleUk": "Співбесіда про AI-first розробку",
+      "prompt": "You are a tech lead at an international product company that uses AI coding agents every day. Interview me for a frontend engineer role about how I work with AI: writing specs, reviewing generated code, risks, security and productivity. Ask one question at a time and ask a follow-up question if my answer is too general. After each answer, give short feedback on my English, especially future forms: will, be going to, Present Continuous for plans and Future Perfect. My level is B1 plus to B2, so speak clearly. Start now."
+    },
+    {
+      "id": "u11.ai2",
+      "titleUk": "Розмова про кар'єрні цілі",
+      "prompt": "You are my engineering manager in a one-on-one meeting. Ask me about my career goals for the next year and the next five years, what I am learning now and how you can support me. Ask one question at a time. If I only use will, ask me to rephrase with be going to, Present Continuous or Future Perfect. At the end, summarize my plan in three sentences and list my three most common English mistakes. Start now."
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "u08",
+  "order": 8,
+  "title": "Teamwork, code review and feedback",
+  "titleUk": "Командна робота, код-рев'ю та фідбек",
+  "level": "B1+",
+  "goalsUk": [
+    "Писати й обговорювати коментарі в код-рев'ю ввічливо та конструктивно",
+    "Давати й отримувати фідбек, ввічливо не погоджуватися з колегами",
+    "Узгоджувати API-контракти й домовлятися з дизайнерами, бекендом і QA, використовуючи could, might, should, would you mind"
+  ],
+
+  "phrases": [
+    { "id": "u08.p01", "en": "Could you add a short comment explaining this logic?", "uk": "Можеш додати короткий коментар, який пояснює цю логіку?", "tags": ["code-review", "modals"] },
+    { "id": "u08.p02", "en": "Would you mind splitting this into two smaller merge requests?", "uk": "Ти не проти розділити це на два менші мердж-реквести?", "noteUk": "Would you mind + -ing — ввічливе прохання", "tags": ["code-review", "modals"] },
+    { "id": "u08.p03", "en": "I'd suggest moving this logic into a separate hook.", "uk": "Я б запропонував винести цю логіку в окремий хук.", "noteUk": "I'd suggest + -ing, а не suggest to", "tags": ["code-review", "modals"] },
+    { "id": "u08.p04", "en": "It might be worth adding a test for the empty state.", "uk": "Можливо, варто додати тест для порожнього стану.", "noteUk": "it might be worth + -ing — дуже м'яка порада", "tags": ["code-review", "modals"] },
+    { "id": "u08.p05", "en": "This is just a nitpick, so feel free to ignore it.", "uk": "Це просто дрібне зауваження, тож можеш його проігнорувати.", "tags": ["code-review"] },
+    { "id": "u08.p06", "en": "Have you considered using the existing date helper?", "uk": "Ти не думав використати наявний хелпер для дат?", "tags": ["code-review"] },
+    { "id": "u08.p07", "en": "I'm not sure I agree. Could we look at it from the user's side?", "uk": "Не впевнений, що погоджуюся. Може, поглянемо на це з боку користувача?", "tags": ["disagreeing", "modals"] },
+    { "id": "u08.p08", "en": "I see your point, but I'm worried about performance here.", "uk": "Я розумію твою думку, але мене тут турбує продуктивність.", "tags": ["disagreeing"] },
+    { "id": "u08.p09", "en": "Good catch, thanks! I'll fix it in the next commit.", "uk": "Влучне зауваження, дякую! Виправлю в наступному коміті.", "noteUk": "Good catch — так дякують, коли хтось помітив помилку", "tags": ["receiving-feedback"] },
+    { "id": "u08.p10", "en": "Could you take another look when you have a moment?", "uk": "Можеш глянути ще раз, коли матимеш хвилинку?", "tags": ["code-review", "modals"] },
+    { "id": "u08.p11", "en": "Should we discuss this on a quick call instead of in comments?", "uk": "Може, обговоримо це на короткому дзвінку, а не в коментарях?", "tags": ["disagreeing", "modals"] },
+    { "id": "u08.p12", "en": "Let's agree on the API contract before anyone starts coding.", "uk": "Давайте узгодимо контракт API, перш ніж хтось почне писати код.", "tags": ["backend"] },
+    { "id": "u08.p13", "en": "Would it be possible to return the total count in the response?", "uk": "Чи можна повертати у відповіді загальну кількість?", "tags": ["backend", "modals"] },
+    { "id": "u08.p14", "en": "The design doesn't cover the error state. What should we show?", "uk": "У дизайні немає стану помилки. Що нам показувати?", "tags": ["design", "modals"] },
+    { "id": "u08.p15", "en": "We could reuse the existing modal instead of building a new one.", "uk": "Ми могли б використати наявне модальне вікно, а не робити нове.", "tags": ["design", "modals"] },
+    { "id": "u08.p16", "en": "Thanks for the feedback. That's a fair point.", "uk": "Дякую за фідбек. Слушне зауваження.", "tags": ["receiving-feedback"] },
+    { "id": "u08.p17", "en": "Can I ask you for help? I've been stuck on this for an hour.", "uk": "Можна попросити тебе про допомогу? Я вже годину на цьому застряг.", "tags": ["asking-for-help"] },
+    { "id": "u08.p18", "en": "You might want to double-check the mobile layout.", "uk": "Можливо, варто ще раз перевірити мобільну верстку.", "noteUk": "You might want to… — м'яка порада, дослівно «можливо, ти захочеш»", "tags": ["code-review", "modals"] },
+    { "id": "u08.p19", "en": "It would be great if QA could test this on Safari too.", "uk": "Було б чудово, якби QA перевірили це ще й у Safari.", "tags": ["qa", "modals"] },
+    { "id": "u08.p20", "en": "Maybe we could keep it simple for now and refactor later.", "uk": "Може, поки що зробимо простіше, а відрефакторимо пізніше?", "tags": ["code-review", "modals"] },
+    { "id": "u08.p21", "en": "Overall it looks good, just a couple of small comments.", "uk": "Загалом виглядає добре, лише кілька дрібних коментарів.", "tags": ["code-review"] },
+    { "id": "u08.p22", "en": "I'll approve it once the tests pass.", "uk": "Я схвалю, щойно пройдуть тести.", "tags": ["code-review"] },
+    { "id": "u08.p23", "en": "I disagree, but I'm happy to go with the team's decision.", "uk": "Я не згоден, але готовий прийняти рішення команди.", "tags": ["disagreeing"] },
+    { "id": "u08.p24", "en": "Shouldn't this be handled on the backend?", "uk": "Хіба це не має оброблятися на бекенді?", "tags": ["backend", "modals"] },
+    { "id": "u08.p25", "en": "What do you think about renaming this to something clearer?", "uk": "Що думаєш про те, щоб перейменувати це на щось зрозуміліше?", "tags": ["code-review"] },
+    { "id": "u08.p26", "en": "I'd appreciate it if you could review my merge request today.", "uk": "Буду вдячний, якщо ти переглянеш мій мердж-реквест сьогодні.", "tags": ["code-review", "modals"] },
+    { "id": "u08.p27", "en": "Could you walk me through how this part works?", "uk": "Можеш пояснити мені, як працює ця частина?", "noteUk": "walk somebody through — покроково пояснити", "tags": ["asking-for-help", "modals"] },
+    { "id": "u08.p28", "en": "Let's check with the designer before we change the spacing.", "uk": "Давай уточнимо в дизайнера, перш ніж змінювати відступи.", "tags": ["design"] },
+    { "id": "u08.p29", "en": "I may have missed something, but where is this value set?", "uk": "Можливо, я щось пропустив, але де задається це значення?", "noteUk": "may have + V3 — можливо, щось сталося", "tags": ["code-review", "modals"] },
+    { "id": "u08.p30", "en": "Thanks for pointing that out. I hadn't thought about it.", "uk": "Дякую, що звернув на це увагу. Я про це не подумав.", "tags": ["receiving-feedback"] },
+    { "id": "u08.p31", "en": "The backend team should let us know before changing the response.", "uk": "Команда бекенду має попереджати нас, перш ніж змінювати відповідь.", "tags": ["backend", "modals"] }
+  ],
+
+  "vocab": [
+    { "id": "u08.v01", "en": "nitpick", "uk": "дрібне зауваження (у коментарях часто скорочують до nit)", "example": "Most of my comments are nitpicks, so don't worry.", "exampleUk": "Більшість моїх коментарів — дрібниці, тож не хвилюйся." },
+    { "id": "u08.v02", "en": "to approve", "uk": "схвалити (мердж-реквест)", "example": "Two people need to approve a merge request before it's merged.", "exampleUk": "Мердж-реквест мають схвалити двоє людей, перш ніж його змерджать." },
+    { "id": "u08.v03", "en": "API contract", "uk": "контракт API (домовленість про формат запитів і відповідей)", "example": "We broke the API contract when we renamed the field.", "exampleUk": "Ми порушили контракт API, коли перейменували поле." },
+    { "id": "u08.v04", "en": "to push back", "uk": "заперечити, аргументовано не погодитися", "example": "It's okay to push back if a deadline isn't realistic.", "exampleUk": "Цілком нормально заперечити, якщо дедлайн нереалістичний." },
+    { "id": "u08.v05", "en": "constructive feedback", "uk": "конструктивний фідбек", "example": "Constructive feedback explains the problem and suggests a way to fix it.", "exampleUk": "Конструктивний фідбек пояснює проблему й пропонує спосіб її розв'язати." },
+    { "id": "u08.v06", "en": "to align", "uk": "узгодити позиції, дійти спільного розуміння", "example": "Let's align with the backend team before the sprint starts.", "exampleUk": "Давайте узгодимо все з командою бекенду до початку спринту." },
+    { "id": "u08.v07", "en": "to unblock", "uk": "розблокувати когось, допомогти рухатися далі", "example": "Could you review this first? It will unblock the mobile team.", "exampleUk": "Можеш спершу переглянути це? Це розблокує мобільну команду." },
+    { "id": "u08.v08", "en": "pair programming", "uk": "парне програмування", "example": "We solved the tricky bug in an hour of pair programming.", "exampleUk": "Ми розв'язали заплутаний баг за годину парного програмування." },
+    { "id": "u08.v09", "en": "handoff", "uk": "передача роботи (наприклад, дизайну в розробку)", "example": "After the design handoff, I usually have a few questions.", "exampleUk": "Після передачі дизайну в розробку в мене зазвичай є кілька запитань." },
+    { "id": "u08.v10", "en": "to double-check", "uk": "ще раз перевірити", "example": "Could you double-check the translations before we merge?", "exampleUk": "Можеш ще раз перевірити переклади, перш ніж ми змерджимо?" },
+    { "id": "u08.v11", "en": "readability", "uk": "читабельність (коду)", "example": "This version is a bit slower, but the readability is much better.", "exampleUk": "Ця версія трохи повільніша, але читається значно краще." },
+    { "id": "u08.v12", "en": "to escalate", "uk": "ескалювати, передати питання на вищий рівень", "example": "If we can't agree, we'll escalate it to the tech lead.", "exampleUk": "Якщо не дійдемо згоди, передамо питання техліду." }
+  ],
+
+  "grammar": {
+    "id": "u08.g",
+    "title": "Modal verbs for polite suggestions",
+    "titleUk": "Модальні дієслова для ввічливих пропозицій",
+    "explanationUk": "В англомовних командах прямі накази звучать грубо. Коментар *Change this* у код-рев'ю сприймається різкіше, ніж «Зміни це» українською. Тому пропозиції пом'якшують модальними дієсловами.\n\nВід найм'якшого до прямішого:\n- **might**, **it might be worth + -ing** — дуже м'яко: *It might be worth adding a test here.*\n- **could** — пропозиція або ввічливе прохання: *We could reuse the existing component. Could you add a comment?*\n- **I'd suggest + -ing** — чітка, але ввічлива порада: *I'd suggest splitting this function.*\n- **should** — рекомендація, коли ви впевнені: *We should handle the error state.*\n- **Would you mind + -ing?** — ввічливе прохання: *Would you mind updating the docs?* Якщо погоджуєтеся, відповідайте *Sure* або *No, not at all*, бо дослівно питають «чи ви не проти?».\n\nПісля could, might, should, would дієслово йде без to: не *could to add*, а *could **add***.\n\nТипові помилки українськомовних:\n- *I suggest you to rename it* — неправильно. Правильно: *I'd suggest **renaming** it* або *I suggest that you **rename** it*.\n- *Would you mind to check* — після mind тільки -ing: *Would you mind **checking***.\n- *You must fix this* звучить як наказ. У рев'ю краще *This should be fixed before we merge* або *Could you fix this?*\n- Забагато пом'якшень теж погано: *Maybe you could perhaps possibly…* Достатньо одного маркера.\n\nПорада: позначайте важливість коментаря. Для дрібниць пишіть *nit*, а для справжніх проблем — прямо, але ввічливо: *I think this needs to be fixed before merging, because…*",
+    "examples": [
+      { "en": "It might be worth adding a loading state here.", "uk": "Можливо, тут варто додати стан завантаження." },
+      { "en": "Could you add a test for this case?", "uk": "Можеш додати тест для цього випадку?" },
+      { "en": "I'd suggest renaming this variable.", "uk": "Я б запропонував перейменувати цю змінну." },
+      { "en": "Would you mind checking it on mobile?", "uk": "Ти не проти перевірити це на мобільному?" },
+      { "en": "We should agree on the response format first.", "uk": "Спершу нам варто узгодити формат відповіді." }
+    ],
+    "exercises": [
+      { "id": "u08.g01", "type": "choice", "prompt": "Would you mind ___ the description of this merge request?", "options": ["update", "to update", "updating"], "answer": 2, "explanationUk": "Після would you mind — тільки форма з -ing: updating." },
+      { "id": "u08.g02", "type": "choice", "prompt": "I'd suggest ___ this component into smaller parts.", "options": ["splitting", "to split", "split"], "answer": 0, "explanationUk": "suggest + -ing: I'd suggest splitting. Конструкція suggest to do — помилка." },
+      { "id": "u08.g03", "type": "choice", "prompt": "It might be worth ___ a test for the error state.", "options": ["add", "adding", "to add"], "answer": 1, "explanationUk": "it's worth або it might be worth + -ing: adding." },
+      { "id": "u08.g04", "type": "choice", "prompt": "You ___ want to check how this looks on small screens.", "options": ["must", "would", "might"], "answer": 2, "explanationUk": "You might want to… — м'яка порада. Must звучить як наказ." },
+      { "id": "u08.g05", "type": "choice", "prompt": "We ___ reuse the existing modal instead of creating a new one.", "options": ["can to", "could", "could to"], "answer": 1, "explanationUk": "Після модального дієслова — інфінітив без to: could reuse." },
+      { "id": "u08.g06", "type": "choice", "prompt": "I'm not sure this is right. ___ we discuss it on a call?", "options": ["Should", "Must", "Would"], "answer": 0, "explanationUk": "Should we…? — природний спосіб запропонувати щось разом зробити." },
+      { "id": "u08.g07", "type": "order", "uk": "Можеш додати коментар до цієї функції?", "answer": "Could you add a comment to this function?", "explanationUk": "Could you + дієслово без to — ввічливе прохання." },
+      { "id": "u08.g08", "type": "order", "uk": "Ти не проти розділити цей мердж-реквест?", "answer": "Would you mind splitting this merge request?", "explanationUk": "Після Would you mind — дієслово із закінченням -ing." },
+      { "id": "u08.g09", "type": "order", "uk": "Можливо, варто додати тут тест.", "answer": "It might be worth adding a test here.", "explanationUk": "it might be worth + -ing; here — у кінці речення." },
+      { "id": "u08.g10", "type": "order", "uk": "Я б запропонував перейменувати цю змінну.", "answer": "I would suggest renaming this variable.", "explanationUk": "I would suggest + -ing; у розмові скорочують до I'd suggest." },
+      { "id": "u08.g11", "type": "order", "uk": "Спершу нам варто узгодити контракт API.", "answer": "We should agree on the API contract first.", "explanationUk": "agree on something — домовитися про щось; first — у кінці." }
+    ]
+  },
+
+  "dialogues": [
+    {
+      "id": "u08.d1",
+      "title": "Talking through a code review",
+      "contextUk": "Рев'юер і автор мердж-реквесту обговорюють коментарі на короткому дзвінку.",
+      "speakers": { "A": "Reviewer", "B": "Author" },
+      "lines": [
+        { "s": "A", "en": "Thanks for the merge request. Overall it looks good, but I have a few comments.", "uk": "Дякую за мердж-реквест. Загалом добре, але в мене є кілька коментарів." },
+        { "s": "B", "en": "Sure, go ahead. I'm happy to change things.", "uk": "Звісно, кажи. Я готовий щось змінити." },
+        { "s": "A", "en": "First, the form component is quite big. Would you mind splitting it into smaller parts?", "uk": "По-перше, компонент форми досить великий. Ти не проти розділити його на менші частини?" },
+        { "s": "B", "en": "Good point. I could move the validation into a separate hook.", "uk": "Слушно. Я міг би винести валідацію в окремий хук." },
+        { "s": "A", "en": "That would be great. Also, it might be worth adding a test for the error state.", "uk": "Було б чудово. А ще, можливо, варто додати тест для стану помилки." },
+        { "s": "B", "en": "Agreed, I missed that. What about your comment on the date format?", "uk": "Згоден, я це пропустив. А що з твоїм коментарем про формат дати?" },
+        { "s": "A", "en": "That one is just a nitpick. Feel free to ignore it.", "uk": "Це просто дрібниця. Можеш проігнорувати." },
+        { "s": "B", "en": "Actually, I'd like to keep my version. The backend sends dates in that format.", "uk": "Взагалі-то я хотів би залишити свою версію. Бекенд надсилає дати саме в такому форматі." },
+        { "s": "A", "en": "Ah, I didn't know that. Could you add a short comment about it in the code?", "uk": "А, я цього не знав. Можеш додати про це короткий коментар у коді?" },
+        { "s": "B", "en": "Sure. Is there anything else that blocks the merge?", "uk": "Звісно. Ще щось блокує мердж?" },
+        { "s": "A", "en": "Only one thing. The loading spinner shows up twice on slow networks.", "uk": "Лише одне. На повільному інтернеті спінер завантаження з'являється двічі." },
+        { "s": "B", "en": "Hmm, I'll check it. Should I ping you when it's fixed?", "uk": "Хм, перевірю. Написати тобі, коли виправлю?" },
+        { "s": "A", "en": "Yes, please. If the spinner is fixed, I'll approve it right away.", "uk": "Так, будь ласка. Якщо спінер буде виправлено, я одразу схвалю." },
+        { "s": "B", "en": "Thanks for the detailed review. It really helped.", "uk": "Дякую за детальне рев'ю. Воно справді допомогло." }
+      ],
+      "questions": [
+        { "id": "u08.d1.q1", "q": "What does the reviewer ask the author to do with the form component?", "options": ["Delete it", "Split it into smaller parts", "Rewrite it in TypeScript"], "answer": 1 },
+        { "id": "u08.d1.q2", "q": "Why does the author want to keep the date format?", "options": ["It looks better", "The designer asked for it", "The backend sends dates in that format"], "answer": 2 },
+        { "id": "u08.d1.q3", "q": "What blocks the merge?", "options": ["The spinner shows up twice on slow networks", "A missing translation", "The tests are failing"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "u08.d2",
+      "title": "Aligning the API contract",
+      "contextUk": "Фронтенд- і бекенд-інженер узгоджують формат відповіді нового ендпоінта.",
+      "speakers": { "A": "Frontend engineer", "B": "Backend engineer" },
+      "lines": [
+        { "s": "A", "en": "Hi! Do you have a few minutes to talk about the new orders endpoint?", "uk": "Привіт! Маєш кілька хвилин поговорити про новий ендпоінт замовлень?" },
+        { "s": "B", "en": "Sure. I've drafted the response format. Did you have a chance to look at it?", "uk": "Звісно. Я накидав формат відповіді. Ти встиг подивитися?" },
+        { "s": "A", "en": "Yes, thanks. It mostly works for us, but I have two small requests.", "uk": "Так, дякую. Загалом нам підходить, але є два невеликі прохання." },
+        { "s": "B", "en": "Okay, what are they?", "uk": "Гаразд, які саме?" },
+        { "s": "A", "en": "First, would it be possible to return the total number of orders? We need it for pagination.", "uk": "По-перше, чи можна повертати загальну кількість замовлень? Нам це потрібно для пагінації." },
+        { "s": "B", "en": "That might be slow for big accounts. Could you use a cursor for the next page instead?", "uk": "Для великих акаунтів це може бути повільно. Може, використаєте замість цього курсор наступної сторінки?" },
+        { "s": "A", "en": "Hmm, that could work if the design uses infinite scroll. I'll check with the designer.", "uk": "Хм, це може спрацювати, якщо в дизайні нескінченна прокрутка. Я уточню в дизайнера." },
+        { "s": "B", "en": "Great. What's the second request?", "uk": "Чудово. А яке друге прохання?" },
+        { "s": "A", "en": "Could you send prices as numbers in cents, not as formatted strings?", "uk": "Чи міг би ти надсилати ціни числами в центах, а не відформатованими рядками?" },
+        { "s": "B", "en": "Makes sense. Then you can format them for each language on the frontend.", "uk": "Логічно. Тоді ви зможете форматувати їх для кожної мови на фронтенді." },
+        { "s": "A", "en": "Exactly. I'd suggest we write the final contract in the ticket, so QA can use it too.", "uk": "Саме так. Пропоную записати остаточний контракт у тікет, щоб QA теж могли ним користуватися." },
+        { "s": "B", "en": "Good idea. And let's agree that nobody changes it without telling the other side.", "uk": "Гарна ідея. І давай домовимося, що ніхто не змінює його, не попередивши іншу сторону." }
+      ],
+      "questions": [
+        { "id": "u08.d2.q1", "q": "Why does the backend engineer suggest a cursor?", "options": ["It's easier to test", "The designer wants it", "Counting all orders might be slow"], "answer": 2 },
+        { "id": "u08.d2.q2", "q": "How does the frontend engineer want to receive prices?", "options": ["As numbers in cents", "As formatted strings", "In different currencies"], "answer": 0 },
+        { "id": "u08.d2.q3", "q": "Where will they write the final contract?", "options": ["In a chat message", "In the ticket", "In code comments"], "answer": 1 }
+      ]
+    }
+  ],
+
+  "interview": [
+    {
+      "id": "u08.i1",
+      "q": "How do you handle disagreements in a team?",
+      "qUk": "Як ви вирішуєте розбіжності в команді?",
+      "tipsUk": "Покажіть зрілий підхід: спершу зрозуміти іншу сторону, потім аргументи з фактами, за потреби — дзвінок. Важливо сказати, що ви підтримуєте рішення команди, навіть якщо були проти.",
+      "answer": "I try to separate the problem from the person. When I disagree, I first make sure I understand the other side, so I ask questions like: what problem are you trying to solve? Then I explain my concerns with facts, for example performance numbers or user impact, not just opinions. If we still can't agree in comments, I'd suggest a quick call, because written comments often sound harsher than they are. Sometimes I'm wrong, and that's fine. And if the decision goes the other way, I disagree and commit. I support the team's choice and do my best to make it work.",
+      "keyPhrases": ["separate the problem from the person", "I explain my concerns with facts", "I'd suggest a quick call", "disagree and commit"],
+      "followUps": ["Tell me about a time you changed your mind after a discussion."]
+    },
+    {
+      "id": "u08.i2",
+      "q": "How do you give and receive feedback?",
+      "qUk": "Як ви даєте та отримуєте фідбек?",
+      "tipsUk": "Розділіть відповідь на дві частини: як ви даєте фідбек (конкретно, ввічливо, з поясненням) і як приймаєте (без образ, з питаннями). Покажіть кілька модальних конструкцій у дії.",
+      "answer": "When I give feedback, I try to be specific and kind. In code reviews, I explain why something matters, and I use soft language for small things, like it might be worth renaming this, or could we reuse the existing helper. For important issues, I'm clear about what has to change before merging. I also mention good things, because people rarely hear them. When I receive feedback, I try not to take it personally. I say thanks, ask questions if something isn't clear, and fix it. Some of the most useful things I've learned came from tough comments on my own merge requests.",
+      "keyPhrases": ["specific and kind", "it might be worth", "I'm clear about what has to change", "I try not to take it personally"],
+      "followUps": ["What do you do if you think a review comment is wrong?"]
+    },
+    {
+      "id": "u08.i3",
+      "q": "Tell me about working with a difficult colleague.",
+      "qUk": "Розкажіть про роботу зі складним колегою.",
+      "tipsUk": "Не критикуйте людину — описуйте ситуацію, свої дії та результат. Покажіть, що ви шукали спільну мету й запропонували процес, а не скаржилися.",
+      "answer": "On one project, a backend developer often changed the API without telling us, and our pages broke on staging. At first I was frustrated, but I didn't want to complain in a public channel. So I asked for a short call and explained how these changes affected the frontend and our release dates. It turned out they had very tight deadlines and didn't know who used those endpoints. I suggested a simple process: we would agree on the contract in the ticket, and any change would be announced in our shared channel. After that, the surprises almost stopped, and we started working together much better. I learned that a difficult colleague is often just someone with a different context.",
+      "keyPhrases": ["I didn't want to complain in a public channel", "I asked for a short call", "I suggested a simple process", "someone with a different context"],
+      "followUps": ["What would you do if the situation didn't improve?"]
+    },
+    {
+      "id": "u08.i4",
+      "q": "What makes a good code review?",
+      "qUk": "Що робить код-рев'ю хорошим?",
+      "tipsUk": "Назвіть мету рев'ю, що потрібно від автора і від рев'юера, і наведіть кілька практичних правил. Завершіть короткою думкою, яку легко запам'ятати.",
+      "answer": "For me, a good code review has two goals: catching problems and sharing knowledge. It starts with a small merge request and a clear description, so the reviewer understands the context quickly. As a reviewer, I focus on the important things first: logic, edge cases, readability and tests. Formatting should be handled by linters, not people. I write comments as suggestions, for example could we, or what do you think about, and I mark small things as nitpicks, so the author knows what's optional. I also try to review within a few hours, because waiting for days blocks the whole team. A good review should feel like a conversation, not an exam.",
+      "keyPhrases": ["catching problems and sharing knowledge", "a small merge request and a clear description", "I mark small things as nitpicks", "a conversation, not an exam"],
+      "followUps": ["How do you review a very large merge request?"]
+    }
+  ],
+
+  "aiPractice": [
+    {
+      "id": "u08.ai1",
+      "titleUk": "Тренування: коментарі в код-рев'ю",
+      "prompt": "You are a senior frontend engineer on my team. Show me short pieces of Vue or React code with one or two problems, one at a time. I will write or say a code review comment. Then tell me if my comment sounds polite and clear in English, and suggest a more natural version using could, might, should, would you mind, I'd suggest or it might be worth. Sometimes play the author and push back on my comment, so I can practice disagreeing politely. My level is B1 plus. Start now."
+    },
+    {
+      "id": "u08.ai2",
+      "titleUk": "Співбесіда: командна робота",
+      "prompt": "You are a hiring manager at an international product company. Interview me for a frontend engineer role about teamwork: disagreements, giving and receiving feedback, a difficult colleague, and good code reviews. Ask one question at a time, and ask a follow-up if my answer is too general. After each answer, give short feedback on my English and tell me if anything sounded too direct or rude. My level is B1 plus, so speak clearly. Start now."
+    }
+  ]
+}

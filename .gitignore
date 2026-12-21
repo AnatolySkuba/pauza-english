@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dev-dist/
+# private: personal pack (CV-based), pulled progress data, analysis reports
+private/
+data/
+reports/
+.DS_Store
+*.log

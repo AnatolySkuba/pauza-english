@@ -1,0 +1,195 @@
+{
+  "id": "u07",
+  "order": 7,
+  "title": "Product thinking and experiments",
+  "titleUk": "Продуктове мислення та експерименти",
+  "level": "B1+",
+  "goalsUk": [
+    "Обговорювати з продакт-менеджером A/B тести, фіча-флаги, метрики та конверсію",
+    "Пропонувати ідеї та аргументувати їх через цінність для користувача й бізнесу",
+    "Використовувати умовні речення першого й другого типу, а також unless і as long as"
+  ],
+
+  "phrases": [
+    { "id": "u07.p01", "en": "If we ship it behind a feature flag, we can turn it off any time.", "uk": "Якщо ми випустимо це за фіча-флагом, то зможемо вимкнути будь-коли.", "noteUk": "If + Present Simple, can або will + дієслово — перший тип", "tags": ["feature-flags", "first-conditional"] },
+    { "id": "u07.p02", "en": "What problem are we solving for the user?", "uk": "Яку проблему користувача ми розв'язуємо?", "tags": ["user-value"] },
+    { "id": "u07.p03", "en": "Let's run an A/B test before we roll it out to everyone.", "uk": "Проведімо A/B тест, перш ніж розгортати це на всіх.", "tags": ["experiments"] },
+    { "id": "u07.p04", "en": "The new variant won, but the difference was small.", "uk": "Новий варіант виграв, але різниця була невеликою.", "tags": ["experiments"] },
+    { "id": "u07.p05", "en": "We need more traffic before the results are statistically significant.", "uk": "Нам потрібно більше трафіку, щоб результати стали статистично значущими.", "tags": ["experiments"] },
+    { "id": "u07.p06", "en": "If we had more data, we would make a better decision.", "uk": "Якби в нас було більше даних, ми ухвалили б краще рішення.", "noteUk": "If + Past Simple, would + дієслово — другий тип, уявна ситуація", "tags": ["metrics", "second-conditional"] },
+    { "id": "u07.p07", "en": "Unless the test shows a clear win, we'll keep the old version.", "uk": "Якщо тест не покаже явної переваги, ми залишимо стару версію.", "noteUk": "unless = if not; після unless — ствердне дієслово", "tags": ["experiments", "unless"] },
+    { "id": "u07.p08", "en": "I'm fine with that, as long as we track the right metric.", "uk": "Я не проти — за умови, що ми відстежуватимемо правильну метрику.", "noteUk": "as long as — за умови, що", "tags": ["metrics", "as-long-as"] },
+    { "id": "u07.p09", "en": "What's the success metric for this feature?", "uk": "Яка метрика успіху для цієї фічі?", "tags": ["metrics"] },
+    { "id": "u07.p10", "en": "Can we clarify the acceptance criteria before I start?", "uk": "Можемо уточнити критерії приймання, перш ніж я почну?", "tags": ["requirements"] },
+    { "id": "u07.p11", "en": "If I were the user, I'd want to see the price right away.", "uk": "Якби я був користувачем, я б хотів одразу бачити ціну.", "noteUk": "If I were — у другому типі краще were, а не was", "tags": ["user-value", "second-conditional"] },
+    { "id": "u07.p12", "en": "This adds a lot of complexity for very little user value.", "uk": "Це сильно ускладнює систему, а користувачеві дає дуже мало.", "tags": ["user-value"] },
+    { "id": "u07.p13", "en": "What if we tried a simpler version first?", "uk": "А що, якби ми спершу спробували простішу версію?", "noteUk": "What if + Past Simple — м'яка пропозиція", "tags": ["proposing", "second-conditional"] },
+    { "id": "u07.p14", "en": "If we cut this part, we can release a week earlier.", "uk": "Якщо ми приберемо цю частину, то зможемо випустити реліз на тиждень раніше.", "tags": ["scope", "first-conditional"] },
+    { "id": "u07.p15", "en": "I noticed that many users drop off at the payment step.", "uk": "Я помітив, що багато користувачів ідуть на кроці оплати.", "noteUk": "drop off — відпасти, покинути воронку", "tags": ["metrics"] },
+    { "id": "u07.p16", "en": "I'd like to propose a small experiment to test this idea.", "uk": "Я хотів би запропонувати невеликий експеримент, щоб перевірити цю ідею.", "tags": ["proposing"] },
+    { "id": "u07.p17", "en": "Right now, the flag is on for internal users only.", "uk": "Зараз флаг увімкнено лише для внутрішніх користувачів.", "tags": ["feature-flags"] },
+    { "id": "u07.p18", "en": "Once the experiment is over, we'll remove the flag and the losing variant.", "uk": "Щойно експеримент завершиться, ми приберемо флаг і варіант, що програв.", "tags": ["feature-flags"] },
+    { "id": "u07.p19", "en": "If the upsell feels too aggressive, users won't trust us.", "uk": "Якщо апсел здаватиметься надто нав'язливим, користувачі перестануть нам довіряти.", "tags": ["monetization", "first-conditional"] },
+    { "id": "u07.p20", "en": "From the technical side, this is about three days of work.", "uk": "З технічного боку це приблизно три дні роботи.", "tags": ["scope"] },
+    { "id": "u07.p21", "en": "Is this a must-have for the first release or a nice-to-have?", "uk": "Це обов'язково для першого релізу чи просто бажано?", "tags": ["scope"] },
+    { "id": "u07.p22", "en": "We wouldn't need this endpoint if the data came with the page.", "uk": "Нам не був би потрібен цей ендпоінт, якби дані приходили разом зі сторінкою.", "tags": ["scope", "second-conditional"] },
+    { "id": "u07.p23", "en": "I'll add tracking events, so we can see how people use it.", "uk": "Я додам події аналітики, щоб ми бачили, як люди цим користуються.", "tags": ["metrics"] },
+    { "id": "u07.p24", "en": "The numbers look good, but let's check the impact on refunds too.", "uk": "Цифри виглядають добре, але давайте перевіримо також вплив на повернення коштів.", "tags": ["monetization"] },
+    { "id": "u07.p25", "en": "If it doesn't move the metric, we'll remove it.", "uk": "Якщо це не вплине на метрику, ми це приберемо.", "noteUk": "move the metric — помітно змінити метрику", "tags": ["metrics", "first-conditional"] },
+    { "id": "u07.p26", "en": "Who exactly is this feature for?", "uk": "Для кого саме ця фіча?", "tags": ["user-value"] },
+    { "id": "u07.p27", "en": "We won't know until we test it with real users.", "uk": "Ми не дізнаємося, поки не перевіримо це на реальних користувачах.", "noteUk": "Після until — Present Simple, не will", "tags": ["experiments", "first-conditional"] },
+    { "id": "u07.p28", "en": "What would happen if the payment provider were down?", "uk": "Що було б, якби платіжний сервіс був недоступний?", "tags": ["monetization", "second-conditional"] },
+    { "id": "u07.p29", "en": "The design looks great, but it might slow down the page on mobile.", "uk": "Дизайн виглядає чудово, але може сповільнити сторінку на мобільних.", "tags": ["user-value"] },
+    { "id": "u07.p30", "en": "I suggested this idea in planning, and the product manager liked it.", "uk": "Я запропонував цю ідею на плануванні, і продакт-менеджерові вона сподобалася.", "tags": ["proposing"] },
+    { "id": "u07.p31", "en": "As long as the old flow still works, we can experiment safely.", "uk": "Поки старий сценарій працює, ми можемо безпечно експериментувати.", "tags": ["experiments", "as-long-as"] }
+  ],
+
+  "vocab": [
+    { "id": "u07.v01", "en": "feature flag", "uk": "фіча-флаг (перемикач, що вмикає функцію без нового релізу)", "example": "The new checkout is hidden behind a feature flag.", "exampleUk": "Нове оформлення замовлення сховане за фіча-флагом." },
+    { "id": "u07.v02", "en": "A/B test", "uk": "A/B тест (порівняння двох варіантів на різних групах користувачів)", "example": "We ran an A/B test on the pricing page for two weeks.", "exampleUk": "Ми два тижні проводили A/B тест на сторінці з цінами." },
+    { "id": "u07.v03", "en": "conversion", "uk": "конверсія (частка користувачів, які виконали цільову дію)", "example": "The shorter form improved conversion on mobile.", "exampleUk": "Коротша форма покращила конверсію на мобільних." },
+    { "id": "u07.v04", "en": "funnel", "uk": "воронка (послідовність кроків користувача до цільової дії)", "example": "Most users leave the funnel at the payment step.", "exampleUk": "Більшість користувачів покидає воронку на кроці оплати." },
+    { "id": "u07.v05", "en": "drop-off", "uk": "відтік, втрата користувачів на певному кроці", "example": "We saw a big drop-off after the second screen.", "exampleUk": "Після другого екрана ми побачили великий відтік користувачів." },
+    { "id": "u07.v06", "en": "acceptance criteria", "uk": "критерії приймання (умови, за яких задачу вважають виконаною)", "example": "Good acceptance criteria save a lot of time in review.", "exampleUk": "Хороші критерії приймання заощаджують багато часу на рев'ю." },
+    { "id": "u07.v07", "en": "statistically significant", "uk": "статистично значущий", "example": "The result isn't statistically significant yet, so let's wait.", "exampleUk": "Результат поки що не статистично значущий, тож почекаймо." },
+    { "id": "u07.v08", "en": "user value", "uk": "цінність для користувача", "example": "Every feature should start with clear user value.", "exampleUk": "Кожна фіча має починатися з чіткої цінності для користувача." },
+    { "id": "u07.v09", "en": "upsell", "uk": "апсел (пропозиція купити дорожчий або додатковий продукт)", "example": "The upsell screen appears right after the first purchase.", "exampleUk": "Екран апселу з'являється одразу після першої покупки." },
+    { "id": "u07.v10", "en": "retention", "uk": "утримання користувачів (скільки з них повертаються)", "example": "The feature didn't change conversion, but it improved retention.", "exampleUk": "Фіча не змінила конверсію, але покращила утримання користувачів." },
+    { "id": "u07.v11", "en": "scope", "uk": "обсяг робіт, скоуп", "example": "We reduced the scope to ship the first version faster.", "exampleUk": "Ми скоротили обсяг робіт, щоб швидше випустити першу версію." },
+    { "id": "u07.v12", "en": "hypothesis", "uk": "гіпотеза", "example": "Our hypothesis is that a shorter form will increase sign-ups.", "exampleUk": "Наша гіпотеза: коротша форма збільшить кількість реєстрацій." }
+  ],
+
+  "grammar": {
+    "id": "u07.g",
+    "title": "First and second conditionals, unless, as long as",
+    "titleUk": "Умовні речення першого й другого типу, unless, as long as",
+    "explanationUk": "**Перший тип (First conditional)** — реальна ситуація в майбутньому: *If + Present Simple, will + дієслово*.\n- *If we ship on Friday, we **will** have no time to monitor it.*\nГоловна помилка українськомовних — ставити will після if, бо українською «якщо випустимо» — майбутній час. Не *If we will ship it*, а *If we **ship** it*. Те саме після *when*, *until*, *as soon as*.\n\n**Другий тип (Second conditional)** — уявна або малоймовірна ситуація зараз чи в майбутньому: *If + Past Simple, would + дієслово*. Українською це «якби…, то б…».\n- *If we **had** more data, we **would** decide faster.* (Але даних немає.)\n- *If I **were** you, I'**d** test it first.* Після I, he, she, it в умові краще **were**.\nНе ставте would в обидві частини: не *If we would have more time*, а *If we **had** more time*.\n\n**Unless** = if not, «якщо не». Після unless дієслово ствердне:\n- *We'll keep the old version **unless** the test shows a clear win.* Не *unless the test doesn't show*.\n\n**As long as** = «за умови, що», «лише якщо»:\n- *We can launch on Friday **as long as** the flag is off by default.*\n\nЯк обирати: якщо подія реальна і ви її плануєте — перший тип. Якщо уявляєте, обговорюєте «а що якби» або хочете м'яко запропонувати альтернативу — другий тип. *What if we tried a simpler version?* звучить м'якше, ніж *Let's try a simpler version.*",
+    "examples": [
+      { "en": "If we ship it behind a flag, we'll reduce the risk.", "uk": "Якщо ми випустимо це за флагом, то зменшимо ризик." },
+      { "en": "If the test wins, we'll roll it out to everyone.", "uk": "Якщо тест покаже перевагу, ми розгорнемо це на всіх." },
+      { "en": "If we had more traffic, the test would finish faster.", "uk": "Якби в нас було більше трафіку, тест завершився б швидше." },
+      { "en": "We won't release it unless QA approves it.", "uk": "Ми не випустимо це, якщо QA не схвалять." },
+      { "en": "You can change the design as long as the metric doesn't drop.", "uk": "Дизайн можна змінювати за умови, що метрика не падає." }
+    ],
+    "exercises": [
+      { "id": "u07.g01", "type": "choice", "prompt": "If the experiment ___ positive results, we'll roll it out to everyone.", "options": ["will show", "shows", "showed"], "answer": 1, "explanationUk": "Перший тип: після if — Present Simple (shows), will — лише в головній частині." },
+      { "id": "u07.g02", "type": "choice", "prompt": "If we had more time, we ___ write more end-to-end tests.", "options": ["would", "will", "had"], "answer": 0, "explanationUk": "Другий тип: if + Past Simple (had), у головній частині — would + дієслово." },
+      { "id": "u07.g03", "type": "choice", "prompt": "We won't launch the new paywall ___ the legal team approves the text.", "options": ["if", "as long as", "unless"], "answer": 2, "explanationUk": "unless = if not: не запустимо, якщо юристи не схвалять." },
+      { "id": "u07.g04", "type": "choice", "prompt": "If I ___ you, I'd split this feature into two releases.", "options": ["am", "were", "will be"], "answer": 1, "explanationUk": "Порада в другому типі: If I were you, I'd…" },
+      { "id": "u07.g05", "type": "choice", "prompt": "You can try new ideas in production ___ they're behind a feature flag.", "options": ["unless", "as long as", "until"], "answer": 1, "explanationUk": "as long as — за умови, що: можна експериментувати, лише якщо є флаг." },
+      { "id": "u07.g06", "type": "choice", "prompt": "What would you do if the A/B test ___ no difference?", "options": ["shows", "will show", "showed"], "answer": 2, "explanationUk": "У головній частині would, отже це другий тип: в умові — Past Simple (showed)." },
+      { "id": "u07.g07", "type": "order", "uk": "Якщо тест покаже перевагу, ми розгорнемо це на всіх.", "answer": "If the test wins, we will roll it out to everyone.", "explanationUk": "Після if — Present Simple (wins), will — у головній частині." },
+      { "id": "u07.g08", "type": "order", "uk": "Якби в нас було більше даних, ми б вирішили швидше.", "answer": "If we had more data, we would decide faster.", "explanationUk": "Другий тип: had у частині з if, would — у головній." },
+      { "id": "u07.g09", "type": "order", "uk": "Ми залишимо стару версію, якщо тест не покаже явної переваги.", "answer": "We will keep the old version unless the test shows a clear win.", "explanationUk": "unless + ствердне дієслово (shows), а не doesn't show." },
+      { "id": "u07.g10", "type": "order", "uk": "Можемо запускати в п'ятницю за умови, що флаг вимкнено.", "answer": "We can launch on Friday as long as the flag is off.", "explanationUk": "Після as long as — Present Simple, як і після if." },
+      { "id": "u07.g11", "type": "order", "uk": "А що, якби ми спершу спробували простішу версію?", "answer": "What if we tried a simpler version first?", "explanationUk": "What if + Past Simple — м'яка пропозиція." }
+    ]
+  },
+
+  "dialogues": [
+    {
+      "id": "u07.d1",
+      "title": "Planning an experiment on the subscription page",
+      "contextUk": "Продакт-менеджер обговорює з фронтенд-інженером, як протестувати новий макет сторінки підписки.",
+      "speakers": { "A": "Product manager", "B": "Frontend engineer" },
+      "lines": [
+        { "s": "A", "en": "I want to test a new layout for the subscription page. What do you think?", "uk": "Я хочу протестувати новий макет сторінки підписки. Що думаєш?" },
+        { "s": "B", "en": "Sounds good. What's the main metric we want to improve?", "uk": "Звучить добре. Яку головну метрику ми хочемо покращити?" },
+        { "s": "A", "en": "Conversion to paid. Right now, a lot of users leave without choosing a plan.", "uk": "Конверсію в оплату. Зараз багато користувачів іде, так і не обравши тариф." },
+        { "s": "B", "en": "Then let's keep the change small. If we change everything at once, we won't know what worked.", "uk": "Тоді зробімо зміну невеликою. Якщо змінимо все одразу, то не зрозуміємо, що спрацювало." },
+        { "s": "A", "en": "Fair point. What if we only moved the yearly plan to the top?", "uk": "Слушно. А що, якби ми лише перенесли річний тариф нагору?" },
+        { "s": "B", "en": "That's easy. I can put it behind a feature flag and split traffic fifty-fifty.", "uk": "Це просто. Я можу сховати це за фіча-флагом і поділити трафік навпіл." },
+        { "s": "A", "en": "How long will the test need to run?", "uk": "Скільки часу має тривати тест?" },
+        { "s": "B", "en": "With our traffic, probably two weeks. If we stop it earlier, the results won't be reliable.", "uk": "З нашим трафіком — мабуть, два тижні. Якщо зупинимо раніше, результати не будуть надійними." },
+        { "s": "A", "en": "Okay. And we should watch refunds too, not only purchases.", "uk": "Гаразд. І треба стежити також за поверненнями коштів, а не лише за покупками." },
+        { "s": "B", "en": "Agreed. I'll add tracking events for plan selection and payment errors.", "uk": "Згоден. Я додам події аналітики для вибору тарифу та помилок оплати." },
+        { "s": "A", "en": "Can you have it ready by the next sprint?", "uk": "Зможеш підготувати до наступного спринту?" },
+        { "s": "B", "en": "Yes, as long as the design is final by Wednesday.", "uk": "Так, за умови, що дизайн буде остаточним до середи." },
+        { "s": "A", "en": "I'll make sure it is. Let's write the acceptance criteria together tomorrow.", "uk": "Я про це подбаю. Давай завтра разом напишемо критерії приймання." },
+        { "s": "B", "en": "Great. I'll also add the expected result to the ticket, so we can check it later.", "uk": "Чудово. Я також додам у тікет очікуваний результат, щоб потім можна було його перевірити." }
+      ],
+      "questions": [
+        { "id": "u07.d1.q1", "q": "What metric does the product manager want to improve?", "options": ["Page speed", "Conversion to paid", "Number of refunds"], "answer": 1 },
+        { "id": "u07.d1.q2", "q": "Why does the engineer suggest a small change?", "options": ["Because it's faster to build", "Because the designer is busy", "Because otherwise they won't know what worked"], "answer": 2 },
+        { "id": "u07.d1.q3", "q": "What does the engineer need by Wednesday?", "options": ["The final design", "The test results", "A new budget"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "u07.d2",
+      "title": "Interview: proposing a feature",
+      "contextUk": "Співбесіда: кандидат розповідає, як сам запропонував покращення форми реєстрації.",
+      "speakers": { "A": "Interviewer", "B": "Candidate" },
+      "lines": [
+        { "s": "A", "en": "Have you ever proposed a feature yourself?", "uk": "Ви колись самі пропонували фічу?" },
+        { "s": "B", "en": "Yes. I noticed in our analytics that many users dropped off on the sign-up form.", "uk": "Так. В аналітиці я помітив, що багато користувачів кидали форму реєстрації." },
+        { "s": "A", "en": "How did you notice that? Was it part of your task?", "uk": "Як ви це помітили? Це було частиною вашого завдання?" },
+        { "s": "B", "en": "Not really. I was checking the events for another feature and saw a strange drop.", "uk": "Не зовсім. Я перевіряв події для іншої фічі й побачив дивне падіння." },
+        { "s": "A", "en": "What did you suggest?", "uk": "Що ви запропонували?" },
+        { "s": "B", "en": "I suggested removing two optional fields and adding sign-in with Google.", "uk": "Я запропонував прибрати два необов'язкові поля й додати вхід через Google." },
+        { "s": "A", "en": "How did the product manager react?", "uk": "Як відреагував продакт-менеджер?" },
+        { "s": "B", "en": "They weren't sure at first, so I proposed an A/B test instead of a full launch.", "uk": "Спершу в продакт-менеджера були сумніви, тому я запропонував A/B тест замість повного запуску." },
+        { "s": "A", "en": "And what happened?", "uk": "І що було далі?" },
+        { "s": "B", "en": "The new form won clearly, so we rolled it out to all users.", "uk": "Нова форма явно виграла, тож ми розгорнули її на всіх користувачів." },
+        { "s": "A", "en": "What would you do differently if you did it again?", "uk": "Що б ви зробили інакше, якби робили це знову?" },
+        { "s": "B", "en": "I'd involve the designer from day one. It would save us a round of changes.", "uk": "Я б залучив дизайнера з першого дня. Це заощадило б нам одне коло правок." }
+      ],
+      "questions": [
+        { "id": "u07.d2.q1", "q": "How did the candidate notice the problem?", "options": ["While checking events for another feature", "A user complained", "The product manager told them"], "answer": 0 },
+        { "id": "u07.d2.q2", "q": "Why did the candidate propose an A/B test?", "options": ["The designer asked for it", "The company always runs tests", "The product manager wasn't sure about the idea"], "answer": 2 },
+        { "id": "u07.d2.q3", "q": "What would the candidate do differently?", "options": ["Skip the A/B test", "Involve the designer earlier", "Add more fields to the form"], "answer": 1 }
+      ]
+    }
+  ],
+
+  "interview": [
+    {
+      "id": "u07.i1",
+      "q": "How do you decide what to build?",
+      "qUk": "Як ви вирішуєте, що саме варто робити?",
+      "tipsUk": "Покажіть, що ви не просто виконуєте тікети: питаєте «навіщо», пропонуєте простіші рішення й чесно говорите про вартість. Визнайте, що остаточне рішення — спільне з продактом.",
+      "answer": "Usually the product manager owns the roadmap, but I try to understand the why behind every task. Before I start, I ask what problem we're solving and how we'll measure success. If the goal is clear, I can often suggest a simpler solution that gives users most of the value in less time. For example, instead of building a full settings page, we once shipped a single toggle and checked if people used it. I also think about cost. If a feature adds a lot of complexity for a small group of users, I say so early. In the end, the decision is shared, but my job is to bring the technical view.",
+      "keyPhrases": ["the why behind every task", "what problem we're solving", "If the goal is clear", "I say so early"],
+      "followUps": ["What do you do if you disagree with a product decision?"]
+    },
+    {
+      "id": "u07.i2",
+      "q": "Tell me about an A/B test you worked on.",
+      "qUk": "Розкажіть про A/B тест, над яким ви працювали.",
+      "tipsUk": "Опишіть гіпотезу, що ви зробили технічно (флаг, аналітика, однакова швидкість варіантів), результат і подальше рішення. Не вигадуйте точних відсотків — достатньо «помітно» чи «явно».",
+      "answer": "We wanted more users to choose a yearly plan. Our hypothesis was that if we showed the yearly price per month, more people would choose it. I built the new pricing block behind a feature flag, added analytics events, and made sure both variants loaded equally fast, so speed didn't affect the result. The test ran for about two weeks. The new variant won clearly, and refunds didn't go up, which was important for us. After that, we rolled it out to everyone and removed the old code and the flag. The main lesson for me was to agree on the success metric before the test starts, not after.",
+      "keyPhrases": ["Our hypothesis was that", "behind a feature flag", "both variants loaded equally fast", "agree on the success metric before the test starts"],
+      "followUps": ["What would you do if a test showed no difference?"]
+    },
+    {
+      "id": "u07.i3",
+      "q": "How do you work with product managers?",
+      "qUk": "Як ви працюєте з продакт-менеджерами?",
+      "tipsUk": "Подайте себе як партнера: ранній технічний внесок, альтернативи замість «ні», прозорість щодо ризиків. Умовні речення (If something is…, I…) тут звучать природно.",
+      "answer": "I see product managers as partners, not as people who just give me tickets. I join discussions early, before the design is final, because that's when technical input is most useful. If something is expensive to build, I explain why and offer an alternative. If a requirement isn't clear, I ask questions and help write acceptance criteria, so we don't argue about it later in review. I also keep the product manager updated without waiting to be asked, especially when I see a risk to the deadline. And after a release, I like to look at the metrics together, because it shows whether our work actually helped users.",
+      "keyPhrases": ["partners, not as people who just give me tickets", "If something is expensive to build", "I explain why and offer an alternative", "without waiting to be asked"],
+      "followUps": ["Tell me about a time you pushed back on a requirement."]
+    },
+    {
+      "id": "u07.i4",
+      "q": "Have you ever proposed a feature or an initiative?",
+      "qUk": "Ви колись пропонували фічу чи ініціативу?",
+      "tipsUk": "Розкажіть коротку історію: що помітили, яку гіпотезу сформулювали, як подали ідею (дані, оцінка, малий перший крок) і чим усе закінчилося.",
+      "answer": "Yes. While I was working on our notifications, I noticed that many users turned them off in the first week. I thought that if users could choose which notifications they get, fewer people would turn off everything. I prepared a short proposal with the data, a simple mockup and an estimate of about four days of work. I suggested starting with an A/B test, so the risk was low. The product manager agreed, and the experiment showed that noticeably more users kept notifications on. What I learned is that ideas are much easier to sell when you bring data and a small first step, not a big plan.",
+      "keyPhrases": ["I noticed that", "if users could choose", "I prepared a short proposal with the data", "a small first step"],
+      "followUps": ["What would you do if your idea was rejected?"]
+    }
+  ],
+
+  "aiPractice": [
+    {
+      "id": "u07.ai1",
+      "titleUk": "Співбесіда: продуктове мислення",
+      "prompt": "You are a hiring manager at an international product company. Interview me for a frontend engineer role with a focus on product thinking. Ask about A/B tests, feature flags, metrics, working with product managers and proposing new features. Ask one question at a time, and add one follow-up question if my answer is too general. After each answer, give short feedback on my English, especially first and second conditionals, unless and as long as. My level is B1 plus, so speak clearly. Start now."
+    },
+    {
+      "id": "u07.ai2",
+      "titleUk": "Рольова гра: обговорення фічі з продакт-менеджером",
+      "prompt": "Let's role-play a planning call. You are a product manager who wants to add a big new feature to the checkout page very quickly. I am the frontend engineer. I want to suggest a smaller first version behind a feature flag and an A/B test. Challenge my ideas politely and ask about risks, timing and metrics. Keep your lines short. After ten exchanges, stop and tell me which of my arguments were convincing and how I could say them better in English. Start now."
+    }
+  ]
+}

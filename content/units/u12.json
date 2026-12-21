@@ -1,0 +1,496 @@
+{
+  "id": "u12",
+  "order": 12,
+  "title": "Career, motivation and the offer",
+  "titleUk": "Кар'єра, мотивація та офер",
+  "level": "B2",
+  "goalsUk": [
+    "Розповідати про мотивацію, зміну кар'єри та свої сильні й слабкі сторони",
+    "Ставити ввічливі непрямі запитання інтерв'юеру та рекрутеру",
+    "Обговорювати зарплатні очікування, умови оферу й наступні кроки"
+  ],
+
+  "phrases": [
+    {
+      "id": "u12.p01",
+      "en": "Could you tell me what the next steps are?",
+      "uk": "Не могли б ви сказати, які наступні кроки?",
+      "noteUk": "Прямий порядок слів: what the next steps are, а не what are the next steps",
+      "tags": ["indirect-questions"]
+    },
+    {
+      "id": "u12.p02",
+      "en": "I was wondering whether this role is fully remote.",
+      "uk": "Хотів би уточнити, чи ця роль повністю віддалена.",
+      "tags": ["indirect-questions", "remote"]
+    },
+    {
+      "id": "u12.p03",
+      "en": "Do you know if the team works across different time zones?",
+      "uk": "Ви не знаєте, чи команда працює в різних часових поясах?",
+      "tags": ["indirect-questions", "remote"]
+    },
+    {
+      "id": "u12.p04",
+      "en": "Could you tell me how you measure success in this role?",
+      "uk": "Не могли б ви розповісти, як ви оцінюєте успіх на цій посаді?",
+      "tags": ["indirect-questions", "questions-for-interviewer"]
+    },
+    {
+      "id": "u12.p05",
+      "en": "I'd like to know what a typical first month looks like.",
+      "uk": "Я хотів би дізнатися, як зазвичай виглядає перший місяць.",
+      "tags": ["indirect-questions", "questions-for-interviewer"]
+    },
+    {
+      "id": "u12.p06",
+      "en": "Can I ask how big the frontend team is?",
+      "uk": "Можна запитати, наскільки велика фронтенд-команда?",
+      "tags": ["indirect-questions", "questions-for-interviewer"]
+    },
+    {
+      "id": "u12.p07",
+      "en": "Would you mind telling me why this position is open?",
+      "uk": "Чи не могли б ви сказати, чому відкрита ця позиція?",
+      "noteUk": "Would you mind + -ing — дуже ввічлива форма",
+      "tags": ["indirect-questions", "questions-for-interviewer"]
+    },
+    {
+      "id": "u12.p08",
+      "en": "Do you happen to know when I can expect feedback?",
+      "uk": "Ви, випадково, не знаєте, коли я можу очікувати на відгук?",
+      "tags": ["indirect-questions", "next-steps"]
+    },
+    {
+      "id": "u12.p09",
+      "en": "I'm looking for a team where I can grow technically.",
+      "uk": "Я шукаю команду, у якій зможу зростати технічно.",
+      "tags": ["motivation"]
+    },
+    {
+      "id": "u12.p10",
+      "en": "I switched to software engineering after several years in business.",
+      "uk": "Я перейшов у розробку після кількох років роботи в бізнесі.",
+      "tags": ["career-change"]
+    },
+    {
+      "id": "u12.p11",
+      "en": "My business background helps me understand what users actually need.",
+      "uk": "Досвід у бізнесі допомагає мені розуміти, що насправді потрібно користувачам.",
+      "tags": ["career-change", "strengths"]
+    },
+    {
+      "id": "u12.p12",
+      "en": "I enjoy working with people from different cultures.",
+      "uk": "Мені подобається працювати з людьми з різних культур.",
+      "tags": ["remote", "motivation"]
+    },
+    {
+      "id": "u12.p13",
+      "en": "Remote work suits me because I'm organized and self-motivated.",
+      "uk": "Віддалена робота мені підходить, бо я організований і вмію себе мотивувати.",
+      "tags": ["remote"]
+    },
+    {
+      "id": "u12.p14",
+      "en": "I communicate a lot in writing, so asynchronous work feels natural to me.",
+      "uk": "Я багато спілкуюся письмово, тож асинхронна робота для мене природна.",
+      "tags": ["remote"]
+    },
+    {
+      "id": "u12.p15",
+      "en": "One of my strengths is that I care about the product, not just the code.",
+      "uk": "Одна з моїх сильних сторін — мені важливий продукт, а не лише код.",
+      "tags": ["strengths"]
+    },
+    {
+      "id": "u12.p16",
+      "en": "My weakness is that I sometimes take on too much myself.",
+      "uk": "Моя слабка сторона в тому, що я іноді беру на себе забагато.",
+      "tags": ["weaknesses"]
+    },
+    {
+      "id": "u12.p17",
+      "en": "I'm working on it by delegating more and asking for help earlier.",
+      "uk": "Я працюю над цим: більше делегую і раніше прошу про допомогу.",
+      "tags": ["weaknesses"]
+    },
+    {
+      "id": "u12.p18",
+      "en": "I'm looking for new challenges and a bigger product.",
+      "uk": "Я шукаю нових викликів і масштабніший продукт.",
+      "tags": ["motivation"]
+    },
+    {
+      "id": "u12.p19",
+      "en": "I've learned a lot in my current team, but I'm ready for the next step.",
+      "uk": "Я багато чого навчився в нинішній команді, але готовий до наступного кроку.",
+      "tags": ["motivation"]
+    },
+    {
+      "id": "u12.p20",
+      "en": "Based on my research, I'm looking for a salary in line with the market.",
+      "uk": "Судячи з мого аналізу ринку, я розраховую на зарплату на ринковому рівні.",
+      "noteUk": "in line with — відповідно до, на рівні",
+      "tags": ["salary"]
+    },
+    {
+      "id": "u12.p21",
+      "en": "I'm flexible, depending on the whole package.",
+      "uk": "Я готовий до гнучкості — залежно від повного пакета умов.",
+      "tags": ["salary"]
+    },
+    {
+      "id": "u12.p22",
+      "en": "Could you tell me what the benefits package includes?",
+      "uk": "Не могли б ви сказати, що входить у пакет бенефітів?",
+      "tags": ["indirect-questions", "offer"]
+    },
+    {
+      "id": "u12.p23",
+      "en": "Thank you for the offer. Could I have a few days to think it over?",
+      "uk": "Дякую за офер. Чи можна мені кілька днів, щоб усе обдумати?",
+      "noteUk": "think it over — добре обдумати",
+      "tags": ["offer"]
+    },
+    {
+      "id": "u12.p24",
+      "en": "I'm very excited about the role, and I'd like to discuss the salary.",
+      "uk": "Мене дуже захоплює ця роль, і я хотів би обговорити зарплату.",
+      "tags": ["offer", "salary"]
+    },
+    {
+      "id": "u12.p25",
+      "en": "Is there any flexibility on the base salary?",
+      "uk": "Чи є можливість переглянути базову зарплату?",
+      "tags": ["offer", "salary"]
+    },
+    {
+      "id": "u12.p26",
+      "en": "I was wondering if the start date is flexible.",
+      "uk": "Хотів би уточнити, чи можна гнучко обрати дату виходу на роботу.",
+      "tags": ["indirect-questions", "offer"]
+    },
+    {
+      "id": "u12.p27",
+      "en": "Thanks for your time today. I really enjoyed our conversation.",
+      "uk": "Дякую, що приділили мені сьогодні час. Мені дуже сподобалася наша розмова.",
+      "tags": ["closing"]
+    },
+    {
+      "id": "u12.p28",
+      "en": "I'm looking forward to hearing from you.",
+      "uk": "Чекатиму на вашу відповідь.",
+      "noteUk": "Після look forward to — форма на -ing: hearing, а не hear",
+      "tags": ["closing"]
+    },
+    {
+      "id": "u12.p29",
+      "en": "What I like most about your company is its focus on the product.",
+      "uk": "Найбільше мені подобається у вашій компанії фокус на продукті.",
+      "tags": ["motivation"]
+    },
+    {
+      "id": "u12.p30",
+      "en": "Do you know if there's a budget for conferences or courses?",
+      "uk": "Ви не знаєте, чи передбачений бюджет на конференції або курси?",
+      "tags": ["indirect-questions", "questions-for-interviewer"]
+    }
+  ],
+
+  "vocab": [
+    {
+      "id": "u12.v01",
+      "en": "career change",
+      "uk": "зміна професії, кар'єрний поворот",
+      "example": "My career change taught me how to learn fast.",
+      "exampleUk": "Зміна професії навчила мене швидко вчитися."
+    },
+    {
+      "id": "u12.v02",
+      "en": "self-motivated",
+      "uk": "здатний сам себе мотивувати",
+      "example": "Remote teams need people who are self-motivated.",
+      "exampleUk": "Віддаленим командам потрібні люди, які вміють самі себе мотивувати."
+    },
+    {
+      "id": "u12.v03",
+      "en": "strength",
+      "uk": "сильна сторона",
+      "example": "Clear written communication is one of my strengths.",
+      "exampleUk": "Чітка письмова комунікація — одна з моїх сильних сторін."
+    },
+    {
+      "id": "u12.v04",
+      "en": "weakness",
+      "uk": "слабка сторона",
+      "example": "Talk about a real weakness and what you're doing about it.",
+      "exampleUk": "Розкажіть про справжню слабку сторону і про те, що ви з нею робите."
+    },
+    {
+      "id": "u12.v05",
+      "en": "salary expectations",
+      "uk": "зарплатні очікування",
+      "example": "Recruiters often ask about salary expectations in the first call.",
+      "exampleUk": "Рекрутери часто питають про зарплатні очікування вже на першому дзвінку."
+    },
+    {
+      "id": "u12.v06",
+      "en": "base salary",
+      "uk": "базова, фіксована зарплата",
+      "example": "The base salary is fixed, and the bonus depends on company results.",
+      "exampleUk": "Базова зарплата фіксована, а бонус залежить від результатів компанії."
+    },
+    {
+      "id": "u12.v07",
+      "en": "benefits",
+      "uk": "бенефіти, соціальний пакет",
+      "example": "Their benefits include paid sick leave and a learning budget.",
+      "exampleUk": "Їхній соцпакет включає оплачувані лікарняні та бюджет на навчання."
+    },
+    {
+      "id": "u12.v08",
+      "en": "job offer",
+      "uk": "пропозиція роботи, офер",
+      "example": "I received the job offer by email on Friday.",
+      "exampleUk": "Я отримав офер електронною поштою в п'ятницю."
+    },
+    {
+      "id": "u12.v09",
+      "en": "negotiate",
+      "uk": "домовлятися, вести переговори",
+      "example": "It's normal to negotiate the salary after you get an offer.",
+      "exampleUk": "Домовлятися про зарплату після отримання оферу — це нормально."
+    },
+    {
+      "id": "u12.v10",
+      "en": "notice period",
+      "uk": "термін попередження про звільнення, відпрацювання",
+      "example": "I have a one-month notice period, so I can't start right away.",
+      "exampleUk": "У мене місяць на відпрацювання, тож я не зможу почати одразу."
+    },
+    {
+      "id": "u12.v11",
+      "en": "time zone overlap",
+      "uk": "спільні робочі години в різних часових поясах",
+      "example": "We have four hours of time zone overlap with the US team.",
+      "exampleUk": "У нас чотири спільні робочі години з командою у США."
+    },
+    {
+      "id": "u12.v12",
+      "en": "culture fit",
+      "uk": "відповідність культурі компанії",
+      "example": "The last interview is mostly about culture fit.",
+      "exampleUk": "Остання співбесіда здебільшого про відповідність культурі компанії."
+    }
+  ],
+
+  "grammar": {
+    "id": "u12.g",
+    "title": "Indirect questions",
+    "titleUk": "Непрямі (ввічливі) запитання",
+    "explanationUk": "Непрямі запитання звучать м'якше і ввічливіше за прямі. Вони ідеально підходять для кінця співбесіди, розмови з рекрутером і переговорів про офер.\n\nБудова: **вступна фраза + питальне слово (або if / whether) + прямий порядок слів**.\n- Вступні фрази: Could you tell me… / Do you know… / I was wondering… / Can I ask… / I'd like to know…\n- What are the next steps? → Could you tell me what the next steps **are**?\n- When will I hear back? → Do you know when I **will hear** back?\n- Is the role remote? → I was wondering **if** the role **is** remote.\n\nГоловне правило: після вступної фрази **немає інверсії і немає do / does / did**.\n- How do you measure success? → Could you tell me how you **measure** success?\n- Why did the last developer leave? → Can I ask why the last developer **left**?\n\nЗнак питання ставимо, лише якщо вступ сам є запитанням (Could you tell me…?). Після *I was wondering…* чи *I'd like to know…* ставимо крапку.\n\n**Типові помилки українців:**\n- Залишають порядок прямого питання: *Could you tell me what are the next steps?* Правильно: *what the next steps are*.\n- Додають do: *Do you know when does the team start?* Правильно: *when the team starts*.\n- Пропускають *if / whether* у питаннях «так чи ні»: *I was wondering the role is remote*. Як в українській потрібне «чи», так і в англійській потрібне *if* або *whether*.",
+    "examples": [
+      { "en": "Could you tell me who I would report to?", "uk": "Не могли б ви сказати, кому я буду підпорядковуватися?" },
+      { "en": "Do you know when the team usually has its stand-ups?", "uk": "Ви не знаєте, коли в команди зазвичай стендапи?" },
+      { "en": "I was wondering whether there's a probation period.", "uk": "Хотів би уточнити, чи є випробувальний термін." },
+      { "en": "Can I ask what the biggest challenge for the team is right now?", "uk": "Можна запитати, який зараз найбільший виклик для команди?" },
+      { "en": "I'd like to know how often you release to production.", "uk": "Я хотів би дізнатися, як часто ви робите релізи в продакшн." }
+    ],
+    "exercises": [
+      {
+        "id": "u12.g01",
+        "type": "choice",
+        "prompt": "Could you tell me what the next steps ___?",
+        "options": ["do they", "are", "are they"],
+        "answer": 1,
+        "explanationUk": "У непрямому питанні прямий порядок слів: what the next steps are."
+      },
+      {
+        "id": "u12.g02",
+        "type": "choice",
+        "prompt": "Do you know when ___ feedback?",
+        "options": ["will I get", "do I get", "I will get"],
+        "answer": 2,
+        "explanationUk": "Після Do you know — прямий порядок: підмет, потім дієслово."
+      },
+      {
+        "id": "u12.g03",
+        "type": "choice",
+        "prompt": "I was wondering ___ the role is fully remote.",
+        "options": ["if", "that", "what"],
+        "answer": 0,
+        "explanationUk": "Питання «так чи ні» — потрібне if або whether, як українське «чи»."
+      },
+      {
+        "id": "u12.g04",
+        "type": "choice",
+        "prompt": "Could you tell me how ___ success in this role?",
+        "options": ["do you measure", "you measure", "measure you"],
+        "answer": 1,
+        "explanationUk": "Без do і без інверсії: how you measure."
+      },
+      {
+        "id": "u12.g05",
+        "type": "choice",
+        "prompt": "Can I ask how big ___?",
+        "options": ["the team is", "is the team", "the team does"],
+        "answer": 0,
+        "explanationUk": "Прямий порядок: the team is."
+      },
+      {
+        "id": "u12.g06",
+        "type": "choice",
+        "prompt": "Do you happen to know ___ there's a learning budget?",
+        "options": ["what", "which", "whether"],
+        "answer": 2,
+        "explanationUk": "Питання «так чи ні» — whether або if."
+      },
+      {
+        "id": "u12.g07",
+        "type": "order",
+        "uk": "Не могли б ви сказати, коли я отримаю відповідь?",
+        "answer": "Could you tell me when I will get an answer?",
+        "explanationUk": "Після when — прямий порядок: I will get."
+      },
+      {
+        "id": "u12.g08",
+        "type": "order",
+        "uk": "Хотів би уточнити, чи графік гнучкий.",
+        "answer": "I was wondering if the schedule is flexible.",
+        "explanationUk": "I was wondering if + прямий порядок, у кінці крапка."
+      },
+      {
+        "id": "u12.g09",
+        "type": "order",
+        "uk": "Ви не знаєте, скільки людей у команді?",
+        "answer": "Do you know how many people are on the team?",
+        "explanationUk": "how many people are — без інверсії."
+      },
+      {
+        "id": "u12.g10",
+        "type": "order",
+        "uk": "Можна запитати, чому ця позиція відкрита?",
+        "answer": "Can I ask why this position is open?",
+        "explanationUk": "why this position is — прямий порядок слів."
+      },
+      {
+        "id": "u12.g11",
+        "type": "order",
+        "uk": "Я хотів би дізнатися, як ви проводите код-рев'ю.",
+        "answer": "I'd like to know how you do code reviews.",
+        "explanationUk": "Без do у другій частині: how you do code reviews, а не how do you do."
+      }
+    ]
+  },
+
+  "dialogues": [
+    {
+      "id": "u12.d1",
+      "title": "Questions for the interviewer",
+      "contextUk": "Кінець співбесіди: кандидат ставить запитання інтерв'юеру.",
+      "speakers": { "A": "Interviewer", "B": "Candidate" },
+      "lines": [
+        { "s": "A", "en": "We have about ten minutes left. Do you have any questions for us?", "uk": "У нас лишилося близько десяти хвилин. У вас є до нас запитання?" },
+        { "s": "B", "en": "Yes, a few. Could you tell me what a typical first month looks like?", "uk": "Так, кілька. Не могли б ви розповісти, як зазвичай виглядає перший місяць?" },
+        { "s": "A", "en": "Sure. You'll get a mentor, and you'll ship a small feature in your first two weeks.", "uk": "Звісно. У вас буде наставник, а за перші два тижні ви випустите невелику фічу." },
+        { "s": "B", "en": "That sounds great. I was wondering how the team handles different time zones.", "uk": "Чудово. Хотів би уточнити, як команда працює з різними часовими поясами." },
+        { "s": "A", "en": "Most of us are in Europe, and we have three hours of overlap with the US.", "uk": "Більшість із нас у Європі, і в нас три спільні робочі години зі США." },
+        { "s": "B", "en": "And do you know if there's a budget for courses or conferences?", "uk": "А ви не знаєте, чи є бюджет на курси або конференції?" },
+        { "s": "A", "en": "Yes, every engineer has a yearly learning budget.", "uk": "Так, у кожного інженера є річний бюджет на навчання." },
+        { "s": "B", "en": "Perfect. Can I ask what the biggest challenge for the team is right now?", "uk": "Чудово. Можна запитати, який зараз найбільший виклик для команди?" },
+        { "s": "A", "en": "Honestly, it's our old checkout. We're rewriting it this year.", "uk": "Чесно кажучи, наша стара сторінка оплати. Цього року ми її переписуємо." },
+        { "s": "B", "en": "That's interesting. I've worked on payment flows, so I'd really enjoy that.", "uk": "Цікаво. Я працював із платіжними сценаріями, тож мені це було б дуже до душі." },
+        { "s": "A", "en": "Good to hear. Any other questions?", "uk": "Приємно чути. Ще якісь запитання?" },
+        { "s": "B", "en": "Just one. Could you tell me what the next steps are?", "uk": "Лише одне. Не могли б ви сказати, які наступні кроки?" },
+        { "s": "A", "en": "There's one more call with the head of engineering. We'll get back to you this week.", "uk": "Буде ще один дзвінок із керівником інженерного відділу. Ми повернемося до вас із відповіддю цього тижня." },
+        { "s": "B", "en": "Thank you for your time. I'm looking forward to hearing from you.", "uk": "Дякую за ваш час. Чекатиму на вашу відповідь." }
+      ],
+      "questions": [
+        { "id": "u12.d1.q1", "q": "What will a new engineer do in the first two weeks?", "options": ["Only read documentation", "Ship a small feature", "Rewrite the checkout"], "answer": 1 },
+        { "id": "u12.d1.q2", "q": "What is the biggest challenge for the team?", "options": ["Hiring juniors", "Time zone differences", "The old checkout"], "answer": 2 },
+        { "id": "u12.d1.q3", "q": "What is the next step in the process?", "options": ["A call with the head of engineering", "A take-home task", "A meeting with the whole team"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "u12.d2",
+      "title": "Negotiating the offer",
+      "contextUk": "Рекрутер телефонує з офером. Кандидат ввічливо обговорює зарплату, бенефіти й дату виходу.",
+      "speakers": { "A": "Recruiter", "B": "Candidate" },
+      "lines": [
+        { "s": "A", "en": "Hi! I have good news. The team would like to make you an offer.", "uk": "Привіт! У мене добрі новини. Команда хоче зробити вам офер." },
+        { "s": "B", "en": "That's great news, thank you! I'm very excited about the role.", "uk": "Чудова новина, дякую! Мене дуже захоплює ця роль." },
+        { "s": "A", "en": "The base salary is in line with what we discussed, plus a yearly bonus.", "uk": "Базова зарплата відповідає тому, що ми обговорювали, плюс річний бонус." },
+        { "s": "B", "en": "Thank you. Could you tell me what the benefits package includes?", "uk": "Дякую. Не могли б ви сказати, що входить у пакет бенефітів?" },
+        { "s": "A", "en": "Health insurance, a learning budget and twenty-five days of paid vacation.", "uk": "Медичне страхування, бюджет на навчання і двадцять п'ять днів оплачуваної відпустки." },
+        { "s": "B", "en": "That sounds good. I was wondering if there's any flexibility on the base salary.", "uk": "Звучить добре. Хотів би уточнити, чи є можливість переглянути базову зарплату." },
+        { "s": "A", "en": "What number did you have in mind?", "uk": "На яку суму ви розраховували?" },
+        { "s": "B", "en": "Based on my research and my experience with payments, I was hoping for about ten percent more.", "uk": "Зважаючи на аналіз ринку і мій досвід із платежами, я сподівався приблизно на десять відсотків більше." },
+        { "s": "A", "en": "I can't promise anything, but I'll talk to the hiring manager.", "uk": "Нічого не можу обіцяти, але поговорю з менеджером, який наймає." },
+        { "s": "B", "en": "I appreciate it. Also, do you know if the start date is flexible?", "uk": "Я це ціную. І ще: ви не знаєте, чи можна гнучко обрати дату виходу?" },
+        { "s": "A", "en": "Sure. When would you like to start?", "uk": "Звісно. Коли ви хотіли б почати?" },
+        { "s": "B", "en": "I have a one-month notice period, so I could start in about four weeks.", "uk": "У мене місяць на відпрацювання, тож я міг би почати приблизно за чотири тижні." },
+        { "s": "A", "en": "That works for us. I'll send you the written offer tomorrow.", "uk": "Нам це підходить. Завтра я надішлю вам письмовий офер." },
+        { "s": "B", "en": "Thank you. Could I have a few days to review it after I get it?", "uk": "Дякую. Чи можна мені кілька днів, щоб ознайомитися з ним, коли отримаю?" },
+        { "s": "A", "en": "Of course. Take your time and let me know by Friday.", "uk": "Звісно. Не поспішайте, дайте мені знати до п'ятниці." }
+      ],
+      "questions": [
+        { "id": "u12.d2.q1", "q": "What does the benefits package include?", "options": ["A company car and a gym membership", "Health insurance, a learning budget and paid vacation", "Only a yearly bonus"], "answer": 1 },
+        { "id": "u12.d2.q2", "q": "How much more is the candidate hoping for?", "options": ["About twenty percent", "Twice as much", "About ten percent"], "answer": 2 },
+        { "id": "u12.d2.q3", "q": "When can the candidate start?", "options": ["Tomorrow", "In about four weeks", "Next year"], "answer": 1 }
+      ]
+    }
+  ],
+
+  "interview": [
+    {
+      "id": "u12.i1",
+      "q": "Why are you looking for a new job?",
+      "qUk": "Чому ви шукаєте нову роботу?",
+      "tipsUk": "Говоріть про те, до чого ви йдете, а не від чого тікаєте. Ніколи не критикуйте нинішнього роботодавця; закінчіть тим, чим вас привабила саме ця роль.",
+      "answer": "I've learned a lot in my current team, and I'm grateful for that. I've worked on payments, experiments and a shared component library, and I've grown into someone who owns features end to end. However, the product is quite stable now, and most of my work is maintenance. I'm looking for new challenges and a bigger product, ideally in an international team where I can learn from strong engineers. I also enjoy working with people from different cultures, and remote work suits me because I'm organized and self-motivated. That's why this role caught my attention: it has the scale and the kind of problems I want to work on next.",
+      "keyPhrases": ["I've learned a lot in my current team", "I'm looking for new challenges and a bigger product", "remote work suits me", "That's why this role caught my attention"],
+      "followUps": ["What would make you stay in your current company?", "What kind of problems do you want to solve next?"]
+    },
+    {
+      "id": "u12.i2",
+      "q": "What are your strengths and weaknesses?",
+      "qUk": "Які ваші сильні та слабкі сторони?",
+      "tipsUk": "Сильні сторони підкріпіть коротким прикладом. Слабка сторона має бути справжньою, але не критичною для посади, і обов'язково скажіть, що ви з нею робите.",
+      "answer": "I'd say one of my strengths is that I care about the product, not just the code. Before I switched to software engineering, I worked in business for several years, so I naturally think about users, costs and results. That helps me ask the right questions in planning. Another strength is ownership: when I take a task, I follow it through to production and check the metrics after the release. As for weaknesses, I sometimes take on too much myself instead of asking for help. In the past, that made me a bottleneck once or twice. I'm working on it by delegating more and asking for help earlier, and it's already making a difference.",
+      "keyPhrases": ["I care about the product, not just the code", "Before I switched to software engineering", "As for weaknesses", "I'm working on it by delegating more"],
+      "followUps": ["Can you give an example of when that weakness caused a problem?", "What would your teammates say about you?"]
+    },
+    {
+      "id": "u12.i3",
+      "q": "What are your salary expectations?",
+      "qUk": "Які ваші зарплатні очікування?",
+      "tipsUk": "Перед співбесідою дослідіть ринок і майте власний діапазон. Якщо рано називати цифру, ввічливо запитайте про бюджет позиції непрямим запитанням. Тон — спокійний, без вибачень.",
+      "answer": "Thanks for asking. Based on my research, I'm looking for a salary in line with the market for a mid-level frontend role in an international company. I'd prefer to share a specific number once I understand the scope of the role and the whole package. Could you tell me what range you have budgeted for this position? That would help me make sure we're on the same page. For me, salary is important, but it's not the only factor. A strong team, learning opportunities and a good product matter to me too. I'm flexible, depending on the whole package, and I'm sure we can find something that works for both sides.",
+      "keyPhrases": ["Based on my research", "Could you tell me what range you have budgeted", "it's not the only factor", "I'm flexible, depending on the whole package"],
+      "followUps": ["What is the minimum you would accept?", "Are you considering other offers?"]
+    },
+    {
+      "id": "u12.i4",
+      "q": "Do you have any questions for us?",
+      "qUk": "У вас є до нас запитання?",
+      "tipsUk": "Завжди майте 3–4 запитання. Ставте їх у непрямій формі: про перший місяць, критерії успіху, процеси команди та наступні кроки. Не починайте з відпустки й бонусів.",
+      "answer": "Yes, thank you, I have a few. First, could you tell me what a typical first month looks like for a new frontend engineer? I'd also like to know how you measure success in this role after the first six months. I was wondering how the frontend team works with product managers and designers, for example, who usually writes the requirements. And do you know if the team works across different time zones? That affects how we communicate day to day. Finally, can I ask what the biggest challenge for the team is right now? Oh, and one last thing: could you tell me what the next steps are in the process?",
+      "keyPhrases": ["could you tell me what a typical first month looks like", "I'd also like to know how you measure success", "I was wondering how", "do you know if the team works across different time zones"],
+      "followUps": ["Which of these questions matters most to you?"]
+    }
+  ],
+
+  "aiPractice": [
+    {
+      "id": "u12.ai1",
+      "titleUk": "Фінальна співбесіда з HR",
+      "prompt": "You are a recruiter at an international product company. Run the final HR interview with me for a remote frontend engineer role. Ask me why I'm looking for a new job, about my career change, my strengths and weaknesses, why I want to work in a remote international team, and my salary expectations. Ask one question at a time. At the end, ask if I have any questions for you and answer them briefly. After each of my answers, give short feedback on my English, especially indirect questions like Could you tell me what the next steps are, and I was wondering whether. My level is B1 plus to B2. Start now."
+    },
+    {
+      "id": "u12.ai2",
+      "titleUk": "Переговори про офер",
+      "prompt": "You are a friendly but firm recruiter. You have just made me a job offer for a frontend engineer role. Let me practice negotiating the base salary, the benefits and the start date. Push back a little, so it feels realistic, but stay polite. Correct my English only after the negotiation ends: list my main mistakes and suggest more polite or natural phrases, especially indirect questions. Start by telling me about the offer."
+    }
+  ]
+}
