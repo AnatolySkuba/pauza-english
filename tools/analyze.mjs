@@ -145,7 +145,7 @@ if (speech.length >= 15 && lowSpeech.length / speech.length > 0.35) recs.push(`�
 if (!recs.length) recs.push('Все йде добре — продовжуйте в тому ж темпі.')
 
 // ---------- report ----------
-const date = new Date().toISOString().slice(0, 10)
+const date = new Date().toLocaleDateString('sv') // local date, YYYY-MM-DD
 const first = events.length ? new Date(events.reduce((min, e) => Math.min(min, e.t), Infinity)) : null
 const lastT = events.length ? new Date(events.reduce((max, e) => Math.max(max, e.t), -Infinity)) : null
 const L = []
